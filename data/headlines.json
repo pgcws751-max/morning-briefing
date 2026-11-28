@@ -1,80 +1,56 @@
 {
  "rows": [
   {
-   "category": "이란 전쟁",
-   "title": "이란 전쟁 속보: 호르무즈서 유조선 화재…예멘 교전도 계속",
-   "title_en": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-   "published": "2026-11-29T09:00+09:00"
-  },
-  {
-   "category": "이란 전쟁",
-   "title": "WP \"이란, 미군 공격에 머스크의 스타링크 이용\"",
-   "title_en": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
-   "published": "2026-11-29T08:25+09:00"
-  },
-  {
-   "category": "이란 전쟁",
-   "title": "이란, 국경 단속 속 이라크에 \"트럼프의 도구 되지 말라\" 경고",
-   "title_en": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-   "published": "2026-11-29T08:57+09:00"
-  },
-  {
-   "category": "이란 전쟁",
-   "title": "이란 전쟁, 향후 몇 달 원유 공급 과잉 전망 뒤집을 수도",
-   "title_en": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-   "published": "2026-11-28T23:34+09:00"
-  },
-  {
    "category": "중동",
-   "title": "궁지 몰린 네타냐후, 경쟁자에 연립정부 주도권 제안",
+   "title": "압박받는 네타냐후, 경쟁자에게 거국내각 주도권 제안",
    "title_en": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-   "published": "2026-11-29T08:27+09:00"
+   "published": "2026-11-29T06:49+09:00"
   },
   {
    "category": "중동",
-   "title": "아이젠코트, 네타냐후의 연립정부 제안에 회담 제의로 응답",
-   "title_en": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+   "title": "네타냐후, 가디 아이젠코트에 이스라엘 총리직 교대 제안",
+   "title_en": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+   "published": "2026-11-29T03:48+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "코스타리카, 유엔 팔레스타인 점령지 특별보고관 입국 금지",
+   "title_en": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-   "published": "2026-11-29T05:04+09:00"
+   "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "published": "2026-11-29T03:44+09:00"
   },
   {
    "category": "중동",
-   "title": "시리아 악명 높은 감옥에서 풀려났지만 여전히 공포에 갇힌 사람들",
+   "title": "미국의 대이스라엘 군사원조 중단 촉구 광고, NBC서 방영 취소 보도",
+   "title_en": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+   "published": "2026-11-29T01:43+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "악명 높은 시리아 감옥에서 풀려났지만 여전히 공포에 갇힌 사람들",
    "title_en": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-   "published": "2026-11-29T07:56+09:00"
+   "published": "2026-11-29T01:22+09:00"
   },
   {
    "category": "중동",
-   "title": "'GTA: 웨스트뱅크 에디션'이 보여주는 팔레스타인인의 현실",
-   "title_en": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-   "published": "2026-11-29T07:01+09:00"
+   "title": "이스라엘 공습에 가자 진료소 직원 2명 사망…국경없는의사회 발표",
+   "title_en": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
+   "published": "2026-11-28T19:34+09:00"
   },
   {
    "category": "러시아·우크라이나",
-   "title": "젤렌스키, 미국에 푸틴 압박 촉구…트럼프의 '친구' 발언에 의문",
-   "title_en": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
-   "published": "2026-11-29T07:40+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "우크라이나의 러시아 본토 깊숙한 타격, 규모·범위 계속 확대",
+   "title": "우크라이나의 러시아 본토 등 원거리 타격, 규모·범위 확대",
    "title_en": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
@@ -82,19 +58,11 @@
   },
   {
    "category": "러시아·우크라이나",
-   "title": "고액 연봉에 속아 러시아군으로 싸우게 된 브라질인들",
-   "title_en": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-   "published": "2026-11-29T06:06+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "블랙프라이데이, 빠듯한 살림에도 전자제품 지출은 컸다",
-   "title_en": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-   "published": "2026-11-29T07:43+09:00"
+   "title": "러시아·우크라이나, 서로 에너지 시설 공격…10명 사망",
+   "title_en": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+   "published": "2026-11-29T03:06+09:00"
   },
   {
    "category": "경제·시장",
@@ -105,24 +73,64 @@
    "published": "2026-11-29T06:25+09:00"
   },
   {
-   "category": "국제",
-   "title": "미얀마 군부, 결혼식장·시장 공습…최소 30명 사망",
-   "title_en": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-   "published": "2026-11-29T06:40+09:00"
+   "category": "경제·시장",
+   "title": "파라과이 우에노 은행 파산 여파로 전직 장관 체포",
+   "title_en": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure",
+   "published": "2026-11-29T04:17+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "이란 전쟁, 향후 몇 달간 원유 공급 과잉 전망 뒤집을 수도",
+   "title_en": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+   "published": "2026-11-28T23:34+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "AI 데이터센터 붐에 미국 전역 건설 인력난",
+   "title_en": "AI data center boom strains construction labor across the U.S.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+   "published": "2026-11-28T23:00+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "오리건 대법원 산불 배상 심리…버크셔 유틸리티 수십억 달러 걸려",
+   "title_en": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+   "published": "2026-11-28T22:46+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "오픈AI, 영업비밀 탈취 혐의로 애플에 맞소송",
+   "title_en": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+   "published": "2026-11-28T20:35+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "사우디, 경제·안보 압박 속 '비전 2030' 지출 조정",
+   "title_en": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+   "published": "2026-11-28T15:00+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "아프리카 최고 부호, 초대형 정유공장 대규모 기업공개 추진",
+   "title_en": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+   "published": "2026-11-28T15:00+09:00"
   },
   {
    "category": "국제",
-   "title": "아프가니스탄 동부 학교 폭발로 10명 사망·110명 부상",
-   "title_en": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-   "published": "2026-11-29T05:40+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "강력한 엘니뇨 폭우에 페루·에콰도르 강 범람…구조·대피",
+   "title": "강력한 엘니뇨 폭우에 페루·에콰도르 하천 범람",
    "title_en": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
@@ -130,7 +138,7 @@
   },
   {
    "category": "국제",
-   "title": "프랑스 당국 \"극우 자경단이 소요 사태 키웠다\"",
+   "title": "\"극우 자경단이 프랑스 소요 부추겨\"…당국 발표",
    "title_en": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
@@ -138,43 +146,107 @@
   },
   {
    "category": "국제",
-   "title": "스웨덴 수도서 신나치 단체 행진",
-   "title_en": "Neo-Nazi organisation marches through Sweden’s capital",
+   "title": "스페인, 50년 만에 처음으로 우파 정부 선택할까",
+   "title_en": "Will Spain vote in the right wing for the first time in 50 years?",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
-   "published": "2026-11-29T08:37+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "미 대법원, 공격용 소총 금지가 수정헌법 2조 위반인지 판단하기로",
-   "title_en": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
-   "published": "2026-11-29T01:25+09:00"
+   "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years",
+   "published": "2026-11-29T05:47+09:00"
   },
   {
    "category": "국제",
    "title": "포클랜드 석유 시추 막으려던 아르헨티나 시도 기각",
    "title_en": "Argentina's bid to stop Falklands oil drilling rejected",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
    "published": "2026-11-29T03:01+09:00"
   },
   {
    "category": "국제",
-   "title": "호주 빅토리아주 선거, 녹색당 \"역사적 결과\"…노동당은 참패",
-   "title_en": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Wilson win a ‘catastrophic rejection’ of Labor",
+   "title": "\"민주주의의 승리\"…대만 집권당, 10년 만의 최고 성적",
+   "title_en": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-   "published": "2026-11-29T09:02+09:00"
+   "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+   "published": "2026-11-29T02:39+09:00"
   },
   {
    "category": "국제",
-   "title": "인도네시아, 시추공에 빠진 소년 기적적 구조",
-   "title_en": "Miraculous rescue of boy from borehole in Indonesia",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-   "published": "2026-11-29T08:53+09:00"
+   "title": "미얀마 군 결혼식장·학교 공습으로 수십 명 사망",
+   "title_en": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+   "published": "2026-11-29T01:53+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "알바니아 폭력 시위: 알아야 할 것",
+   "title_en": "Violent Protests in Albania: What to Know",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
+   "published": "2026-11-29T01:10+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "트럼프 단속에 기후위기로 떠난 과테말라인들의 미국행 희망 무너져",
+   "title_en": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+   "published": "2026-11-29T01:00+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "아르헨티나, 포클랜드 영유권 주장 강화…알아야 할 것",
+   "title_en": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+   "published": "2026-11-29T00:45+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "대만 핵심 시장 선거서 중국 비판론자 낙선",
+   "title_en": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+   "published": "2026-11-29T00:39+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "아프가니스탄 폭발로 학생 10명 사망·100여 명 부상",
+   "title_en": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
+   "published": "2026-11-28T23:10+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "스페인 총선, 해외 좌파의 영웅 산체스 축출할 수도",
+   "title_en": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+   "published": "2026-11-28T14:01+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "페루 군 헬기 추락으로 8명 사망",
+   "title_en": "Eight killed in Peruvian military helicopter crash",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
+   "published": "2026-11-28T13:19+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "\"튀르키예 당국이 친야당 방송 무너뜨렸다\"…사주, BBC에 밝혀",
+   "title_en": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo",
+   "published": "2026-11-28T13:13+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "레이건 공항서 아메리칸항공 여객기 2대 이륙 전 날개 충돌",
+   "title_en": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo",
+   "published": "2026-11-28T10:31+09:00"
   }
  ],
  "meta": [
@@ -184,7 +256,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-11-29T09:18+09:00"
+   "value": "2026-11-29T07:05+09:00"
   }
  ]
 }
