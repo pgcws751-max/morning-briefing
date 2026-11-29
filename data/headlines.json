@@ -1,36 +1,92 @@
 {
  "rows": [
   {
-   "category": "중동",
-   "title": "압박받는 네타냐후, 경쟁자에게 거국내각 주도권 제안",
-   "title_en": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+   "category": "스페인 총선",
+   "title": "[속보] 스페인 총선, 우파 진영 우세 확대",
+   "title_en": "Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-   "published": "2026-11-29T06:49+09:00"
+   "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+   "published": "2026-11-30T06:52+09:00"
   },
   {
-   "category": "중동",
-   "title": "네타냐후, 가디 아이젠코트에 이스라엘 총리직 교대 제안",
-   "title_en": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+   "category": "스페인 총선",
+   "title": "스페인 총선 투표 마감…마드리드, 트럼프의 워싱턴과 가까워질 수도",
+   "title_en": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+   "published": "2026-11-30T05:05+09:00"
+  },
+  {
+   "category": "스페인 총선",
+   "title": "스페인 전역 투표 마감…개표 진행 중",
+   "title_en": "Vote counting underway after polls close across Spain",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
-   "published": "2026-11-29T03:48+09:00"
+   "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority",
+   "published": "2026-11-30T04:20+09:00"
+  },
+  {
+   "category": "스페인 총선",
+   "title": "스페인 보수 야당 대표 알베르토 누녜스 페이호는 누구인가",
+   "title_en": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+   "published": "2026-11-29T17:49+09:00"
   },
   {
    "category": "중동",
-   "title": "코스타리카, 유엔 팔레스타인 점령지 특별보고관 입국 금지",
-   "title_en": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-   "published": "2026-11-29T03:44+09:00"
+   "title": "후티 반군 \"사우디 가스 시설·제다항 공격\" 주장",
+   "title_en": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+   "published": "2026-11-30T06:25+09:00"
   },
   {
    "category": "중동",
-   "title": "미국의 대이스라엘 군사원조 중단 촉구 광고, NBC서 방영 취소 보도",
-   "title_en": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+   "title": "스페이스X \"명백한 허위\"…이란의 스타링크 이용 대미 공격설 부인",
+   "title_en": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
-   "published": "2026-11-29T01:43+09:00"
+   "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+   "published": "2026-11-30T06:14+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘, 가자지구에 국제안정화군 시범 투입 허용 방침",
+   "title_en": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+   "published": "2026-11-30T05:51+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트, 네타냐후와 통합 정부 구성 가능성 일축",
+   "title_en": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+   "published": "2026-11-30T05:16+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "사우디 주도 연합군, 후티에 협상 복귀 촉구",
+   "title_en": "Saudi-led coalition urges Houthis to return to negotiations",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations",
+   "published": "2026-11-30T04:14+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 통합 정부 합의 조짐 없어…네타냐후-아이젠코트 회담 종료",
+   "title_en": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+   "published": "2026-11-30T03:03+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "파키스탄, 후티와 전쟁 중인 사우디 방어 위해 병력 파견",
+   "title_en": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+   "published": "2026-11-29T21:02+09:00"
   },
   {
    "category": "중동",
@@ -38,127 +94,159 @@
    "title_en": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-   "published": "2026-11-29T01:22+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이스라엘 공습에 가자 진료소 직원 2명 사망…국경없는의사회 발표",
-   "title_en": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
-   "published": "2026-11-28T19:34+09:00"
+   "published": "2026-11-29T07:56+09:00"
   },
   {
    "category": "러시아·우크라이나",
-   "title": "우크라이나의 러시아 본토 등 원거리 타격, 규모·범위 확대",
-   "title_en": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+   "title": "우크라이나 전쟁 보도 새 규제에 언론 자유 우려",
+   "title_en": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-   "published": "2026-11-29T05:20+09:00"
+   "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+   "published": "2026-11-29T22:00+09:00"
   },
   {
    "category": "러시아·우크라이나",
-   "title": "러시아·우크라이나, 서로 에너지 시설 공격…10명 사망",
-   "title_en": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
-   "published": "2026-11-29T03:06+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "트럼프 지원 월드리버티파이낸셜, 코인 50% 넘게 폭락하자 바이낸스 탓",
-   "title_en": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+   "title": "젤렌스키, 미국에 푸틴 압박 촉구…트럼프의 푸틴 '친구' 발언에 의문 제기",
+   "title_en": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling the Russian president a 'friend'",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-   "published": "2026-11-29T06:25+09:00"
+   "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+   "published": "2026-11-29T20:33+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "파라과이 우에노 은행 파산 여파로 전직 장관 체포",
-   "title_en": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure",
-   "published": "2026-11-29T04:17+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "이란 전쟁, 향후 몇 달간 원유 공급 과잉 전망 뒤집을 수도",
-   "title_en": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "title": "다음 주 젠슨 황의 발언이 AI 투자 흐름의 분수령…향후 일정은",
+   "title_en": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-   "published": "2026-11-28T23:34+09:00"
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+   "published": "2026-11-30T05:22+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "AI 데이터센터 붐에 미국 전역 건설 인력난",
-   "title_en": "AI data center boom strains construction labor across the U.S.",
+   "title": "OPEC+, 2027년 핵심 결정서 진전 없어…균열 드러나",
+   "title_en": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-   "published": "2026-11-28T23:00+09:00"
+   "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+   "published": "2026-11-30T05:09+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "오리건 대법원 산불 배상 심리…버크셔 유틸리티 수십억 달러 걸려",
-   "title_en": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-   "published": "2026-11-28T22:46+09:00"
+   "title": "사상 최고 금값이 치명적 질병 확산을 부추기고 있다",
+   "title_en": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+   "published": "2026-11-30T04:23+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "오픈AI, 영업비밀 탈취 혐의로 애플에 맞소송",
-   "title_en": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
-   "published": "2026-11-28T20:35+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "사우디, 경제·안보 압박 속 '비전 2030' 지출 조정",
-   "title_en": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-   "published": "2026-11-28T15:00+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "아프리카 최고 부호, 초대형 정유공장 대규모 기업공개 추진",
-   "title_en": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-   "published": "2026-11-28T15:00+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "강력한 엘니뇨 폭우에 페루·에콰도르 하천 범람",
-   "title_en": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "title": "민주당, 젠슨 황에게 앨리스 황에게 어떤 정보를 줬는지 추궁 예정",
+   "title_en": "Democrats to question Jensen Huang on what information he gave Alice Huang",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "published": "2026-11-29T06:47+09:00"
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+   "published": "2026-11-30T02:48+09:00"
   },
   {
-   "category": "국제",
-   "title": "\"극우 자경단이 프랑스 소요 부추겨\"…당국 발표",
-   "title_en": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-   "published": "2026-11-29T05:59+09:00"
+   "category": "경제·시장",
+   "title": "K-뷰티 세계적 호황에 투자자 몰려…성장세 지속될까",
+   "title_en": "K-beauty’s global boom draws investors — but can the growth last?",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+   "published": "2026-11-29T15:00+09:00"
   },
   {
-   "category": "국제",
-   "title": "스페인, 50년 만에 처음으로 우파 정부 선택할까",
-   "title_en": "Will Spain vote in the right wing for the first time in 50 years?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years",
-   "published": "2026-11-29T05:47+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "포클랜드 석유 시추 막으려던 아르헨티나 시도 기각",
-   "title_en": "Argentina's bid to stop Falklands oil drilling rejected",
+   "category": "경제·시장",
+   "title": "구글, 벨기에 AI 데이터센터 '불법 공사' 중단",
+   "title_en": "Google halts 'illegal construction' of Belgian AI data centre",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
-   "published": "2026-11-29T03:01+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo",
+   "published": "2026-11-29T11:28+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "국제형사재판소의 로드리고 두테르테 재판, 알아야 할 것들",
+   "title_en": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+   "published": "2026-11-30T05:30+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "파키스탄 남서부서 무장괴한이 광부 11명 살해",
+   "title_en": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan",
+   "published": "2026-11-30T05:17+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "이름 바꾼 M23 반군, 콩고민주공화국서 새로운 폭력 사태",
+   "title_en": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo",
+   "published": "2026-11-30T04:34+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "과테말라 내전 중 잔학 행위 혐의로 전직 대령 체포",
+   "title_en": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war",
+   "published": "2026-11-30T04:34+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "트럼프가 선택한 난민들 \"백인 민족주의자로 오해받고 있다\"",
+   "title_en": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+   "published": "2026-11-30T02:40+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "그리스 당국 \"금요일 이후 약 2천 명의 이주민 보트로 크레타 도착\"",
+   "title_en": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
+   "published": "2026-11-30T02:36+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "스위스, 국민투표로 엄격한 무기 수출 규제 완화",
+   "title_en": "Switzerland votes to ease strict arms export rules",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+   "published": "2026-11-29T23:09+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "비치 보이스 공동 창립자 마이크 러브, 85세로 별세",
+   "title_en": "The Beach Boys co-founder Mike Love dies aged 85",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+   "published": "2026-11-29T19:50+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "로드리고 두테르테 ICC 재판 개시…전 필리핀 대통령, 반인도적 범죄 혐의",
+   "title_en": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+   "published": "2026-11-29T13:00+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "대만 야당, 베이징 비판 후보 꺾고 타이베이 시장직 수성",
+   "title_en": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+   "published": "2026-11-29T11:17+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "로스앤젤레스 규모 5.0 지진…여진 잇따라",
+   "title_en": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+   "published": "2026-11-29T11:00+09:00"
   },
   {
    "category": "국제",
@@ -166,87 +254,7 @@
    "title_en": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-   "published": "2026-11-29T02:39+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "미얀마 군 결혼식장·학교 공습으로 수십 명 사망",
-   "title_en": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
-   "published": "2026-11-29T01:53+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "알바니아 폭력 시위: 알아야 할 것",
-   "title_en": "Violent Protests in Albania: What to Know",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
-   "published": "2026-11-29T01:10+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "트럼프 단속에 기후위기로 떠난 과테말라인들의 미국행 희망 무너져",
-   "title_en": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-   "published": "2026-11-29T01:00+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "아르헨티나, 포클랜드 영유권 주장 강화…알아야 할 것",
-   "title_en": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
-   "published": "2026-11-29T00:45+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "대만 핵심 시장 선거서 중국 비판론자 낙선",
-   "title_en": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-   "published": "2026-11-29T00:39+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "아프가니스탄 폭발로 학생 10명 사망·100여 명 부상",
-   "title_en": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
-   "published": "2026-11-28T23:10+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "스페인 총선, 해외 좌파의 영웅 산체스 축출할 수도",
-   "title_en": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-   "published": "2026-11-28T14:01+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "페루 군 헬기 추락으로 8명 사망",
-   "title_en": "Eight killed in Peruvian military helicopter crash",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
-   "published": "2026-11-28T13:19+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "\"튀르키예 당국이 친야당 방송 무너뜨렸다\"…사주, BBC에 밝혀",
-   "title_en": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo",
-   "published": "2026-11-28T13:13+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "레이건 공항서 아메리칸항공 여객기 2대 이륙 전 날개 충돌",
-   "title_en": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo",
-   "published": "2026-11-28T10:31+09:00"
+   "published": "2026-11-29T10:41+09:00"
   }
  ],
  "meta": [
@@ -256,7 +264,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-11-29T07:05+09:00"
+   "value": "2026-11-30T07:02+09:00"
   }
  ]
 }
