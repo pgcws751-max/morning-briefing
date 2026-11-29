@@ -1,250 +1,186 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-29T03:01+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-29T01:53+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-29T01:18+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Being scammed is 'such a challenge to overcome'",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-29T00:05+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T23:10+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Christmas market 'absolutely vital' for businesses",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T21:09+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-   "published": "2026-11-29T08:27+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-   "published": "2026-11-29T07:56+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-   "published": "2026-11-29T07:43+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-   "published": "2026-11-29T06:06+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-   "published": "2026-11-29T05:59+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-   "published": "2026-11-29T05:20+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Wilson win a ‘catastrophic rejection’ of Labor",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-   "published": "2026-11-29T09:02+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
-   "published": "2026-11-29T08:36+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "published": "2026-11-29T06:47+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-   "published": "2026-11-29T06:40+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-   "published": "2026-11-29T05:40+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-   "published": "2026-11-29T05:04+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-   "title_en": "",
+   "category": "이란 전쟁",
+   "title": "이란 전쟁 속보: 호르무즈서 유조선 화재…예멘 교전도 계속",
+   "title_en": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
    "published": "2026-11-29T09:00+09:00"
   },
   {
-   "category": "Al Jazeera",
-   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-   "published": "2026-11-29T08:57+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Miraculous rescue of boy from borehole in Indonesia",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-   "published": "2026-11-29T08:53+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Neo-Nazi organisation marches through Sweden’s capital",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
-   "published": "2026-11-29T08:37+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-   "published": "2026-11-29T07:52+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-   "published": "2026-11-29T07:01+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-   "title_en": "",
+   "category": "이란 전쟁",
+   "title": "WP \"이란, 미군 공격에 머스크의 스타링크 이용\"",
+   "title_en": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
    "published": "2026-11-29T08:25+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
-   "title_en": "",
+   "category": "이란 전쟁",
+   "title": "이란, 국경 단속 속 이라크에 \"트럼프의 도구 되지 말라\" 경고",
+   "title_en": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "published": "2026-11-29T08:57+09:00"
+  },
+  {
+   "category": "이란 전쟁",
+   "title": "이란 전쟁, 향후 몇 달 원유 공급 과잉 전망 뒤집을 수도",
+   "title_en": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+   "published": "2026-11-28T23:34+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "궁지 몰린 네타냐후, 경쟁자에 연립정부 주도권 제안",
+   "title_en": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+   "published": "2026-11-29T08:27+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트, 네타냐후의 연립정부 제안에 회담 제의로 응답",
+   "title_en": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "published": "2026-11-29T05:04+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "시리아 악명 높은 감옥에서 풀려났지만 여전히 공포에 갇힌 사람들",
+   "title_en": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+   "published": "2026-11-29T07:56+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "'GTA: 웨스트뱅크 에디션'이 보여주는 팔레스타인인의 현실",
+   "title_en": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+   "published": "2026-11-29T07:01+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "젤렌스키, 미국에 푸틴 압박 촉구…트럼프의 '친구' 발언에 의문",
+   "title_en": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
    "published": "2026-11-29T07:40+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "title_en": "",
+   "category": "러시아·우크라이나",
+   "title": "우크라이나의 러시아 본토 깊숙한 타격, 규모·범위 계속 확대",
+   "title_en": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+   "published": "2026-11-29T05:20+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "고액 연봉에 속아 러시아군으로 싸우게 된 브라질인들",
+   "title_en": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
+   "published": "2026-11-29T06:06+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "블랙프라이데이, 빠듯한 살림에도 전자제품 지출은 컸다",
+   "title_en": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+   "published": "2026-11-29T07:43+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "트럼프 지원 월드리버티파이낸셜, 코인 50% 넘게 폭락하자 바이낸스 탓",
+   "title_en": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
    "published": "2026-11-29T06:25+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/netanyahu-eisenkot-israel.html",
-   "published": "2026-11-29T02:57+09:00"
+   "category": "국제",
+   "title": "미얀마 군부, 결혼식장·시장 공습…최소 30명 사망",
+   "title_en": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "published": "2026-11-29T06:40+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-   "title_en": "",
+   "category": "국제",
+   "title": "아프가니스탄 동부 학교 폭발로 10명 사망·110명 부상",
+   "title_en": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "published": "2026-11-29T05:40+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "강력한 엘니뇨 폭우에 페루·에콰도르 강 범람…구조·대피",
+   "title_en": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "published": "2026-11-29T06:47+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "프랑스 당국 \"극우 자경단이 소요 사태 키웠다\"",
+   "title_en": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+   "published": "2026-11-29T05:59+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "스웨덴 수도서 신나치 단체 행진",
+   "title_en": "Neo-Nazi organisation marches through Sweden’s capital",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+   "published": "2026-11-29T08:37+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미 대법원, 공격용 소총 금지가 수정헌법 2조 위반인지 판단하기로",
+   "title_en": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
    "published": "2026-11-29T01:25+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-   "published": "2026-11-28T23:34+09:00"
+   "category": "국제",
+   "title": "포클랜드 석유 시추 막으려던 아르헨티나 시도 기각",
+   "title_en": "Argentina's bid to stop Falklands oil drilling rejected",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T03:01+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "호주 빅토리아주 선거, 녹색당 \"역사적 결과\"…노동당은 참패",
+   "title_en": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Wilson win a ‘catastrophic rejection’ of Labor",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+   "published": "2026-11-29T09:02+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "인도네시아, 시추공에 빠진 소년 기적적 구조",
+   "title_en": "Miraculous rescue of boy from borehole in Indonesia",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+   "published": "2026-11-29T08:53+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역)"
   },
   {
    "label": "수집 시각",
