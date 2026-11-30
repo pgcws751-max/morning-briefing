@@ -1,164 +1,276 @@
 {
  "rows": [
   {
-   "category": "한반도",
-   "title": "김정은, 시진핑 초청으로 중국 방문…북한 관영매체 보도",
-   "title_en": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+   "category": "스페인 총선",
+   "title": "스페인 총선 결과가 유럽에 의미하는 것",
+   "title_en": "What Spain's election means for Europe",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
+   "published": "2026-12-01T04:23+09:00"
+  },
+  {
+   "category": "스페인 총선",
+   "title": "스페인 우파, 총선 패배로 총리가 당대표 사임하자 연립정부 구성 모색",
+   "title_en": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+   "published": "2026-12-01T00:46+09:00"
+  },
+  {
+   "category": "스페인 총선",
+   "title": "산체스 패배로 스페인 우경화 행보…트럼프와 관계 재설정 전망",
+   "title_en": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-   "published": "2026-11-30T14:28+09:00"
+   "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+   "published": "2026-11-30T21:22+09:00"
   },
   {
-   "category": "한반도",
-   "title": "김정은 북한 국무위원장, 중국 방문 예정",
-   "title_en": "North Korean Leader Kim Jong Un to Visit China",
+   "category": "중동",
+   "title": "이스라엘-헤즈볼라 분쟁 속 레바논의 일상은 어떻게 이어지나",
+   "title_en": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-   "published": "2026-11-30T15:50+09:00"
+   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+   "published": "2026-12-01T05:32+09:00"
   },
   {
-   "category": "스페인 총선",
-   "title": "스페인 우경화 속 극우 복스당 약진…유럽 정치 시험대",
-   "title_en": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+   "category": "중동",
+   "title": "레바논, 화학무기 공격 연루 혐의 시리아 전직 장성 체포",
+   "title_en": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+   "published": "2026-12-01T04:37+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "UNRWA 수장 \"이스라엘 새 정부는 관계 재설정의 기회\"",
+   "title_en": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo",
+   "published": "2026-12-01T03:41+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트, 이스라엘 정치 교착 깰 수 있을까",
+   "title_en": "Can Eisenkot break Israel’s political deadlock?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock",
+   "published": "2026-12-01T03:30+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 야당 지도자 베네트, 정부 구성 협상 중 'UAE 방문'",
+   "title_en": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report",
+   "published": "2026-12-01T02:44+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "가자 합의 지연 속 트럼프, '평화위원회' 소집",
+   "title_en": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-   "published": "2026-11-30T17:49+09:00"
+   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "published": "2026-12-01T02:37+09:00"
   },
   {
-   "category": "스페인 총선",
-   "title": "2026 스페인 총선 전체 결과",
-   "title_en": "Spanish general election 2026: full results",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-   "published": "2026-11-30T16:44+09:00"
+   "category": "러시아·우크라이나",
+   "title": "독일·이탈리아, 리비아·발트해 공격 이후 우크라이나에 전쟁 확대 자제 당부",
+   "title_en": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
+   "published": "2026-12-01T04:50+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "우크라이나 \"타협할 준비 됐지만 푸틴은 아니다\"",
+   "title_en": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not",
+   "published": "2026-12-01T02:58+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "우크라이나의 러시아 공습 보도 제한, 언론자유단체 비판",
+   "title_en": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
+   "published": "2026-11-30T23:28+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "지난주 반등 이어가려는 월가…나스닥 선물 상승",
-   "title_en": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
+   "title": "미국 \"중국 새 규정, 기업에 '고조된 위험'\" 경고",
+   "title_en": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+   "published": "2026-12-01T07:02+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "나스닥 월요일 1% 넘게 상승…월간으로는 2개월 연속 하락",
+   "title_en": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-   "published": "2026-11-30T17:14+09:00"
+   "published": "2026-12-01T06:16+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "일본은행 \"2027년 월간 근원물가 3% 넘을 수도\"…금리 인상 기대 커져",
-   "title_en": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+   "title": "앤트로픽 주가 상장 후 첫 100달러 돌파…아모데이는 AI 규제 촉구",
+   "title_en": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "published": "2026-11-30T15:43+09:00"
+   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+   "published": "2026-12-01T06:16+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "로이터 \"중국 은행들, 은행간 요구불예금 금리 인하\"",
-   "title_en": "Chinese banks to cut rate on interbank demand deposits: Reuters",
+   "title": "민주당, 하원 정보위 지도부의 젠슨 황 면담 배제에 반발",
+   "title_en": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/china-banks-rates-cut-demand-federal-reserve.html",
-   "published": "2026-11-30T16:11+09:00"
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+   "published": "2026-12-01T06:11+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "엔비디아 투자 받은 사카나AI CEO \"파운데이션 모델은 역사상 가장 빨리 가치가 떨어지는 자산\"",
-   "title_en": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+   "title": "미국 원유, 2020년 3월 이후 최대 월간 낙폭",
+   "title_en": "U.S. crude oil posts biggest monthly loss since March 2020",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-   "published": "2026-11-30T16:20+09:00"
+   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "published": "2026-12-01T05:13+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "트럼프 일가 지원 월드리버티의 1억500만 달러 코인 풀, 대출자들에게 남은 건 거의 없어",
-   "title_en": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "title": "사우디 에너지장관 \"이라크 탈퇴 검토 보도에도 OPEC 해체 없다\"",
+   "title_en": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-   "published": "2026-11-30T16:27+09:00"
+   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+   "published": "2026-12-01T04:55+09:00"
   },
   {
    "category": "경제·시장",
-   "title": "영국 재무장관, 1월 에너지 요금 인상 앞두고 가정에 고정 요금제 권고",
-   "title_en": "Chancellor to advise households to fix energy prices ahead of January increase",
+   "title": "앤트로픽, 더 안전한 기술에 집중하려 AI 모델 출시 연기",
+   "title_en": "Anthropic delays AI model release to focus on safer technology",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology",
+   "published": "2026-12-01T03:21+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "가나, 금융 시스템 겨냥 사이버 공격에 은행 인출 제한",
+   "title_en": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-30T16:22+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
+   "published": "2026-11-30T21:45+09:00"
   },
   {
-   "category": "국제",
-   "title": "인도 의회 대폭 확대하는 모디 계획, 표결 앞둬",
-   "title_en": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
+   "category": "한반도",
+   "title": "김정은은 왜 중국에 가나, 시진핑이 얻는 것은",
+   "title_en": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
-   "published": "2026-11-30T14:07+09:00"
+   "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+   "published": "2026-12-01T01:05+09:00"
   },
   {
-   "category": "국제",
-   "title": "셰바즈 샤리프 총리 모스크바 방문, 파키스탄의 균형 외교에 도움 될까",
-   "title_en": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-   "published": "2026-11-30T17:44+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "인도네시아 프라보워 \"전 경찰청장이 나를 '죽이려' 했다\"",
-   "title_en": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-   "published": "2026-11-30T16:19+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "파키스탄 첫 우주비행사, 역사적 임무 마치고 지구 귀환",
-   "title_en": "Pakistan’s first astronaut returns to Earth after historic space mission",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
-   "published": "2026-11-30T16:51+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "블란쳇·윈슬렛·매켈런 \"악의적 AI 딥페이크에 대책 필요\"",
-   "title_en": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
-   "published": "2026-11-30T17:00+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "칠레, 고고학 유적 훼손 혐의로 프랑스 선수 14명 체포",
-   "title_en": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+   "category": "한반도",
+   "title": "김정은 중국 방문 예정, 북한 관영매체 보도",
+   "title_en": "Kim Jong Un to visit China, says state media",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-30T15:29+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+   "published": "2026-11-30T18:53+09:00"
   },
   {
    "category": "국제",
-   "title": "두테르테 마약전쟁 피해자들이 운영하는 필리핀 카페, 정의 기다린다",
-   "title_en": "Duterte victims who run Philippine cafe hope for justice",
+   "title": "9개국, 세계 첫 국제 방위은행 헌장 서명",
+   "title_en": "Nine nations sign charter for world’s first global defence bank",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
-   "published": "2026-11-30T17:07+09:00"
+   "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank",
+   "published": "2026-12-01T06:07+09:00"
   },
   {
    "category": "국제",
-   "title": "영국 전역 폭우 경보…열차 지연·운행 취소 예상",
-   "title_en": "Train delays and cancellations expected as heavy rain warnings issued across UK",
+   "title": "폴란드 대통령, 낙태 규제 완화 시도에 거부권",
+   "title_en": "Poland’s president blocks bid to ease restrictions on abortion",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion",
+   "published": "2026-12-01T05:54+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "마차도, 해외 거주 베네수엘라인 800만 명에 '돌아와 도와달라' 호소",
+   "title_en": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
-   "published": "2026-11-30T17:06+09:00"
+   "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+   "published": "2026-12-01T04:51+09:00"
   },
   {
-   "category": "스포츠",
-   "title": "브라질 축구 전설 네이마르, 통산 500골 돌파",
-   "title_en": "Brazil legend Neymar passes 500 career goals",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-30T17:07+09:00"
+   "category": "국제",
+   "title": "유럽 좌파에 또 타격…스웨덴, 중도우파 정부 출범",
+   "title_en": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+   "published": "2026-12-01T04:29+09:00"
   },
   {
-   "category": "스포츠",
-   "title": "무세티 활약한 이탈리아, 알카라스의 스페인 꺾고 데이비스컵 4연패",
-   "title_en": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+   "category": "국제",
+   "title": "볼리비아, 경유값 인상 반발 파업에 전국 군 배치",
+   "title_en": "Bolivia deploys army nationwide amid strike over diesel price hike",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
-   "published": "2026-11-30T16:25+09:00"
+   "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike",
+   "published": "2026-12-01T03:30+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "프랑스 법원, 리마 하산 유럽의회 의원에 '테러 미화' 유죄 판결",
+   "title_en": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism",
+   "published": "2026-12-01T03:19+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "전쟁 상흔 수단, 자살·트라우마라는 조용한 위기와 씨름",
+   "title_en": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma",
+   "published": "2026-12-01T02:50+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "법원, 리비아 선거자금 사건 사르코지 항소 기각",
+   "title_en": "Court rejects Sarkozy appeal in Libya campaign financing case",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
+   "published": "2026-12-01T00:42+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "두테르테, 필리핀 '마약과의 전쟁' 살해 혐의 ICC 재판 시작",
+   "title_en": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+   "published": "2026-11-30T21:03+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "로스앤젤레스 지진 이후 여진 100회 넘게 기록",
+   "title_en": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o",
+   "published": "2026-11-30T19:37+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "모디, 인도 선거구 대폭 재편 법안 재추진",
+   "title_en": "Modi revives bill to dramatically redraw India's political map",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o",
+   "published": "2026-11-30T19:07+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "소말리아서 UAE·미국 비밀 공습 잇따라…민간인 사망 보도",
+   "title_en": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+   "published": "2026-11-30T14:00+09:00"
   }
  ],
  "meta": [
@@ -168,7 +280,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-11-30T18:00+09:00"
+   "value": "2026-12-01T07:05+09:00"
   }
  ]
 }
