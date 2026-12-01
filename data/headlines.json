@@ -1,244 +1,276 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T18:58+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T18:53+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T18:43+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Thames Water's lenders submit last ditch rescue plan",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T18:37+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T18:19+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-01T17:40+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
-   "title_en": "",
+   "category": "북·중 정상회담",
+   "title": "김정은은 베이징에서 무엇을 얻었나",
+   "title_en": "What Did North Korea’s Kim Jong-un Get in Beijing?",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
-   "published": "2026-12-01T19:04+09:00"
+   "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+   "published": "2026-12-02T00:06+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Binance Executive Tied to Drug Traffickers",
-   "title_en": "",
+   "category": "북·중 정상회담",
+   "title": "김정은, 첫 중국 국빈방문서 시진핑과 회담",
+   "title_en": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+   "published": "2026-12-01T23:50+09:00"
+  },
+  {
+   "category": "북·중 정상회담",
+   "title": "시진핑, 김정은 국빈방문 첫날 '확고한 지지' 약속",
+   "title_en": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+   "published": "2026-12-01T21:57+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "헤즈볼라 폭발물 사건 두고 베이루트서 시위 확산",
+   "title_en": "Protests erupt in Beirut over Hezbollah explosives case",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case",
+   "published": "2026-12-02T04:55+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트·트럼프 전화 통화…'매우 좋은 대화'",
+   "title_en": "‘Very good conversation’: Eisenkot and Trump speak by phone",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2",
+   "published": "2026-12-02T04:52+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 아이젠코트, 네타냐후 없는 새 정부 구성 임박",
+   "title_en": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
-   "published": "2026-12-01T19:02+09:00"
+   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "published": "2026-12-02T04:38+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
-   "title_en": "",
+   "category": "중동",
+   "title": "유엔 \"이스라엘·헤즈볼라, 레바논 분쟁서 전쟁범죄 저질렀을 수도\"",
+   "title_en": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+   "published": "2026-12-02T02:47+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘에 새 총리 들어설까, 이란 재공습 이어질까",
+   "title_en": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+   "published": "2026-12-02T01:59+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 극단주의자들, 서안지구 교회에 방화…美 특사 '역겨운 행위' 규탄",
+   "title_en": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+   "published": "2026-12-01T22:46+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아, 대낮 대규모 공격으로 우크라이나 핵심 교량 타격",
+   "title_en": "Russia strikes key Ukrainian bridge in major daytime attack",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
+   "published": "2026-12-02T00:58+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "우크라이나, 먼바다 러시아 선박 공격으로 국제법 한계 시험",
+   "title_en": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+   "published": "2026-12-01T19:12+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아를 사랑한 일본 언론인, 간첩 혐의로 구금",
+   "title_en": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
    "published": "2026-12-01T19:01+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
-   "published": "2026-12-01T19:00+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
-   "published": "2026-12-01T19:00+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-   "published": "2026-12-01T18:49+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Norway to allow university gender quotas amid shortage of men on some courses",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/01/norway-university-gender-quotas-shortage-of-men",
-   "published": "2026-12-01T18:53+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "UK annual house price growth stalls in November as higher living costs and mortgage rates bite – business live",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-   "published": "2026-12-01T18:53+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "published": "2026-12-01T18:52+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-   "published": "2026-12-01T18:42+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Channel 4 could face consequences if Huw Edwards documentary fails to meet public interest standards, Nandy says – UK politics live",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-   "published": "2026-12-01T18:22+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Greens set to be Victorian opposition after securing more seats than Labor in 2026 state election",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor",
-   "published": "2026-12-01T18:07+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Israeli settlers target churches in attacks on Palestinian villages",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
-   "published": "2026-12-01T18:43+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
-   "published": "2026-12-01T18:31+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "UN investigation says Israel committed war crimes in Lebanon",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
-   "published": "2026-12-01T18:17+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
-   "published": "2026-12-01T18:01+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss",
-   "published": "2026-12-01T17:58+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
-   "published": "2026-12-01T16:53+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "인허가 간소화 법안 'BAAJA', 하원 핵심 표결 통과…트럼프 서명 눈앞",
+   "title_en": "BAAJA permitting bill speeds towards Trump's desk after crucial House vote",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "published": "2026-12-01T19:08+09:00"
+   "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+   "published": "2026-12-02T06:43+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "옥타, 3분기 실적 예상 상회에도 가이던스 부진에 8% 급락",
+   "title_en": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-   "published": "2026-12-01T19:00+09:00"
+   "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+   "published": "2026-12-02T06:33+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "AI 랠리에 S&P 500·나스닥 상승…12월 거래 시작",
+   "title_en": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-   "published": "2026-12-01T18:56+09:00"
+   "published": "2026-12-02T06:14+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-   "published": "2026-12-01T18:32+09:00"
+   "category": "경제·시장",
+   "title": "젠슨 황, 美 의회서 '중국 스파이 혐의자에 민감 정보 넘긴 적 없다고 생각'",
+   "title_en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+   "published": "2026-12-02T06:10+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Treasury yields inch higher as investors await jobs data",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "보고서 \"트럼프 이민 단속, 경제 둔화·인구 감소 초래\"",
+   "title_en": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
-   "published": "2026-12-01T17:56+09:00"
+   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "published": "2026-12-02T04:57+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "엔비디아 젠슨 황 \"앨리스 황이 중국 스파이라고 생각하지 않았다\"",
+   "title_en": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-   "published": "2026-12-01T17:33+09:00"
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "published": "2026-12-02T04:51+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "인플레이션에도 블랙프라이데이·사이버먼데이 소비 견조",
+   "title_en": "Black Friday and Cyber Monday spending stays strong despite inflation",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+   "published": "2026-12-02T03:16+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "아마존, 中 규제 가능성 속 오픈웨이트 AI 모델 공개",
+   "title_en": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "published": "2026-12-02T02:45+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "중국, 휴머노이드 로봇과 핵심 기술 수출 제한",
+   "title_en": "China restricts exports of humanoid robots — and underlying tech",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "published": "2026-12-02T00:37+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "포드, 100여 년 만에 독일 내 자동차 생산 중단",
+   "title_en": "Ford to end car production in Germany after more than 100 years",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
+   "published": "2026-12-01T22:54+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "엘살바도르, 갱단 혐의자 수백 명 대상 두 번째 집단 재판",
+   "title_en": "El Salvador holds second mass trial for hundreds of suspected gang members",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members",
+   "published": "2026-12-02T06:47+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 시민단체, 가자·제재 문제로 트럼프·루비오 ICC에 회부",
+   "title_en": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
+   "published": "2026-12-02T06:13+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "트럼프 \"튀르키예, 러시아 방공체계 포기하고 F-35 받는다\"",
+   "title_en": "Trump says Turkiye will give up Russian defence systems and get F-35s",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+   "published": "2026-12-02T04:56+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "척 슈머, 크리스 밴 홀런 제치고 상원 다수당 원내대표 선출",
+   "title_en": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+   "published": "2026-12-02T04:28+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "유엔, BBC에 \"美서 카메룬으로 추방된 제3국 이주민 지원 중단\"",
+   "title_en": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo",
+   "published": "2026-12-02T04:24+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "모리타니 앞바다서 이주민 보트 전복…220명 넘게 숨져",
+   "title_en": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
+   "published": "2026-12-02T02:24+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "캐나다, AI 동원 의심 공격에 일부 온라인 서비스 중단 가능성 경고",
+   "title_en": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "published": "2026-12-02T00:54+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "스페인 총선 1위 당 대표 \"집권하되 어떤 대가를 치르더라도 권력에 매달리진 않겠다\"",
+   "title_en": "Spain's vote-winner vows to govern but not cling to power at all costs",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo",
+   "published": "2026-12-02T00:36+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "두테르테 前 대통령 변호인단, 암살단 의혹은 '민담'이라며 일축",
+   "title_en": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o",
+   "published": "2026-12-01T23:11+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "모디 정부의 의회 확대 법안, 첫 관문 통과",
+   "title_en": "Modi government's bills to expand parliament clear first hurdle",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o",
+   "published": "2026-12-01T22:35+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "佛 여성, IS 선전 활동으로 징역 16년 선고",
+   "title_en": "French mother sentenced to 16 years for role as IS propagandist",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno",
+   "published": "2026-12-01T20:16+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "앤트로픽 \"암호화 기술에서 잠재적 결함 발견\"",
+   "title_en": "Anthropic says it has found potential flaws in encryption technology",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
+   "published": "2026-12-01T17:40+09:00"
   }
  ],
  "meta": [
@@ -248,7 +280,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-01T19:11+09:00"
+   "value": "2026-12-02T07:05+09:00"
   }
  ]
 }
