@@ -1,286 +1,254 @@
 {
  "rows": [
   {
-   "category": "북·중 정상회담",
-   "title": "김정은은 베이징에서 무엇을 얻었나",
-   "title_en": "What Did North Korea’s Kim Jong-un Get in Beijing?",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
-   "published": "2026-12-02T00:06+09:00"
-  },
-  {
-   "category": "북·중 정상회담",
-   "title": "김정은, 첫 중국 국빈방문서 시진핑과 회담",
-   "title_en": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-   "published": "2026-12-01T23:50+09:00"
-  },
-  {
-   "category": "북·중 정상회담",
-   "title": "시진핑, 김정은 국빈방문 첫날 '확고한 지지' 약속",
-   "title_en": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+   "category": "BBC",
+   "title": "New support hub opens after surge in demand",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-   "published": "2026-12-01T21:57+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T15:23+09:00"
   },
   {
-   "category": "중동",
-   "title": "헤즈볼라 폭발물 사건 두고 베이루트서 시위 확산",
-   "title_en": "Protests erupt in Beirut over Hezbollah explosives case",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case",
-   "published": "2026-12-02T04:55+09:00"
+   "category": "BBC",
+   "title": "Christmas toy exchange cancelled over venue woes",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T15:14+09:00"
   },
   {
-   "category": "중동",
-   "title": "아이젠코트·트럼프 전화 통화…'매우 좋은 대화'",
-   "title_en": "‘Very good conversation’: Eisenkot and Trump speak by phone",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2",
-   "published": "2026-12-02T04:52+09:00"
+   "category": "BBC",
+   "title": "'Soaring cost has forced us to stop selling fuel'",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T15:11+09:00"
   },
   {
-   "category": "중동",
-   "title": "이스라엘 아이젠코트, 네타냐후 없는 새 정부 구성 임박",
-   "title_en": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "category": "BBC",
+   "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T14:55+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Warren Buffett: Not your average billionaire",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T14:40+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T14:04+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+   "published": "2026-12-02T15:49+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+   "published": "2026-12-02T15:19+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "The Bukeleization of the Americas",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+   "published": "2026-12-02T14:51+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+   "published": "2026-12-02T14:21+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+   "published": "2026-12-02T14:13+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "title_en": "",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-   "published": "2026-12-02T04:38+09:00"
+   "published": "2026-12-02T14:11+09:00"
   },
   {
-   "category": "중동",
-   "title": "유엔 \"이스라엘·헤즈볼라, 레바논 분쟁서 전쟁범죄 저질렀을 수도\"",
-   "title_en": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
-   "published": "2026-12-02T02:47+09:00"
+   "category": "The Guardian",
+   "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+   "published": "2026-12-02T16:00+09:00"
   },
   {
-   "category": "중동",
-   "title": "이스라엘에 새 총리 들어설까, 이란 재공습 이어질까",
-   "title_en": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-   "published": "2026-12-02T01:59+09:00"
+   "category": "The Guardian",
+   "title": "EVs outsell petrol cars in EU over a full year for the first time",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+   "published": "2026-12-02T16:00+09:00"
   },
   {
-   "category": "중동",
-   "title": "이스라엘 극단주의자들, 서안지구 교회에 방화…美 특사 '역겨운 행위' 규탄",
-   "title_en": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o",
-   "published": "2026-12-01T22:46+09:00"
+   "category": "The Guardian",
+   "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
+   "published": "2026-12-02T16:00+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "러시아, 대낮 대규모 공격으로 우크라이나 핵심 교량 타격",
-   "title_en": "Russia strikes key Ukrainian bridge in major daytime attack",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
-   "published": "2026-12-02T00:58+09:00"
+   "category": "The Guardian",
+   "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+   "published": "2026-12-02T16:00+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "우크라이나, 먼바다 러시아 선박 공격으로 국제법 한계 시험",
-   "title_en": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
-   "published": "2026-12-01T19:12+09:00"
+   "category": "The Guardian",
+   "title": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
+   "published": "2026-12-02T15:54+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "러시아를 사랑한 일본 언론인, 간첩 혐의로 구금",
-   "title_en": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
-   "published": "2026-12-01T19:01+09:00"
+   "category": "The Guardian",
+   "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+   "published": "2026-12-02T15:00+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "인허가 간소화 법안 'BAAJA', 하원 핵심 표결 통과…트럼프 서명 눈앞",
-   "title_en": "BAAJA permitting bill speeds towards Trump's desk after crucial House vote",
+   "category": "Al Jazeera",
+   "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
+   "published": "2026-12-02T17:10+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
+   "published": "2026-12-02T16:42+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
+   "published": "2026-12-02T16:38+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
+   "published": "2026-12-02T16:26+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Everyone can break the Middle East, but who can rebuild it?",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
+   "published": "2026-12-02T16:07+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
+   "published": "2026-12-02T15:51+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "title_en": "",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-   "published": "2026-12-02T06:43+09:00"
+   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "published": "2026-12-02T17:10+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "옥타, 3분기 실적 예상 상회에도 가이던스 부진에 8% 급락",
-   "title_en": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+   "category": "CNBC",
+   "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
+   "title_en": "",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-   "published": "2026-12-02T06:33+09:00"
+   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+   "published": "2026-12-02T17:07+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "AI 랠리에 S&P 500·나스닥 상승…12월 거래 시작",
-   "title_en": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+   "category": "CNBC",
+   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+   "title_en": "",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-   "published": "2026-12-02T06:14+09:00"
+   "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+   "published": "2026-12-02T15:43+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "젠슨 황, 美 의회서 '중국 스파이 혐의자에 민감 정보 넘긴 적 없다고 생각'",
-   "title_en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
-   "published": "2026-12-02T06:10+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "보고서 \"트럼프 이민 단속, 경제 둔화·인구 감소 초래\"",
-   "title_en": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "published": "2026-12-02T04:57+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "엔비디아 젠슨 황 \"앨리스 황이 중국 스파이라고 생각하지 않았다\"",
-   "title_en": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "published": "2026-12-02T04:51+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "인플레이션에도 블랙프라이데이·사이버먼데이 소비 견조",
-   "title_en": "Black Friday and Cyber Monday spending stays strong despite inflation",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-   "published": "2026-12-02T03:16+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "아마존, 中 규제 가능성 속 오픈웨이트 AI 모델 공개",
-   "title_en": "Amazon releases open-weight AI model as potential China crackdown looms",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-   "published": "2026-12-02T02:45+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "중국, 휴머노이드 로봇과 핵심 기술 수출 제한",
-   "title_en": "China restricts exports of humanoid robots — and underlying tech",
+   "category": "CNBC",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "title_en": "",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "published": "2026-12-02T00:37+09:00"
+   "published": "2026-12-02T15:18+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "포드, 100여 년 만에 독일 내 자동차 생산 중단",
-   "title_en": "Ford to end car production in Germany after more than 100 years",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko",
-   "published": "2026-12-01T22:54+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "엘살바도르, 갱단 혐의자 수백 명 대상 두 번째 집단 재판",
-   "title_en": "El Salvador holds second mass trial for hundreds of suspected gang members",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members",
-   "published": "2026-12-02T06:47+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "美 시민단체, 가자·제재 문제로 트럼프·루비오 ICC에 회부",
-   "title_en": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
-   "published": "2026-12-02T06:13+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "트럼프 \"튀르키예, 러시아 방공체계 포기하고 F-35 받는다\"",
-   "title_en": "Trump says Turkiye will give up Russian defence systems and get F-35s",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
-   "published": "2026-12-02T04:56+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "척 슈머, 크리스 밴 홀런 제치고 상원 다수당 원내대표 선출",
-   "title_en": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+   "category": "CNBC",
+   "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+   "title_en": "",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-   "published": "2026-12-02T04:28+09:00"
+   "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+   "published": "2026-12-02T15:00+09:00"
   },
   {
-   "category": "국제",
-   "title": "유엔, BBC에 \"美서 카메룬으로 추방된 제3국 이주민 지원 중단\"",
-   "title_en": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo",
-   "published": "2026-12-02T04:24+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "모리타니 앞바다서 이주민 보트 전복…220명 넘게 숨져",
-   "title_en": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o",
-   "published": "2026-12-02T02:24+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "캐나다, AI 동원 의심 공격에 일부 온라인 서비스 중단 가능성 경고",
-   "title_en": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "published": "2026-12-02T00:54+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "스페인 총선 1위 당 대표 \"집권하되 어떤 대가를 치르더라도 권력에 매달리진 않겠다\"",
-   "title_en": "Spain's vote-winner vows to govern but not cling to power at all costs",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo",
-   "published": "2026-12-02T00:36+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "두테르테 前 대통령 변호인단, 암살단 의혹은 '민담'이라며 일축",
-   "title_en": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o",
-   "published": "2026-12-01T23:11+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "모디 정부의 의회 확대 법안, 첫 관문 통과",
-   "title_en": "Modi government's bills to expand parliament clear first hurdle",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o",
-   "published": "2026-12-01T22:35+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "佛 여성, IS 선전 활동으로 징역 16년 선고",
-   "title_en": "French mother sentenced to 16 years for role as IS propagandist",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno",
-   "published": "2026-12-01T20:16+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "앤트로픽 \"암호화 기술에서 잠재적 결함 발견\"",
-   "title_en": "Anthropic says it has found potential flaws in encryption technology",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko",
-   "published": "2026-12-01T17:40+09:00"
+   "category": "CNBC",
+   "title": "MLB begins player lockout after failing to reach new labor deal",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
+   "published": "2026-12-02T14:34+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-02T07:05+09:00"
+   "value": "2026-12-02T17:22+09:00"
   }
  ]
 }
