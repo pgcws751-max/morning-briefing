@@ -1,241 +1,185 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "New support hub opens after surge in demand",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm70293ypp48o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T15:23+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Christmas toy exchange cancelled over venue woes",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T15:14+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "'Soaring cost has forced us to stop selling fuel'",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T15:11+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T14:55+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Warren Buffett: Not your average billionaire",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T14:40+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "North Korea and China pledged closer ties in Kim's first state visit",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T14:04+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
-   "published": "2026-12-02T15:49+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
-   "published": "2026-12-02T15:19+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "The Bukeleization of the Americas",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
-   "published": "2026-12-02T14:51+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
-   "published": "2026-12-02T14:21+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-   "title_en": "",
+   "category": "워런 버핏 별세",
+   "title": "'투자의 귀재' 워런 버핏 버크셔 해서웨이 회장, 96세로 별세",
+   "title_en": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
    "published": "2026-12-02T14:13+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-   "title_en": "",
+   "category": "워런 버핏 별세",
+   "title": "워런 버핏, 평범하지 않았던 억만장자",
+   "title_en": "Warren Buffett: Not your average billionaire",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T14:40+09:00"
+  },
+  {
+   "category": "워런 버핏 별세",
+   "title": "오마하에서 우쿨렐레까지…버핏이 다른 갑부들과 달랐던 점",
+   "title_en": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T14:55+09:00"
+  },
+  {
+   "category": "한반도",
+   "title": "김정은 첫 중국 국빈방문서 북·중 관계 강화 약속",
+   "title_en": "North Korea and China pledged closer ties in Kim's first state visit",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-02T14:04+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 아이젠코트, 네타냐후 없는 새 정부 구성 눈앞",
+   "title_en": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
    "published": "2026-12-02T14:11+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-   "published": "2026-12-02T16:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "EVs outsell petrol cars in EU over a full year for the first time",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
-   "published": "2026-12-02T16:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
-   "published": "2026-12-02T16:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-   "published": "2026-12-02T16:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
-   "published": "2026-12-02T15:54+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-   "published": "2026-12-02T15:00+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
-   "published": "2026-12-02T17:10+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-   "published": "2026-12-02T16:42+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
-   "published": "2026-12-02T16:38+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
-   "published": "2026-12-02T16:26+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Everyone can break the Middle East, but who can rebuild it?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
-   "published": "2026-12-02T16:07+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
-   "published": "2026-12-02T15:51+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "published": "2026-12-02T17:10+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "published": "2026-12-02T17:07+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-   "title_en": "",
+   "category": "중동",
+   "title": "미 상원 민주당, 이란 전쟁 예산 제한 추진…유조선은 미국 봉쇄 뚫고 통과",
+   "title_en": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
    "published": "2026-12-02T15:43+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "China restricts exports of humanoid robots — and underlying tech",
-   "title_en": "",
+   "category": "중동",
+   "title": "가자 폭풍 속보: 인도적 상황 더 악화",
+   "title_en": "Gaza storm live: Enclave facing worsening humanitarian situation",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
+   "published": "2026-12-02T16:42+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이라크 중앙정부·쿠르드 자치정부, 오랜 현안 4개 중 3개 합의",
+   "title_en": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
+   "published": "2026-12-02T15:51+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "누구나 중동을 무너뜨릴 수 있지만, 다시 세울 수 있는 건 누구인가",
+   "title_en": "Everyone can break the Middle East, but who can rebuild it?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
+   "published": "2026-12-02T16:07+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "12월 첫날 상승 마감 뒤 S&P 500 선물 소폭 하락",
+   "title_en": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+   "published": "2026-12-02T17:07+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "미 의원들, 스파이 연루 의혹 두고 젠슨 황 질타",
+   "title_en": "US lawmakers hit out at Jensen Huang over alleged spy links",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
+   "published": "2026-12-02T17:10+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "중국, 휴머노이드 로봇과 관련 기술 수출 제한",
+   "title_en": "China restricts exports of humanoid robots — and underlying tech",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
    "published": "2026-12-02T15:18+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "호주 3분기 성장률 1.9%로 1년여 만에 최저…예상 하회",
+   "title_en": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "published": "2026-12-02T17:10+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "EU서 전기차가 연간 기준 처음으로 휘발유차보다 많이 팔려",
+   "title_en": "EVs outsell petrol cars in EU over a full year for the first time",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+   "published": "2026-12-02T16:00+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "얼리전트항공, 아마존 레오 와이파이 도입…미국 대형 항공사 중 마지막으로 기내 인터넷 제공",
+   "title_en": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
    "published": "2026-12-02T15:00+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "MLB begins player lockout after failing to reach new labor deal",
-   "title_en": "",
+   "category": "국제",
+   "title": "지구온난화, 며칠간이지만 불길한 선을 넘었다",
+   "title_en": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+   "published": "2026-12-02T15:49+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "영국 NHS, 10년 앞서 심장마비 예측하는 AI 검사 도입",
+   "title_en": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+   "published": "2026-12-02T15:00+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "태국 법원, 탁신 전 총리 왕실모독 혐의 무죄",
+   "title_en": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
+   "published": "2026-12-02T16:38+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "빅토리아주 노동당 '굴욕적' 참패 이후 호주 정치는 어디로",
+   "title_en": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+   "published": "2026-12-02T15:19+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미주 대륙의 '부켈레화'",
+   "title_en": "The Bukeleization of the Americas",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+   "published": "2026-12-02T14:51+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "폐허가 된 바라와 엘오베이드…수단의 변하는 전선",
+   "title_en": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front?traffic_source=rss",
+   "published": "2026-12-02T16:26+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "밀라노 라스칼라, 사상 처음으로 '오텔로'에서 블랙페이스 없앤다",
+   "title_en": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+   "published": "2026-12-02T16:00+09:00"
+  },
+  {
+   "category": "스포츠",
+   "title": "MLB, 새 노사협약 합의 실패로 직장폐쇄 돌입",
+   "title_en": "MLB begins player lockout after failing to reach new labor deal",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
    "published": "2026-12-02T14:34+09:00"
@@ -244,7 +188,7 @@
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역)"
   },
   {
    "label": "수집 시각",
