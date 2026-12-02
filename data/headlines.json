@@ -1,250 +1,186 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T05:42+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T04:01+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Trump condemns decision to strip John Wayne's name from California airport",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T02:59+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T02:43+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T02:17+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T02:11+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
-   "published": "2026-12-03T06:02+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-   "title_en": "",
+   "category": "러시아·우크라이나",
+   "title": "러시아 공습에 키이우 오페라극장 등 타격…민간인 사망",
+   "title_en": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
    "published": "2026-12-03T06:01+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-   "published": "2026-12-03T05:58+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
-   "published": "2026-12-03T05:51+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Where Chinese A.I. Goes From Here",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
-   "published": "2026-12-03T05:51+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
-   "published": "2026-12-03T05:34+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "EU citizens to face lottery for UK youth mobility scheme visas",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
-   "published": "2026-12-03T05:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Bluebottle forecasting app takes the sting out of trips to the beach",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/bluebottle-watch-app-helping-swimmers-jellyfish-stingers",
-   "published": "2026-12-03T04:18+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Union leaders urge business secretary to scrap strict strike ballot requirements",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/02/union-leaders-urge-business-secretary-to-scrap-strict-strike-ballot-requirements",
-   "published": "2026-12-03T04:17+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
-   "published": "2026-12-03T04:10+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
+   "category": "러시아·우크라이나",
+   "title": "우크라이나 \"러시아 드론 공격으로 8명 사망…키이우 독일대사관도 파손\"",
+   "title_en": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-03T04:01+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
-   "published": "2026-12-03T04:00+09:00"
+   "category": "러시아·우크라이나",
+   "title": "루비오 \"우크라이나 전쟁, 다른 나라로 번질 위험\"",
+   "title_en": "Rubio warns Ukraine war risks spreading into other countries",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-03T02:43+09:00"
   },
   {
-   "category": "Al Jazeera",
-   "title": "US Congress passes a new Epstein files bill. What would it do?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
-   "published": "2026-12-03T06:01+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
-   "published": "2026-12-03T05:56+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Jensen Huang jokes on stage as he surprises Nvidia conference",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
-   "published": "2026-12-03T05:50+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Rubio: Russia-Ukraine war could spread across the globe",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
-   "published": "2026-12-03T05:37+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Suspected arson attacks gut two mosques in Texas",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-   "published": "2026-12-03T05:25+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Trump administration clears Syria to receive military assistance",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
-   "published": "2026-12-03T05:22+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
-   "published": "2026-12-03T06:05+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "published": "2026-12-03T06:04+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "다우, 2025년 5월 이후 최장 연속 상승…나스닥은 기술주 약세에 하락",
+   "title_en": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
    "published": "2026-12-03T06:02+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "젠슨 황, GTC 무대서 퇴진 농담 \"2주 정도 엔비디아가 그리웠다\"",
+   "title_en": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "published": "2026-12-03T06:04+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "워런 버핏 추모: 워시·다이먼 등 재계 지도자들 '투자 전설' 애도",
+   "title_en": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
    "published": "2026-12-03T05:50+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "워런 버핏과의 점심에서 배운 인덱스펀드의 교훈",
+   "title_en": "At a Lunch With Warren Buffett, Lessons About Index Funds",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
+   "published": "2026-12-03T06:02+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "트럼프 행정부, 인허가 개혁법 통과 뒤 재생에너지 제동 중단 시사",
+   "title_en": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "published": "2026-12-03T05:25+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "미 국가안보국 \"AI 발견으로 보안 위험 커져…암호화 업그레이드 서둘러야\"",
+   "title_en": "NSA urges faster encryption upgrades as AI discovery raises security risks",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
    "published": "2026-12-03T05:37+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "중국 AI는 이제 어디로 가나",
+   "title_en": "Where Chinese A.I. Goes From Here",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
+   "published": "2026-12-03T05:51+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "아마존 트위치 CEO, 4년 만에 사임 예정",
+   "title_en": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+   "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+   "published": "2026-12-03T06:05+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트의 네타냐후 축출, 랍비 두 명 손에 달렸을 수도",
+   "title_en": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+   "published": "2026-12-03T05:51+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "구테흐스, 임기 말 가자 평화의 장애물 지적",
+   "title_en": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
+   "published": "2026-12-03T05:56+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "트럼프 행정부, 시리아에 군사 지원 승인",
+   "title_en": "Trump administration clears Syria to receive military assistance",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
+   "published": "2026-12-03T05:22+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "모리타니 앞바다 선박 사고, 수백 명 사망 우려 속 혼선",
+   "title_en": "Confusion as hundreds feared dead in boat incident off Mauritania",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-03T05:42+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미 의회, 새 엡스타인 파일 법안 통과…무엇이 달라지나",
+   "title_en": "US Congress passes a new Epstein files bill. What would it do?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
+   "published": "2026-12-03T06:01+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "스페인 극우 복스당, 대규모 추방 계획에 재계 반발 직면",
+   "title_en": "Spain’s far-right Vox faces business lobby pushback over mass deportation plans",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans",
+   "published": "2026-12-03T04:01+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미 텍사스 모스크 2곳, 방화 의심 화재로 전소",
+   "title_en": "Suspected arson attacks gut two mosques in Texas",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
    "published": "2026-12-03T05:25+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "세네갈 송코 총리와 파예 대통령의 정치적 균열",
+   "title_en": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+   "published": "2026-12-03T05:58+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "파라과이 전 영부인, 우에노 은행 파산 관련 돈세탁 혐의 기소",
+   "title_en": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-03T02:17+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "영국 청년 이동 비자, EU 시민은 추첨으로 선발",
+   "title_en": "EU citizens to face lottery for UK youth mobility scheme visas",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/02/eu-citizens-face-lottery-uk-youth-mobility-scheme-visas",
+   "published": "2026-12-03T05:00+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "호주 오지 땅, 영국 가문 기부로 거대 야생동물 보호구역 된다",
+   "title_en": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
+   "published": "2026-12-03T04:00+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역)"
   },
   {
    "label": "수집 시각",
