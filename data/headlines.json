@@ -1,250 +1,186 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-   "title_en": "",
+   "category": "젠슨 황 상원 청문회",
+   "title": "젠슨 황, 혹독한 상원 청문회서 \"AI 칩 중국 밀반입 가능성 높다\"",
+   "title_en": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-04T05:11+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T05:08+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T04:10+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T04:07+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "China seeks to regulate relationships between humans and robots",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T03:53+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T03:50+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-   "published": "2026-12-04T06:02+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
-   "published": "2026-12-04T06:02+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-   "published": "2026-12-04T05:56+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Prepping Goes Mainstream",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
-   "published": "2026-12-04T05:40+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-   "published": "2026-12-04T05:21+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
-   "published": "2026-12-04T05:01+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-   "published": "2026-12-04T05:12+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-   "published": "2026-12-04T05:07+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-   "published": "2026-12-04T05:06+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-   "published": "2026-12-04T05:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-   "published": "2026-12-04T04:22+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-   "title_en": "",
+   "category": "젠슨 황 상원 청문회",
+   "title": "상원 청문회서 젠슨 황에 \"미국을 팔아넘겼다\" 비판",
+   "title_en": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
    "published": "2026-12-04T04:17+09:00"
   },
   {
-   "category": "Al Jazeera",
-   "title": "Masked French police attack protesters outside high school",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss",
-   "published": "2026-12-04T05:52+09:00"
+   "category": "젠슨 황 상원 청문회",
+   "title": "젠슨 황 \"보안 인가는 있었지만 내연 관계는 신고 안 해\"",
+   "title_en": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+   "published": "2026-12-04T05:01+09:00"
   },
   {
-   "category": "Al Jazeera",
-   "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
-   "published": "2026-12-04T05:49+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-   "title_en": "",
+   "category": "젠슨 황 상원 청문회",
+   "title": "엔비디아 젠슨 황 상원 증언 핵심 정리",
+   "title_en": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
    "published": "2026-12-04T05:45+09:00"
   },
   {
-   "category": "Al Jazeera",
-   "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
-   "published": "2026-12-04T05:30+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Bitcoin plunges on encryption warnings",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
-   "published": "2026-12-04T05:29+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
-   "published": "2026-12-04T05:09+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Bitcoin drops 12% as quantum security worries grow",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-   "published": "2026-12-04T06:06+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares: Live updates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-   "published": "2026-12-04T06:02+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-   "published": "2026-12-04T05:59+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-   "published": "2026-12-04T05:55+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-   "title_en": "",
+   "category": "젠슨 황 상원 청문회",
+   "title": "젠슨 황 청문회, 의회 조사의 시작일 뿐",
+   "title_en": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
    "published": "2026-12-04T05:37+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "다우 7일 연속 상승 마감…엔비디아 약세에도 나스닥은 상승",
+   "title_en": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares: Live updates",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "published": "2026-12-04T06:02+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "양자컴퓨터 보안 우려 커지며 비트코인 12% 급락",
+   "title_en": "Bitcoin drops 12% as quantum security worries grow",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "published": "2026-12-04T06:06+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "트럼프, 에너지 사업 속도 내는 인허가 개혁법 서명",
+   "title_en": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+   "published": "2026-12-04T05:59+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "아마존, 로켓 부족 속 베이조스의 블루오리진과 위성 발사 120회 계약",
+   "title_en": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+   "published": "2026-12-04T05:55+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "AI 쇼핑 에이전트 인기 급증…블랙프라이데이 매출은 대체로 부진",
+   "title_en": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
    "published": "2026-12-04T05:11+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아, 키이우 쇼핑센터 공격…잇단 치명적 공습에 혼란",
+   "title_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T05:08+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아, 우크라이나 지원 음모 '녹취록' 두고 영국·프랑스 대사 초치",
+   "title_en": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+   "published": "2026-12-04T05:00+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트, 정치적 걸림돌 넘고 네타냐후 축출 박차",
+   "title_en": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+   "published": "2026-12-04T06:02+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "미국, 가자에 국제군 500명 파견 계획…팔레스타인인 겨울 구호는 없어",
+   "title_en": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+   "published": "2026-12-04T05:06+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "레바논 정부, 무기 반입 둘러싼 헤즈볼라와 충돌로 시험대",
+   "title_en": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+   "published": "2026-12-04T04:22+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "시리아 \"해군 사령관, 사우디 훈련 중 사망\"…후티는 공격 주장",
+   "title_en": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T04:10+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "중국, 인간과 로봇의 관계 규제 추진",
+   "title_en": "China seeks to regulate relationships between humans and robots",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T03:53+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "교황청 보고서 \"수녀·수사 다수가 상급자에게 학대당해\"",
+   "title_en": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
+   "published": "2026-12-04T05:09+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "에티오피아, 아비 총리의 대통령 취임 계획 지지",
+   "title_en": "Ethiopia backs plans for Prime Minister Abiy to become president",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T03:50+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "러시아 대사관, ICE에 구금된 자국 기자 '즉각 석방' 요구",
+   "title_en": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+   "published": "2026-12-04T05:12+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "프랑스 경찰, 고등학교 앞 시위대 강경 진압",
+   "title_en": "Masked French police attack protesters outside high school",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss",
+   "published": "2026-12-04T05:52+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "헌책방 살리는 수상한 대량 주문…AI 모델 학습용 의혹",
+   "title_en": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+   "published": "2026-12-04T05:56+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역)"
   },
   {
    "label": "수집 시각",
