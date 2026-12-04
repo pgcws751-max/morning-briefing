@@ -1,164 +1,268 @@
 {
  "rows": [
   {
-   "category": "AI·반도체 급락",
-   "title": "엔비디아 주도 기술주 매도세…다우 400포인트 가까이 하락, 나스닥 2% 급락",
-   "title_en": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off: Live updates",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "published": "2026-12-05T06:02+09:00"
-  },
-  {
-   "category": "AI·반도체 급락",
-   "title": "WSJ \"오픈AI 4분기 매출 부진\" 보도에 네오클라우드·반도체주 폭락",
+   "category": "AI·엔비디아 청문회",
+   "title": "WSJ 오픈AI 4분기 매출 부진 보도에 네오클라우드·반도체주 폭락",
    "title_en": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "published": "2026-12-05T06:04+09:00"
+   "published": "2026-12-05T07:04+09:00"
   },
   {
-   "category": "AI·반도체 급락",
-   "title": "의회 증언 뒤 젠슨 황 엔비디아 재퇴진 가능성 커져",
-   "title_en": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "category": "AI·엔비디아 청문회",
+   "title": "엔비디아 \"분기 실적 보고서 제출 늦어질 것\"",
+   "title_en": "Nvidia says quarterly earnings filing will be delayed",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "published": "2026-12-05T05:45+09:00"
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "published": "2026-12-05T06:58+09:00"
   },
   {
-   "category": "AI·반도체 급락",
-   "title": "오픈AI, 직원들에게 \"상장사로서의 압박을 정면으로 받아들여야\"",
+   "category": "AI·엔비디아 청문회",
+   "title": "AI 우려 이어지며 엔비디아 주가 급락, 미국 증시 하락",
+   "title_en": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+   "published": "2026-12-05T06:14+09:00"
+  },
+  {
+   "category": "AI·엔비디아 청문회",
+   "title": "트럼프, 의회 청문회서 집중 추궁받은 엔비디아 CEO 젠슨 황 옹호",
+   "title_en": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+   "published": "2026-12-05T06:13+09:00"
+  },
+  {
+   "category": "AI·엔비디아 청문회",
+   "title": "오픈AI, 직원들에게 \"상장사로서의 압박을 받아들여야\"",
    "title_en": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
    "published": "2026-12-05T05:51+09:00"
   },
   {
-   "category": "AI·반도체 급락",
-   "title": "엔비디아 주식 살까? 다른 종목이 더 안정적인 수익",
-   "title_en": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-   "published": "2026-12-05T04:51+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "TSMC, 트럼프 연설 앞두고 애리조나 반도체 투자 1,000억 달러 추가",
-   "title_en": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "category": "AI·엔비디아 청문회",
+   "title": "케빈 크레이머 상원의원 \"젠슨 황, 중국과 너무 가까워\"",
+   "title_en": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "published": "2026-12-05T05:17+09:00"
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "published": "2026-12-04T22:39+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "고용시장 제자리…노동력 감소와 채용 둔화 맞물려",
-   "title_en": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-   "published": "2026-12-05T02:57+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "라가르드 ECB 총재, 세계경제포럼(다보스포럼) 수장으로 선임",
-   "title_en": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
-   "published": "2026-12-05T05:19+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "비트코인, 양자컴퓨터 위협 대비 시간과의 싸움",
-   "title_en": "Bitcoin faces a race against time to prepare for quantum threat",
+   "category": "AI·엔비디아 청문회",
+   "title": "젠슨 황의 혹독한 청문회는 시작일 뿐…엔비디아 앞에 놓인 일",
+   "title_en": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-   "published": "2026-12-05T05:52+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "러시아 핵무기 핵심 연구시설서 폭발…5명 사망",
-   "title_en": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-   "published": "2026-12-05T03:14+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "영국 버넘·프랑스 마크롱, 칼리닌그라드 음모설은 러시아의 '조잡한 허위정보'라고 반박",
-   "title_en": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-   "published": "2026-12-05T03:49+09:00"
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+   "published": "2026-12-04T21:26+09:00"
   },
   {
    "category": "중동",
-   "title": "가디 아이젠코트, 네타냐후 대신 이스라엘 이끌 수 있을까",
+   "title": "루이스 해밀턴, 가자지구 홍수 피해에 긴급 국제 구호 촉구",
+   "title_en": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc",
+   "published": "2026-12-05T06:27+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "헤즈볼라, 레바논에서 영향력 잃고 있나",
+   "title_en": "Trump joins TSMC groundbreaking for Arizona chip campus",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
+   "published": "2026-12-05T06:02+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "가디 아이젠코트, 네타냐후 뒤이어 이스라엘 이끌 수 있을까",
    "title_en": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader",
    "published": "2026-12-05T05:21+09:00"
   },
   {
    "category": "중동",
-   "title": "전쟁 수개월째 이란, 경제협력기구 정상회의 열고 공동 협력 모색",
-   "title_en": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-   "published": "2026-12-05T05:05+09:00"
+   "title": "아이젠코트 \"다음 주 안에 이스라엘 새 정부 구성 희망\"",
+   "title_en": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+   "published": "2026-12-05T02:47+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 \"시리아 남부서 무장 대원 사살\"",
+   "title_en": "Israel Says It Killed Armed Militants in Southern Syria",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+   "published": "2026-12-05T02:28+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "영·프 \"버넘-마크롱 통화 주장한 러시아, 새로운 바닥 찍었다\"",
+   "title_en": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
+   "published": "2026-12-05T03:34+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아 핵 연구소서 폭발로 5명 사망, 당국 발표",
+   "title_en": "Five killed in explosion at Russian nuclear centre, officials say",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+   "published": "2026-12-05T03:19+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아 역외영토 칼리닌그라드, 나토 화약고로 다시 주목받는 이유",
+   "title_en": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+   "published": "2026-12-05T01:56+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "크렘린, 믿기 어려운 '녹취록' 내세워 유럽의 우크라이나 협상 참여 차단",
+   "title_en": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+   "published": "2026-12-05T01:33+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "우크라이나, 전선 교착 깰 수 있을까…지휘관들의 구상",
+   "title_en": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "published": "2026-12-05T01:14+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "흑해 해운 공격에 우크라이나·러시아 식량 수출 막혀",
+   "title_en": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+   "published": "2026-12-04T20:19+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "TSMC, 트럼프 연설 앞두고 애리조나 반도체 공장 투자 1천억 달러 추가",
+   "title_en": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "published": "2026-12-05T07:03+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "비트코인, 양자 컴퓨터 위협 대비 시간과의 싸움",
+   "title_en": "Bitcoin faces a race against time to prepare for quantum threat",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+   "published": "2026-12-05T06:28+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "미국 11월 일자리 예상 밖 6천 개 감소…연준 금리 결정 앞둬",
+   "title_en": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+   "published": "2026-12-04T23:59+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "OECD \"세계 경제 완충력 약해져…AI 매도세가 성장 저해할 수도\"",
+   "title_en": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "published": "2026-12-04T22:57+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "월가, 밤샘 주식 거래 도입한다",
+   "title_en": "Wall Street to launch all-night share trading",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
+   "published": "2026-12-04T22:26+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "억만장자 수 사상 최대, 대형 은행 발표",
+   "title_en": "Number of billionaires hits record high, banking giant says",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+   "published": "2026-12-04T10:51+09:00"
   },
   {
    "category": "국제",
-   "title": "트럼프 전 보좌관 존 볼턴, 기밀 취급 부실로 수감",
+   "title": "우즈베키스탄 대통령 딸, 집권당 대표로 선출",
+   "title_en": "Daughter of Uzbekistan’s president elected governing party leader",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader",
+   "published": "2026-12-05T06:33+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "2026년 미국인 약 3천만 명 건강보험 미가입: CDC",
+   "title_en": "Colombia arrests three linked to bombing attacks on media outlets",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets",
+   "published": "2026-12-05T06:12+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "쿠바, 전단 살포한 비행기에 '영공 침범' 규탄",
+   "title_en": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
+   "published": "2026-12-05T05:54+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "트럼프 전 보좌관 존 볼턴, 기밀 자료 부실 취급으로 수감",
    "title_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
    "published": "2026-12-05T05:13+09:00"
   },
   {
    "category": "국제",
-   "title": "쿠바 아바나 상공에 정부 전복 촉구 전단 살포…긴장 고조",
-   "title_en": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+   "title": "인도네시아 파푸아 독립운동 관련 폭동으로 최소 64명 사망",
+   "title_en": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+   "published": "2026-12-04T23:46+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "네팔 여름 홍수 공식 사망자 5천 명 넘어",
+   "title_en": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-   "published": "2026-12-05T04:17+09:00"
+   "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+   "published": "2026-12-04T21:38+09:00"
   },
   {
    "category": "국제",
-   "title": "미 대법원, 포트후드 총격범 니달 하산 사형 집행 중단 요청 기각",
-   "title_en": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
-   "published": "2026-12-05T05:29+09:00"
+   "title": "베네수엘라 2024년 대선 승자 에드문도 곤살레스 귀국",
+   "title_en": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+   "published": "2026-12-04T16:45+09:00"
   },
   {
    "category": "국제",
-   "title": "영국 국민연금·양육비 사이트, 사이버 공격 뒤 복구",
-   "title_en": "State pension and child maintenance sites back online after cyber-attack",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T04:29+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "영국해협 건너던 소형 보트서 소녀 사망",
-   "title_en": "Girl dies after incident on small boat trying to cross Channel",
+   "title": "캐나다 카니 총리, 2030 배출 목표 폐기…하원은 인프라 신속 추진법 통과",
+   "title_en": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-   "published": "2026-12-05T03:08+09:00"
+   "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+   "published": "2026-12-04T14:24+09:00"
   },
   {
    "category": "국제",
-   "title": "스웨덴 기후학자 안드레아스 말름, 체포 뒤 프랑스서 추방",
-   "title_en": "Swedish climate academic Andreas Malm expelled from France after arrest",
+   "title": "홍콩 법원, 인플루언서 애비 초이 살해 혐의로 전남편·시댁 식구 유죄 판결",
+   "title_en": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-   "published": "2026-12-05T02:33+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "수단 하르툼에 모기떼 기승…당국 방역 강화",
-   "title_en": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-   "published": "2026-12-05T05:33+09:00"
+   "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+   "published": "2026-12-04T14:24+09:00"
   }
  ],
  "meta": [
@@ -168,7 +272,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-05T06:06+09:00"
+   "value": "2026-12-05T07:05+09:00"
   }
  ]
 }
