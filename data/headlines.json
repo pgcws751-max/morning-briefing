@@ -1,278 +1,254 @@
 {
  "rows": [
   {
-   "category": "AI·엔비디아 청문회",
-   "title": "젠슨 황 청문회 요점: 엔비디아 CEO 심문으로 본 수사 확대 조짐",
-   "title_en": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-   "published": "2026-12-04T06:59+09:00"
-  },
-  {
-   "category": "AI·엔비디아 청문회",
-   "title": "젠슨 황, 혹독한 상원 청문회서 \"AI 칩, 중국으로 밀반입됐다\"",
-   "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "category": "BBC",
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-   "published": "2026-12-04T06:35+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T19:18+09:00"
   },
   {
-   "category": "AI·엔비디아 청문회",
-   "title": "테크 기업들, AI 위협에 맞선 고도 보안 시급하다고 촉구",
-   "title_en": "Tech companies issue urgent call for advanced security over AI threat",
+   "category": "BBC",
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
-   "published": "2026-12-03T23:55+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T19:09+09:00"
   },
   {
-   "category": "AI·엔비디아 청문회",
-   "title": "테크 기업들의 암호화 경고에 시장 긴장…투자자가 알아야 할 점",
-   "title_en": "Tech companies give markets a scare about encryption. What investors need to know",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-   "published": "2026-12-03T23:13+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "가자 병원들 연료난…환자 생명 위태",
-   "title_en": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
-   "published": "2026-12-04T06:12+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "에이젠코트, 네타냐후 축출 위한 이스라엘 정치적 걸림돌 넘어",
-   "title_en": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-   "published": "2026-12-04T06:02+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "시리아 \"사우디 훈련 중 해군 사령관 사망\"…후티는 공격 주장",
-   "title_en": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+   "category": "BBC",
+   "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
-   "published": "2026-12-04T04:10+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T18:35+09:00"
   },
   {
-   "category": "중동",
-   "title": "가자지구 폭우로 홍수 재발…소년 익사, 수천 명 피란",
-   "title_en": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+   "category": "BBC",
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
-   "published": "2026-12-03T23:52+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T18:21+09:00"
   },
   {
-   "category": "중동",
-   "title": "이스라엘 새 연립정부 구성 경쟁, 최후통첩에 제동",
-   "title_en": "Race to form new Israeli governing coalition hit by ultimatum",
+   "category": "BBC",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
-   "published": "2026-12-03T22:51+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T16:16+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "러시아, 쇼핑센터 공격…잇단 치명적 공습에 키이우 혼란",
-   "title_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "category": "BBC",
+   "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-   "published": "2026-12-04T05:08+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T16:12+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "러시아 공습, 오페라 극장 포함 키이우 타격…민간인 사망",
-   "title_en": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+   "category": "New York Times",
+   "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-   "published": "2026-12-04T02:34+09:00"
+   "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+   "published": "2026-12-04T19:44+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "우크라이나, 전선 교착 깰 수 있을까…지휘관들의 구상",
-   "title_en": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+   "category": "New York Times",
+   "title": "Here’s the latest.",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-   "published": "2026-12-03T22:48+09:00"
+   "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+   "published": "2026-12-04T19:43+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "앤트로픽 8% 상승, 공모가 111.50달러 웃돌며 마감",
-   "title_en": "Anthropic rises 8%, closing above $111.50 debut price",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-   "published": "2026-12-04T06:40+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "다우 7거래일 연속 상승 행진 멈춰…엔비디아 약세에도 나스닥은 상승",
-   "title_en": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-   "published": "2026-12-04T06:34+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "트럼프 \"연준 회의 앞두고 워시에게서 전화 받아\"",
-   "title_en": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "published": "2026-12-04T06:13+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "트럼프, 에너지 사업 가속·환경 심사 간소화하는 인허가 개혁법 서명",
-   "title_en": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-   "published": "2026-12-04T05:59+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "아마존, 로켓 공급난 속 베이조스의 블루오리진과 발사 120회 계약",
-   "title_en": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-   "published": "2026-12-04T05:55+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "암호화 경고에 비트코인 급락",
-   "title_en": "Bitcoin plunges on encryption warnings",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings",
-   "published": "2026-12-04T05:29+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "테슬라·스페이스X, 크리스마스까지 합병 발표 목표…CNBC 소식통",
-   "title_en": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "published": "2026-12-04T04:55+09:00"
-  },
-  {
-   "category": "한반도",
-   "title": "서울의 보기 드문 '돈 카를로'…한국 오페라의 커지는 위상 반영",
-   "title_en": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+   "category": "New York Times",
+   "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-   "published": "2026-12-04T00:18+09:00"
+   "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+   "published": "2026-12-04T19:02+09:00"
   },
   {
-   "category": "국제",
-   "title": "교황청 보고서 \"수도회 구성원들 학대에 취약\" 경고",
-   "title_en": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+   "category": "New York Times",
+   "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-   "published": "2026-12-04T05:21+09:00"
+   "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+   "published": "2026-12-04T19:02+09:00"
   },
   {
-   "category": "국제",
-   "title": "베네수엘라 2024년 대선 승자 에드문도 곤살레스 귀국 예정",
-   "title_en": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+   "category": "New York Times",
+   "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-   "published": "2026-12-04T04:57+09:00"
+   "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+   "published": "2026-12-04T19:02+09:00"
   },
   {
-   "category": "국제",
-   "title": "에티오피아 아비 아머드 총리, 개헌 속 대통령 취임 예정",
-   "title_en": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
-   "published": "2026-12-04T04:04+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "중국, 인간과 로봇의 관계 규제 추진",
-   "title_en": "China seeks to regulate relationships between humans and robots",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
-   "published": "2026-12-04T03:53+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "미국인 수백만 명, 의료비 감당하려 생필품 포기…설문",
-   "title_en": "Millions in US skip essentials to afford healthcare, survey finds",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/3/millions-in-us-skip-essentials-to-afford-healthcare-survey-finds",
-   "published": "2026-12-04T03:48+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "도쿄 역에서 여학생 밀어 숨지게 한 혐의로 중국인 남성 기소",
-   "title_en": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+   "category": "New York Times",
+   "title": "How to Get Your Ski Gear to the Mountain",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-   "published": "2026-12-04T02:55+09:00"
+   "url": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
+   "published": "2026-12-04T19:01+09:00"
   },
   {
-   "category": "국제",
-   "title": "범죄 마약 조직, 브라질 아마존 장악력 강화…보고서",
-   "title_en": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+   "category": "The Guardian",
+   "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-   "published": "2026-12-04T02:27+09:00"
+   "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+   "published": "2026-12-04T19:14+09:00"
   },
   {
-   "category": "국제",
-   "title": "모디, 수개월 진통 끝에 인도 권력 장악력 재확인",
-   "title_en": "Modi Reasserts Grip on Power in India After Months of Struggle",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
-   "published": "2026-12-04T00:37+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "노르웨이, 이례적으로 노벨평화상 위원장 해임",
-   "title_en": "Norway ousts Nobel Peace Prize chair in rare move",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
-   "published": "2026-12-04T00:17+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "인도네시아 파푸아, 독립기념일 시위 관련 폭력으로 최소 38명 사망",
-   "title_en": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+   "category": "The Guardian",
+   "title": "Five killed in fire at Russian nuclear research centre",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-   "published": "2026-12-03T22:55+09:00"
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "published": "2026-12-04T18:50+09:00"
   },
   {
-   "category": "국제",
-   "title": "기록적 엘니뇨로 세계 기온 사상 최고치",
-   "title_en": "Record-breaking El Niño pushes global temperatures to new heights",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
-   "published": "2026-12-03T18:49+09:00"
+   "category": "The Guardian",
+   "title": "Record rainfall in California triggers widespread flooding and mudslides",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+   "published": "2026-12-04T18:32+09:00"
   },
   {
-   "category": "국제",
-   "title": "네팔, 8월 홍수 사망자 수천 명 추가 확인",
-   "title_en": "Nepal confirms thousands more deaths from August floods",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
-   "published": "2026-12-03T18:28+09:00"
+   "category": "The Guardian",
+   "title": "Number of youth mobility scheme places in UK for each EU country revealed",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+   "published": "2026-12-04T18:12+09:00"
   },
   {
-   "category": "국제",
-   "title": "스페인 경찰, 페드로 산체스 총리 수사 요청",
-   "title_en": "Spanish Police Ask to Investigate Pedro Sánchez",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
-   "published": "2026-12-03T16:33+09:00"
+   "category": "The Guardian",
+   "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+   "published": "2026-12-04T16:59+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+   "published": "2026-12-04T16:38+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Iraq’s prime minister has authority, but he is still searching for control",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss",
+   "published": "2026-12-04T19:25+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+   "published": "2026-12-04T19:24+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss",
+   "published": "2026-12-04T19:11+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
+   "published": "2026-12-04T18:39+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss",
+   "published": "2026-12-04T18:32+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Philippine VP Sara Duterte testifies at impeachment trial",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
+   "published": "2026-12-04T18:23+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/five-staff-at-russian-nuclear-arms-research-facility-killed-in-unspecified-incident.html",
+   "published": "2026-12-04T19:46+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "published": "2026-12-04T19:35+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "published": "2026-12-04T19:02+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+   "published": "2026-12-04T18:07+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Indonesia’s sovereign wealth fund courts global investors across strategic sectors",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/indonesia-sovereign-wealth-fund-investment.html",
+   "published": "2026-12-04T17:38+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "South Korea's Kospi reverses course to plunge after flirting with bull market territory",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
+   "published": "2026-12-04T16:08+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-04T07:05+09:00"
+   "value": "2026-12-04T19:48+09:00"
   }
  ]
 }
