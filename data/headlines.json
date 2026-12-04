@@ -1,250 +1,170 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T06:00+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T05:54+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T05:13+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "State pension and child maintenance sites back online after cyber-attack",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T04:29+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T04:02+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T03:34+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
-   "published": "2026-12-05T05:17+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-   "published": "2026-12-05T04:51+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-   "published": "2026-12-05T04:17+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
-   "published": "2026-12-05T03:17+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-   "published": "2026-12-05T03:14+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-   "published": "2026-12-05T02:57+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Burnham delays water industry bill after demanding route to public ownership",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-   "published": "2026-12-05T04:37+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-   "published": "2026-12-05T04:14+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-   "published": "2026-12-05T03:49+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-   "published": "2026-12-05T03:38+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Girl dies after incident on small boat trying to cross Channel",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-   "published": "2026-12-05T03:08+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-   "published": "2026-12-05T02:33+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-   "published": "2026-12-05T05:33+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
-   "published": "2026-12-05T05:29+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
-   "published": "2026-12-05T05:21+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
-   "published": "2026-12-05T05:19+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-   "published": "2026-12-05T05:05+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
-   "published": "2026-12-05T04:34+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "published": "2026-12-05T06:04+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off: Live updates",
-   "title_en": "",
+   "category": "AI·반도체 급락",
+   "title": "엔비디아 주도 기술주 매도세…다우 400포인트 가까이 하락, 나스닥 2% 급락",
+   "title_en": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
    "published": "2026-12-05T06:02+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Bitcoin faces a race against time to prepare for quantum threat",
-   "title_en": "",
+   "category": "AI·반도체 급락",
+   "title": "WSJ \"오픈AI 4분기 매출 부진\" 보도에 네오클라우드·반도체주 폭락",
+   "title_en": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-   "published": "2026-12-05T05:52+09:00"
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "published": "2026-12-05T06:04+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-   "published": "2026-12-05T05:51+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "title_en": "",
+   "category": "AI·반도체 급락",
+   "title": "의회 증언 뒤 젠슨 황 엔비디아 재퇴진 가능성 커져",
+   "title_en": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
    "published": "2026-12-05T05:45+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "title_en": "",
+   "category": "AI·반도체 급락",
+   "title": "오픈AI, 직원들에게 \"상장사로서의 압박을 정면으로 받아들여야\"",
+   "title_en": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+   "published": "2026-12-05T05:51+09:00"
+  },
+  {
+   "category": "AI·반도체 급락",
+   "title": "엔비디아 주식 살까? 다른 종목이 더 안정적인 수익",
+   "title_en": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+   "published": "2026-12-05T04:51+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "TSMC, 트럼프 연설 앞두고 애리조나 반도체 투자 1,000억 달러 추가",
+   "title_en": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
    "published": "2026-12-05T05:17+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "고용시장 제자리…노동력 감소와 채용 둔화 맞물려",
+   "title_en": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+   "published": "2026-12-05T02:57+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "라가르드 ECB 총재, 세계경제포럼(다보스포럼) 수장으로 선임",
+   "title_en": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+   "published": "2026-12-05T05:19+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "비트코인, 양자컴퓨터 위협 대비 시간과의 싸움",
+   "title_en": "Bitcoin faces a race against time to prepare for quantum threat",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+   "published": "2026-12-05T05:52+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아 핵무기 핵심 연구시설서 폭발…5명 사망",
+   "title_en": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+   "published": "2026-12-05T03:14+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "영국 버넘·프랑스 마크롱, 칼리닌그라드 음모설은 러시아의 '조잡한 허위정보'라고 반박",
+   "title_en": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
+   "published": "2026-12-05T03:49+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "가디 아이젠코트, 네타냐후 대신 이스라엘 이끌 수 있을까",
+   "title_en": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+   "published": "2026-12-05T05:21+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "전쟁 수개월째 이란, 경제협력기구 정상회의 열고 공동 협력 모색",
+   "title_en": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+   "published": "2026-12-05T05:05+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "트럼프 전 보좌관 존 볼턴, 기밀 취급 부실로 수감",
+   "title_en": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-05T05:13+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "쿠바 아바나 상공에 정부 전복 촉구 전단 살포…긴장 고조",
+   "title_en": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+   "published": "2026-12-05T04:17+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미 대법원, 포트후드 총격범 니달 하산 사형 집행 중단 요청 기각",
+   "title_en": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+   "published": "2026-12-05T05:29+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "영국 국민연금·양육비 사이트, 사이버 공격 뒤 복구",
+   "title_en": "State pension and child maintenance sites back online after cyber-attack",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-05T04:29+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "영국해협 건너던 소형 보트서 소녀 사망",
+   "title_en": "Girl dies after incident on small boat trying to cross Channel",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+   "published": "2026-12-05T03:08+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "스웨덴 기후학자 안드레아스 말름, 체포 뒤 프랑스서 추방",
+   "title_en": "Swedish climate academic Andreas Malm expelled from France after arrest",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+   "published": "2026-12-05T02:33+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "수단 하르툼에 모기떼 기승…당국 방역 강화",
+   "title_en": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+   "published": "2026-12-05T05:33+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역)"
   },
   {
    "label": "수집 시각",
