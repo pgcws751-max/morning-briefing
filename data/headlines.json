@@ -1,250 +1,242 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T06:02+09:00"
+   "category": "중국",
+   "title": "미국의 위험 경고 속 중국 내 외국 기업인들 우려 커져…中 \"美가 기업 환경 깎아내려\"",
+   "title_en": "Foreign executives' concerns grow over China as US warns of risks",
+   "source": "ABC News (AP)",
+   "url": "https://abcnews.com/US/wireStory/foreign-executives-concerns-grow-china-us-warns-risks-138683954",
+   "published": "2026-12-05T09:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T05:46+09:00"
+   "category": "중국",
+   "title": "美 크레이머 상원의원 \"젠슨 황, 중국과 너무 가까워\"",
+   "title_en": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "published": "2026-12-04T22:39+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T05:30+09:00"
+   "category": "중국",
+   "title": "홍콩 항셍 1.17% 하락…광학·AI주 주도로 4일 연속 약세",
+   "title_en": "Hong Kong Stock Exchange: Hang Seng Drops 1.17% to 22,272.52 as Optical and AI Stocks Lead a Fourth Straight Loss",
+   "source": "BB Times",
+   "url": "https://bbntimes.com/financial/hong-kong-stock-exchange-hang-seng-drops-1-17-to-22-272-52-as-optical-and-ai-stocks-lead-a-fourth-straight-loss",
+   "published": "2026-12-04T17:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Greece tax site temporarily taken offline over cyber-attack",
-   "title_en": "",
+   "category": "중국",
+   "title": "젠슨 황, 상원 청문회서 \"AI 칩 중국으로 밀반입됐다\"",
+   "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T05:16+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+   "published": "2026-12-04T16:16+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "title_en": "",
+   "category": "중국",
+   "title": "중국, 인간과 로봇의 관계 규제 추진",
+   "title_en": "China seeks to regulate relationships between humans and robots",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+   "published": "2026-12-04T03:53+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "텐센트·알리바바·바이트댄스, 美 규제 뒤 엔비디아 예산을 국산 칩으로 전환",
+   "title_en": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+   "source": "SCMP",
+   "url": "https://scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+   "published": "2026-12-02T12:00+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "美 국무부 \"대만, 중국 위협 없이 민주주의 누려야\"…지방선거 뒤 中에 압박 중단 촉구",
+   "title_en": "US says Taiwan must be able to exercise its democracy free from Chinese intimidation",
+   "source": "Reuters",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation",
+   "published": "2026-12-02T08:00+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "호르무즈 해협서 미군 전투기 격추…조종사 구조",
+   "title_en": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-06T04:04+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Hezbollah says it is launching political movement to defend its existence",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T03:55+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-   "published": "2026-12-06T05:38+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-   "title_en": "",
+   "category": "중동",
+   "title": "후티의 석유·금융 시설 공격에 경제 지키기 안간힘 쓰는 사우디",
+   "title_en": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
    "published": "2026-12-06T05:35+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-   "published": "2026-12-06T04:59+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-   "published": "2026-12-06T04:15+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-   "published": "2026-12-06T02:13+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-   "published": "2026-12-06T00:13+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Two men die during Channel crossing, taking toll to three in two days",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-   "published": "2026-12-06T04:55+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-   "published": "2026-12-06T04:32+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "US executes Fort Hood shooter by military firing squad",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-   "published": "2026-12-06T04:29+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-   "published": "2026-12-06T04:15+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-   "published": "2026-12-06T04:09+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-   "published": "2026-12-06T04:00+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-   "published": "2026-12-06T05:34+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-   "published": "2026-12-06T05:34+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Hezbollah supporters block roads in protest over disarmament",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
-   "published": "2026-12-06T05:31+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Is Iran’s influence weakening in Iraq?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-   "published": "2026-12-06T05:06+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-   "published": "2026-12-06T04:56+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
-   "title_en": "",
+   "category": "중동",
+   "title": "12월 6일 시한 다가온 이스라엘 정부 구성…현재 상황은",
+   "title_en": "December 6 deadline looms for Israel’s government: Where do things stand?",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
    "published": "2026-12-06T04:42+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-   "title_en": "",
+   "category": "중동",
+   "title": "헤즈볼라 수장, 레바논 정부와의 대치를 '생존 투쟁'으로 규정",
+   "title_en": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+   "published": "2026-12-06T00:13+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "헤즈볼라 \"존립 지키기 위한 정치 운동 시작\"",
+   "title_en": "Hezbollah says it is launching political movement to defend its existence",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-06T03:55+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "헤즈볼라 지지자들, 무장해제 반대하며 도로 봉쇄",
+   "title_en": "Hezbollah supporters block roads in protest over disarmament",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+   "published": "2026-12-06T05:31+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이라크에서 이란의 영향력은 약해지고 있나",
+   "title_en": "Is Iran’s influence weakening in Iraq?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+   "published": "2026-12-06T05:06+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "엔비디아 분기보고서(10-Q) 지연…젠슨 황 증언 이어 투자자 불안 가중",
+   "title_en": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
    "published": "2026-12-06T06:00+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
-   "published": "2026-12-06T02:47+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "published": "2026-12-06T01:58+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "비트코인 4만1천 달러 아래로…AI 암호 해독 우려에 한 달 새 반토막",
+   "title_en": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
    "published": "2026-12-06T00:23+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Trump names Michael Waltz as White House press secretary",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "앤트로픽·오픈AI \"AI 안전장치 도입 앞당긴다\"",
+   "title_en": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+   "published": "2026-12-06T04:15+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "트럼프 서명 에너지 사업 가속법, 소비자와 기업에 미칠 영향은",
+   "title_en": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "published": "2026-12-06T01:58+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "AP \"워런 버핏, 소규모 장례식 속 안장\"",
+   "title_en": "Warren Buffett buried in 'small ceremony,' according to the AP",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+   "published": "2026-12-06T02:47+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "스카이댄스 새 공동 CEO…일부는 '터미네이터'라 불러",
+   "title_en": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+   "published": "2026-12-06T04:59+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미군, 포트후드 총격범 니달 하산 총살형 집행",
+   "title_en": "US military executes Fort Hood attacker by firing squad",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-06T06:02+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "英 정보기관 수장 \"세계 분쟁들이 서로 얽혀 끝내기 더 어려워져\"",
+   "title_en": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+   "published": "2026-12-06T02:13+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "英 정보기관 수장, AI의 '재앙적 위험'과 사이버 교란 경고",
+   "title_en": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+   "published": "2026-12-05T23:45+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "트럼프, 마이클 왈츠를 백악관 대변인으로 지명",
+   "title_en": "Trump names Michael Waltz as White House press secretary",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
    "published": "2026-12-06T00:01+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
-   "published": "2026-12-05T23:45+09:00"
+   "category": "국제",
+   "title": "파키스탄 광산 사업장 무장세력 공격…인질 8명 사망",
+   "title_en": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+   "published": "2026-12-06T05:38+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "루이지 맨지오니 변호인단, 최대 25년형 요청",
+   "title_en": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-06T05:46+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "그리스 국세청 사이트, 사이버 공격으로 일시 중단",
+   "title_en": "Greece tax site temporarily taken offline over cyber-attack",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-06T05:16+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "영국해협 건너던 남성 2명 사망…이틀 새 3명 숨져",
+   "title_en": "Two men die during Channel crossing, taking toll to three in two days",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+   "published": "2026-12-06T04:55+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "세르비아 학생운동 \"차기 정부, 이스라엘 무기 수출 중단할 것\"",
+   "title_en": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+   "published": "2026-12-06T04:56+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
