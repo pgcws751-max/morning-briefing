@@ -214,33 +214,6 @@
     }));
     if (!names.length) $('sparks').append(el('p', { className: 'err' }, '차트 데이터를 불러오지 못했습니다.'));
 
-    // 뉴스 링크: 휴대폰에서는 크롬 브라우저로 엽니다 (앱 안 브라우저 대신)
-    const ua = navigator.userAgent;
-    const isAndroid = /Android/i.test(ua);
-    const isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-    const newsLink = (url, text) => {
-      if (!/^https:\/\//.test(url)) return el('a', { href: '#' }, text);
-      const rest = url.slice('https://'.length);
-      if (isAndroid) {
-        // 크롬이 없으면 browser_fallback_url로 기본 브라우저에서 엽니다.
-        const href = `intent://${rest}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(url)};end`;
-        return el('a', { href, rel: 'noopener noreferrer' }, text);
-      }
-      const a = el('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, text);
-      if (isIOS) {
-        a.addEventListener('click', (e) => {
-          e.preventDefault();
-          let left = false;
-          const onHide = () => { left = true; };
-          document.addEventListener('visibilitychange', onHide, { once: true });
-          location.href = `googlechromes://${rest}`;
-          // 크롬이 없어서 화면이 그대로면 원래 주소로 엽니다.
-          setTimeout(() => { document.removeEventListener('visibilitychange', onHide); if (!left && !document.hidden) window.open(url, '_blank', 'noopener'); }, 1200);
-        });
-      }
-      return a;
-    };
-
     // 뉴스
     const nrows = n.status === 'fulfilled' ? n.value.rows : [];
     const cats = [...new Set(nrows.map((r) => r.category))];
@@ -253,7 +226,7 @@
         const ul = el('ul');
         items.forEach((x) => {
           const li = el('li');
-          li.append(newsLink(x.url, x.title),
+          li.append(el('a', { href: /^https:\/\//.test(x.url) ? x.url : '#', target: '_blank', rel: 'noopener noreferrer' }, x.title),
             el('p', { className: 'en' }, x.title_en),
             el('p', { className: 'by' }, `${x.source} · ${String(x.published).slice(5, 16).replace('T', ' ')}`));
           ul.append(li);
