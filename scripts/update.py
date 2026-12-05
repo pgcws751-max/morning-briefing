@@ -188,6 +188,8 @@ MARKETS = [
     ("미국", "나스닥", "pt", [("네이버", lambda: naver_world("index", ".IXIC")), ("CNBC", lambda: cnbc(".IXIC")), ("Yahoo", lambda: yahoo("^IXIC"))], False),
     ("한국", "코스피", "pt", [("네이버", lambda: naver_index("KOSPI")), ("Yahoo", lambda: yahoo("^KS11"))], True),
     ("한국", "코스닥", "pt", [("네이버", lambda: naver_index("KOSDAQ")), ("Yahoo", lambda: yahoo("^KQ11"))], True),
+    ("중국", "상하이종합", "pt", [("네이버", lambda: naver_world("index", ".SSEC")), ("CNBC", lambda: cnbc(".SSEC")), ("Yahoo", lambda: yahoo("000001.SS"))], False),
+    ("중국", "항셍", "pt", [("네이버", lambda: naver_world("index", ".HSI")), ("CNBC", lambda: cnbc(".HSI")), ("Yahoo", lambda: yahoo("^HSI"))], False),
     ("종목", "엔비디아", "USD", [("네이버", lambda: naver_world("stock", "NVDA.O")), ("CNBC", lambda: cnbc("NVDA")), ("Yahoo", lambda: yahoo("NVDA"))], True),
 ]
 
