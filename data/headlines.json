@@ -1,250 +1,194 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Runner hurt in Colombia crash improving, say team",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-07T04:42+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Gambian president wins third term in tight election",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-07T03:53+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-07T03:02+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-07T02:18+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-07T02:18+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-07T01:45+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
-   "published": "2026-12-07T05:56+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Breaking Ukraine’s Will",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-   "published": "2026-12-07T05:41+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-   "published": "2026-12-07T05:37+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
-   "published": "2026-12-07T05:30+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Here’s the latest.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-   "published": "2026-12-07T05:20+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-   "published": "2026-12-07T05:13+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-   "published": "2026-12-07T05:52+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-   "published": "2026-12-07T05:33+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-   "published": "2026-12-07T05:20+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Southern California beaches close after storm-related sewage spills into ocean",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
-   "published": "2026-12-07T05:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-   "published": "2026-12-07T04:34+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
-   "published": "2026-12-07T04:22+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "How Myanmar was finally held accountable for genocide",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-   "published": "2026-12-07T05:25+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Houthi drone strikes iconic Riyadh tower",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-   "published": "2026-12-07T05:24+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-   "published": "2026-12-07T04:50+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-   "published": "2026-12-07T04:37+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Schumer’s victory: The Establishment Strikes Back",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
-   "published": "2026-12-07T04:30+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-   "published": "2026-12-07T04:28+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html",
-   "published": "2026-12-07T06:03+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "title_en": "",
+   "category": "중국",
+   "title": "美 법무장관 \"젠슨 황·엔비디아 범죄 증거 없지만 조사는 계속\"…中 칩 유출 논란",
+   "title_en": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
    "published": "2026-12-07T05:23+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-   "published": "2026-12-07T02:21+09:00"
+   "category": "중국",
+   "title": "미국의 위험 경고 속 중국 내 외국 기업인들 우려 커져…中 \"美가 기업 환경 깎아내려\"",
+   "title_en": "Foreign executives' concerns grow over China as US warns of risks",
+   "source": "ABC News (AP)",
+   "url": "https://abcnews.com/US/wireStory/foreign-executives-concerns-grow-china-us-warns-risks-138683954",
+   "published": "2026-12-05T09:00+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "published": "2026-12-07T00:06+09:00"
+   "category": "중국",
+   "title": "젠슨 황, 상원 청문회서 \"AI 칩 중국으로 밀반입됐다\"",
+   "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+   "published": "2026-12-04T16:16+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-   "title_en": "",
+   "category": "중국",
+   "title": "중국, 인간과 로봇의 관계 규제 추진",
+   "title_en": "China seeks to regulate relationships between humans and robots",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+   "published": "2026-12-04T03:53+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "이스라엘 아이젠코트 \"정부 구성 가능\"…네타냐후 축출",
+   "title_en": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+   "published": "2026-12-07T04:22+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "아이젠코트 \"비상 연립정부 확정\"…네타냐후 물러나",
+   "title_en": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+   "published": "2026-12-07T04:28+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "30년, 두 번의 복귀…네타냐후 정치 인생의 끝인가",
+   "title_en": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+   "published": "2026-12-07T04:34+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "아이젠코트, 틀어진 미국과의 관계 회복은 험난",
+   "title_en": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+   "published": "2026-12-07T05:20+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "예멘 후티, 사우디 리야드 고층빌딩 공격",
+   "title_en": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+   "published": "2026-12-07T05:37+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이란 지원 후티, 사우디 수도 고층빌딩 타격…지역 긴장 고조",
+   "title_en": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html",
+   "published": "2026-12-07T06:03+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "우크라이나의 의지 꺾기",
+   "title_en": "Breaking Ukraine’s Will",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+   "published": "2026-12-07T05:41+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "미국 증권거래소 '주 5일 23시간' 거래 시작…24시간 시장에 한 발짝",
+   "title_en": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
    "published": "2026-12-06T23:19+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "AI, 일자리를 없애지 않더라도 노동시장은 바꾸고 있다",
+   "title_en": "AI is changing the labor market — even if it’s not killing jobs",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "published": "2026-12-07T00:06+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "4년간의 혼란 끝에 매장 정리 나선 콜스",
+   "title_en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
+   "published": "2026-12-07T05:30+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "척 슈머 美 상원 민주당 원내대표, 2028년 재선 불출마",
+   "title_en": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+   "published": "2026-12-07T02:21+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "프랑스 대선 주자 르펜, 이탈리아 멜로니와 우파 축제 참석",
+   "title_en": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T02:18+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "감비아 배로 대통령, 접전 끝 3선 성공",
+   "title_en": "Gambian president wins third term in tight election",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T03:53+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "나이지리아 고원 지대 공격으로 수십 명 사망",
+   "title_en": "Dozens killed in attacks in Nigerian plateau, local group says",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T02:18+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "파키스탄 광산 캠프 공격에 대형 차량폭탄 사용",
+   "title_en": "Massive car bomb used in Pakistani mining camp attack, officials say",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+   "published": "2026-12-07T04:50+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미얀마는 어떻게 마침내 집단학살 책임을 지게 됐나",
+   "title_en": "How Myanmar was finally held accountable for genocide",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+   "published": "2026-12-07T05:25+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "시드니 본다이 해변 테러 1주기, 수천 명 추모",
+   "title_en": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/06/thousands-gather-in-sydney-for-anniversary-of-deadly-attack.html",
    "published": "2026-12-06T20:30+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "남부 캘리포니아 해변, 폭풍 뒤 하수 유출로 폐쇄",
+   "title_en": "Southern California beaches close after storm-related sewage spills into ocean",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+   "published": "2026-12-07T05:00+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "지하철 공격으로 숨진 이민자 요리사 추모 행진 열린 뉴욕",
+   "title_en": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-07T01:45+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
