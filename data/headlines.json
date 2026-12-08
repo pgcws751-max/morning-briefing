@@ -1,206 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "밴스 부통령 \"젠슨 황 청문회, 의회가 대중국 수출통제 강화해야 함을 보여줘\"",
-   "title_en": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "published": "2026-12-08T04:41+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "중국·독일 외교장관 베이징 회담…\"유럽 안보 논의서 유럽 배제 안 돼\", 獨 \"러시아 설득해 달라\"",
-   "title_en": "China and Germany find common ground on European security in talks in Beijing",
-   "source": "SCMP",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377183/china-and-germany-find-common-ground-european-security-talks-beijing",
-   "published": "2026-12-07T20:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "로이터 조사 \"中 11월 수출 30.5% 증가 전망\"…오늘 무역지표 발표",
-   "title_en": "China’s exports seen extending solid momentum in November: Reuters poll",
-   "source": "Reuters (WHBL)",
-   "url": "https://whbl.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/",
-   "published": "2026-12-07T12:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "美 법무장관 \"젠슨 황·엔비디아 범죄 증거 없지만 中 칩 유출 조사는 계속\"",
-   "title_en": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-   "published": "2026-12-07T05:23+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "엔비디아·테슬라 매도세에 다우 300포인트 급락, 나스닥 1% 하락",
-   "title_en": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "published": "2026-12-08T06:01+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "젠슨 황 내연 관계로 재무보고서 지연…엔비디아 주가 추가 하락",
-   "title_en": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "category": "BBC",
+   "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-08T02:49+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-08T15:52+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "스페이스X·테슬라, 기업가치 이견으로 합병 협상 종료",
-   "title_en": "SpaceX and Tesla terminate merger talks after valuation clash",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-   "published": "2026-12-08T06:04+09:00"
+   "category": "BBC",
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-08T14:53+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "연준 금리 인상은 쉬운 부분…그다음이 더 어렵다",
-   "title_en": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-   "published": "2026-12-08T05:42+09:00"
+   "category": "BBC",
+   "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-08T14:00+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "고용시장 제자리…노동력 감소와 채용 둔화 맞물려",
-   "title_en": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+   "category": "BBC",
+   "title": "North Koreans told to use app to donate for warships",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-08T13:19+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-08T12:23+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Indigenous deaths in custody jump to record level in Australia",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-08T11:28+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-   "published": "2026-12-08T03:52+09:00"
+   "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+   "published": "2026-12-08T15:54+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "일라이 릴리 CEO \"새 적응증·투약 횟수 줄여 고속 성장 이어간다\"",
-   "title_en": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-   "published": "2026-12-08T05:07+09:00"
+   "category": "New York Times",
+   "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+   "published": "2026-12-08T15:32+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "멕시코, 2027년 최저임금 10.5% 인상",
-   "title_en": "Mexico raises minimum wage by 10.5 percent for 2027",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss",
-   "published": "2026-12-08T05:28+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "테네시 위스키 브랜드 창업자들, 2억5천만 달러 사기 혐의 기소",
-   "title_en": "Founders of Tennessee whiskey brand charged in $250m fraud scheme",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/uncle-nearest-whisky-founders-fraud-charges",
-   "published": "2026-12-08T05:20+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이스라엘에 새 정부가 들어서나",
-   "title_en": "A New Israeli Government?",
+   "category": "New York Times",
+   "title": "A New Israeli Government?",
+   "title_en": "",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
-   "published": "2026-12-08T05:45+09:00"
+   "published": "2026-12-08T14:43+09:00"
   },
   {
-   "category": "국제",
-   "title": "백악관, 합의금 3억 달러를 트럼프의 워싱턴 사업에 사용",
-   "title_en": "White House uses $300m in settlement funds for Trump's DC projects",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-08T05:59+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "트럼프 행정부, 틱톡 합의금 3억 달러 워싱턴 사업에 전용",
-   "title_en": "Trump administration diverts $300m TikTok settlement to DC projects",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
-   "published": "2026-12-08T05:37+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "英 스트리팅 \"트럼프가 젤렌스키 배제해도 버넘 총리 G20 참석해야\"",
-   "title_en": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-   "published": "2026-12-08T04:16+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "베네수엘라 델시 로드리게스 지도자, 미국과 충돌 피하기 나서",
-   "title_en": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+   "category": "New York Times",
+   "title": "The Far Right Could Take Power in a German State Today: What to Know",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-   "published": "2026-12-08T04:48+09:00"
+   "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+   "published": "2026-12-08T14:01+09:00"
   },
   {
-   "category": "국제",
-   "title": "새 코로나 변이 '페리조브'는 무엇이고 어디까지 퍼졌나",
-   "title_en": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
-   "published": "2026-12-08T05:17+09:00"
+   "category": "New York Times",
+   "title": "How A.I. Is Transforming Schools in China",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+   "published": "2026-12-08T14:00+09:00"
   },
   {
-   "category": "국제",
-   "title": "뉴욕주, 북부 ICE 구금시설 개설 막으려 소송",
-   "title_en": "New York sues to block ICE from opening upstate detention center",
+   "category": "New York Times",
+   "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+   "published": "2026-12-08T14:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Woolworths online shopping shut down after second cyber-attack",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/new-york-sues-ice-batavia-detenion-center",
-   "published": "2026-12-08T05:27+09:00"
+   "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+   "published": "2026-12-08T15:53+09:00"
   },
   {
-   "category": "국제",
-   "title": "마두로 베팅 스캔들 연루 美 군인 재판 시작",
-   "title_en": "Trial begins for US soldier in Maduro betting scandal",
+   "category": "The Guardian",
+   "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+   "published": "2026-12-08T15:48+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk",
+   "published": "2026-12-08T15:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+   "published": "2026-12-08T14:08+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+   "published": "2026-12-08T14:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+   "published": "2026-12-08T14:00+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
-   "published": "2026-12-08T05:00+09:00"
+   "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+   "published": "2026-12-08T15:38+09:00"
   },
   {
-   "category": "국제",
-   "title": "파키스탄, 발루치스탄 안보 위협 막을 수 있나",
-   "title_en": "Is Pakistan able to stem rising security threats in Balochistan?",
+   "category": "Al Jazeera",
+   "title": "Australian man arrested on suspicion of spying for China",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
-   "published": "2026-12-08T05:07+09:00"
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+   "published": "2026-12-08T15:37+09:00"
   },
   {
-   "category": "국제",
-   "title": "뉴욕 지하철 요리사 량제차이 피살 사건, 지금까지 알려진 것",
-   "title_en": "What we know about New York subway killing of chef Liang Jie Cai",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-08T05:04+09:00"
+   "category": "Al Jazeera",
+   "title": "Failed UN leadership is failing UN staff",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
+   "published": "2026-12-08T15:35+09:00"
   },
   {
-   "category": "국제",
-   "title": "남아공 전 축구 스타, 요하네스버그서 피살된 채 발견",
-   "title_en": "Former South African football star found murdered in Johannesburg",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-08T02:16+09:00"
+   "category": "Al Jazeera",
+   "title": "Messi to consider football future ‘year by year’ after difficult period",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+   "published": "2026-12-08T15:23+09:00"
   },
   {
-   "category": "국제",
-   "title": "벨기에 살인범, 딸과 옷 바꿔 입고 탈옥",
-   "title_en": "Belgian murderer swaps clothes with daughter to escape prison",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-08T02:08+09:00"
+   "category": "Al Jazeera",
+   "title": "Trump demands ‘retribution’ over fatal subway attack",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+   "published": "2026-12-08T15:02+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "ICE officer kicked in head as their suspect escapes",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+   "published": "2026-12-08T14:29+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+   "published": "2026-12-08T16:14+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "published": "2026-12-08T15:48+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+   "published": "2026-12-08T15:31+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+   "published": "2026-12-08T13:48+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "published": "2026-12-08T13:22+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+   "published": "2026-12-08T13:08+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-08T06:06+09:00"
+   "value": "2026-12-08T16:17+09:00"
   }
  ]
 }
