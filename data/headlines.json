@@ -1,214 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "中 11월 수출 30.2%·수입 41.8% 급증…무역흑자 사상 최대 근접",
-   "title_en": "China Trade Surplus Swells Closer to Record Despite Import Surge",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge",
-   "published": "2026-12-08T16:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中 1~11월 무역흑자 1조1600억 달러…연간 기록 경신 눈앞",
-   "title_en": "China’s Trade Surplus Edges Closer to Last Year’s Record as November Exports Soar",
-   "source": "AP (US News)",
-   "url": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar",
-   "published": "2026-12-08T15:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中 정치국 \"2027년 더 적극적 재정·완화적 통화정책\"…내수·고용 우선, 증시 안정 장치 명시",
-   "title_en": "China’s Politburo Calls for More Active Fiscal Policy in 2027",
-   "source": "Caixin",
-   "url": "https://www.caixinglobal.com/2026-12-08/chinas-politburo-calls-for-more-active-fiscal-policy-in-2027-102513020.html",
-   "published": "2026-12-08T12:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "美 법무부, 엔비디아 기술 중국 유출 공모 혐의로 중국인 CEO 기소",
-   "title_en": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "published": "2026-12-09T04:42+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "\"메가스피드 통해 수십억 달러어치 엔비디아 칩 중국 빼돌려\"…美, 임원 기소",
-   "title_en": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-   "published": "2026-12-09T05:36+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "기술주 힘입어 다우 300포인트 상승…3일 연속 하락 마감",
-   "title_en": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "published": "2026-12-09T06:02+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "앤트로픽, 클로드 AI의 암호 해독 사용 제한",
-   "title_en": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-   "published": "2026-12-09T04:52+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "마이크로소프트 \"AI 안전, 세계는 빌린 시간 위에 있다\"",
-   "title_en": "World on borrowed time with AI safety, Microsoft warns",
+   "category": "BBC",
+   "title": "'Sikh temple helped my mum at Christmas'",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T02:47+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T15:08+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "AI 암호 해독 경보",
-   "title_en": "A.I. Encryption Alarm Bells",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
-   "published": "2026-12-09T05:36+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "짐 크레이머 \"사과하라, 사과하라\"…젠슨 황의 상원 실책 비판",
-   "title_en": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
-   "published": "2026-12-09T04:51+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "규제 당국 시정명령 연장 보도에 씨티그룹 하락",
-   "title_en": "Citigroup drops on report regulators to keep consent order in place for longer",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
-   "published": "2026-12-09T05:11+09:00"
-  },
-  {
-   "category": "유럽",
-   "title": "독일 주정부에 2차 대전 이후 처음으로 극우 집권",
-   "title_en": "Far right takes power in German state for first time since World War Two",
+   "category": "BBC",
+   "title": "Ferrari boss says controversial EV was launched in wrong colour",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T01:56+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T13:23+09:00"
   },
   {
-   "category": "유럽",
-   "title": "독일 주의회 AfD 표결, 유대인 학생이 항의하며 중단",
-   "title_en": "Jewish student disrupts AfD vote in German state parliament",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
-   "published": "2026-12-09T05:20+09:00"
-  },
-  {
-   "category": "유럽",
-   "title": "젤렌스키, 트럼프 철군 위협에 \"미군 유럽 주둔 유지해야\"",
-   "title_en": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-   "published": "2026-12-09T05:24+09:00"
-  },
-  {
-   "category": "유럽",
-   "title": "에스토니아 \"나토, 2030년까지 러시아 위협 막을 준비 됐나\"",
-   "title_en": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T02:18+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "아이젠코트, '유대인 과반' 위해 초정통파 정당과 합의안 마련",
-   "title_en": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
-   "published": "2026-12-09T02:51+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "아이젠코트의 앞날, 초정통파 징병 문제에 달렸다",
-   "title_en": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-   "published": "2026-12-09T05:59+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이란의 LNG선 공격 뒤 카타르는 여전히 중재할 수 있나",
-   "title_en": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-   "published": "2026-12-09T05:32+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "헤즈볼라, 폭발물 사건 두고 레바논 전국 파업 촉구",
-   "title_en": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-   "published": "2026-12-09T05:29+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "알렉산드리아 오카시오코르테스, 2028년 상원 출마",
-   "title_en": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "category": "BBC",
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "title_en": "",
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T04:31+09:00"
+   "published": "2026-12-09T11:54+09:00"
   },
   {
-   "category": "국제",
-   "title": "맘다니 뉴욕시장, 공공사업 재원 위한 과감한 증세안 발표",
-   "title_en": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-   "published": "2026-12-09T04:51+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "캐나다 보궐선거서 카니 자유당 기후 문제로 의석 잃어",
-   "title_en": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-   "published": "2026-12-09T01:52+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "K팝 뉴진스, 소속사 갈등 뒤 2인조로 복귀",
-   "title_en": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
-   "published": "2026-12-09T05:23+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "배트맨·데어데블 만화가 프랭크 밀러 별세…향년 69세",
-   "title_en": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "category": "BBC",
+   "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-09T04:15+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T10:52+09:00"
   },
   {
-   "category": "국제",
-   "title": "로마, 350만 유로 복원 거친 검투사 훈련장 유적 공개",
-   "title_en": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
+   "category": "BBC",
+   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T09:00+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "A resurgence for the soap that grows on trees",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-09T09:00+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+   "published": "2026-12-09T14:45+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "A.I. Encryption Alarm Bells",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+   "published": "2026-12-09T14:38+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+   "published": "2026-12-09T13:23+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+   "published": "2026-12-09T12:57+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+   "published": "2026-12-09T12:38+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+   "published": "2026-12-09T12:01+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-   "published": "2026-12-09T01:56+09:00"
+   "url": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
+   "published": "2026-12-09T14:37+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+   "published": "2026-12-09T14:03+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+   "published": "2026-12-09T13:31+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
+   "published": "2026-12-09T12:51+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+   "published": "2026-12-09T12:08+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
+   "published": "2026-12-09T11:51+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Nancy Pelosi bids farewell to the House",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
+   "published": "2026-12-09T14:07+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "published": "2026-12-09T13:45+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Protests hit Canada over bill to speed major projects",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
+   "published": "2026-12-09T13:25+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+   "published": "2026-12-09T12:01+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+   "published": "2026-12-09T11:08+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+   "published": "2026-12-09T11:02+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "published": "2026-12-09T15:07+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "published": "2026-12-09T15:03+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "published": "2026-12-09T15:00+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/citi-kospi-target-ai-chips.html",
+   "published": "2026-12-09T14:04+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "published": "2026-12-09T13:59+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+   "published": "2026-12-09T13:12+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-09T06:06+09:00"
+   "value": "2026-12-09T15:09+09:00"
   }
  ]
 }
