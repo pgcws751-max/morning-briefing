@@ -1,250 +1,202 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T06:05+09:00"
+   "category": "중국",
+   "title": "中 11월 소비자물가 0.6% 상승…7월 이후 최저, 생산자물가는 5.3% 올라",
+   "title_en": "China's November CPI rises 0.6 percent, with gains in service and high-end manufacturing",
+   "source": "Global Times",
+   "url": "https://www.globaltimes.cn/page/202612/1375913.shtml",
+   "published": "2026-12-09T11:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Federal Reserve hikes US interest rate and signals further rise likely in 2027",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T06:02+09:00"
+   "category": "중국",
+   "title": "中 11월 CPI 0.6%…채소 23.6%↓, 저장장치 가격은 40.3%↑",
+   "title_en": "China's CPI up 0.6 pct in November",
+   "source": "People's Daily",
+   "url": "http://en.people.cn/n3/2026/1209/c90000-20527565.html",
+   "published": "2026-12-09T10:30+09:00"
   },
   {
-   "category": "BBC",
-   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T05:30+09:00"
+   "category": "중국",
+   "title": "美 전문가 \"시진핑, 마이애미 G20서 트럼프에 김정은 입장 전달할 수도\"",
+   "title_en": "Xi could relay Kim's views to Trump at Miami G20: US expert",
+   "source": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261208/xi-could-relay-kims-views-to-trump-at-miami-g20-us-expert",
+   "published": "2026-12-08T15:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T04:29+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T04:25+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-10T04:19+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
-   "published": "2026-12-10T05:59+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Is World War III Closer Than We Think?",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
-   "published": "2026-12-10T05:42+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-   "published": "2026-12-10T05:37+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
-   "published": "2026-12-10T05:10+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Here’s the latest.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/heres-the-latest",
-   "published": "2026-12-10T05:02+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-   "published": "2026-12-10T04:52+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
-   "published": "2026-12-10T04:26+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-   "published": "2026-12-10T04:04+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-   "published": "2026-12-10T04:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-   "published": "2026-12-10T03:31+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
-   "published": "2026-12-10T03:14+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-   "published": "2026-12-10T03:07+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
-   "published": "2026-12-10T05:37+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US House passes stopgap funding bill as government shutdown looms",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-   "published": "2026-12-10T05:02+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Nipah virus outbreak kills five people in southern India",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-   "published": "2026-12-10T04:48+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
-   "published": "2026-12-10T04:40+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
-   "published": "2026-12-10T04:33+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
-   "published": "2026-12-10T04:28+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-   "published": "2026-12-10T06:05+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "published": "2026-12-10T05:42+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-   "published": "2026-12-10T05:26+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "title_en": "",
+   "category": "중국",
+   "title": "美 하원 정보위원장, 젠슨 황에 중국 스파이 위험 추궁 예정",
+   "title_en": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
    "published": "2026-12-10T05:10+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-   "title_en": "",
+   "category": "美 금리 인상",
+   "title": "연준, 트럼프 반대에도 금리 인상…2027년 두 차례 추가 인상 시사",
+   "title_en": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
-   "published": "2026-12-10T05:08+09:00"
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "published": "2026-12-10T05:42+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-   "title_en": "",
+   "category": "美 금리 인상",
+   "title": "트럼프는 인하 요구하는데 연준은 인상…무슨 의미인가",
+   "title_en": "Fed raises interest rates as Trump demands a cut - here's what it means",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T06:05+09:00"
+  },
+  {
+   "category": "美 금리 인상",
+   "title": "연준 추가 인상 전망에 S&P 500 보합 마감",
+   "title_en": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "published": "2026-12-10T06:05+09:00"
+  },
+  {
+   "category": "美 금리 인상",
+   "title": "11월 주택 매매 2010년 이후 최저…인플레·고금리 여파",
+   "title_en": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+   "published": "2026-12-10T05:37+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "오픈AI, 위험 상황 막는 챗GPT 개입 기능 발표",
+   "title_en": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
    "published": "2026-12-10T05:04+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "영국 투자사 하그리브스 랜스다운 사이버 공격…국민보험번호·계좌 정보 유출",
+   "title_en": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T04:19+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "사이버 공격에 호주 최대 슈퍼마켓 울워스 온라인 마비",
+   "title_en": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+   "published": "2026-12-10T04:52+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "루비오, 트럼프 지원에 의문 제기한 젤렌스키에 \"배은망덕\"",
+   "title_en": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T04:25+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "3차 세계대전, 생각보다 가까운가",
+   "title_en": "Is World War III Closer Than We Think?",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+   "published": "2026-12-10T05:42+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "영국 정부, 러시아에 굴착기 판매 의혹 JCB 행사서 제외",
+   "title_en": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T05:30+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "후티, 리야드 킹덤타워 공격…사우디 수도 잇단 피격",
+   "title_en": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+   "published": "2026-12-10T04:00+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘, 스모트리치의 서안 정착촌 권한 박탈 검토",
+   "title_en": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+   "published": "2026-12-10T04:28+09:00"
+  },
+  {
+   "category": "유럽",
+   "title": "메르츠, 자당이 AfD 작센안할트 집권 도왔다는 주장 강력 부인",
+   "title_en": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+   "published": "2026-12-10T03:31+09:00"
+  },
+  {
+   "category": "유럽",
+   "title": "작센안할트 AfD 남성 일색 내각, 누가 누구인가",
+   "title_en": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+   "published": "2026-12-10T03:14+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미 하원, 셧다운 앞두고 임시 예산안 통과",
+   "title_en": "US House passes stopgap funding bill as government shutdown looms",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+   "published": "2026-12-10T05:02+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "캐나다, 대미 의존 줄이는 '노스스타' 외교 정책 발표",
+   "title_en": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+   "published": "2026-12-10T04:04+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "루비오, 베네수엘라 야권에 미국 석유 계약 취소 말라 경고",
+   "title_en": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+   "published": "2026-12-10T05:26+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "인도 남부 니파 바이러스 발병…5명 사망",
+   "title_en": "Nipah virus outbreak kills five people in southern India",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+   "published": "2026-12-10T04:48+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미 대법원 \"VHS 시대 법률로 인터넷 사생활 보호 가능\"",
+   "title_en": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+   "published": "2026-12-10T05:10+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "다이애나비 '리벤지 드레스', 뉴욕 경매서 580만 달러에 낙찰",
+   "title_en": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-10T04:29+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
