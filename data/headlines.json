@@ -1,250 +1,186 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T05:34+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T05:21+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T04:28+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T04:23+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T03:01+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-11T02:31+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Top Executive of Utility That Started the Eaton Fire to Retire",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-   "published": "2026-12-11T06:02+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-   "published": "2026-12-11T06:01+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Here’s the latest.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-   "published": "2026-12-11T05:57+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "The Year’s Best Performances",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-   "published": "2026-12-11T05:44+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-   "published": "2026-12-11T05:44+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-   "published": "2026-12-11T05:40+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Gadi Eisenkot becomes Israel’s new prime minister, ousting Benjamin Netanyahu after winning key Knesset vote – live",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-   "published": "2026-12-11T05:56+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-   "published": "2026-12-11T05:28+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-   "published": "2026-12-11T05:13+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-   "published": "2026-12-11T05:12+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-   "published": "2026-12-11T04:24+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-   "published": "2026-12-11T03:59+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Sindarov beats Gukesh to become world chess champion",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
-   "published": "2026-12-11T05:42+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-   "published": "2026-12-11T05:22+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-   "published": "2026-12-11T05:21+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Women in Yemen face growing hardship as war rages on",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-   "published": "2026-12-11T05:12+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Palestinian teenager buried after Israel returns body held for a year",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss",
-   "published": "2026-12-11T05:09+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "UK considers extending BBC licence fee to streaming-only viewers",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss",
-   "published": "2026-12-11T05:07+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low: Live updates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "published": "2026-12-11T06:03+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-   "published": "2026-12-11T05:59+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
-   "published": "2026-12-11T05:49+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-   "published": "2026-12-11T05:48+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Defense act containing chip export controls fails to advance in House vote",
-   "title_en": "",
+   "category": "중국",
+   "title": "대중국 반도체 수출통제 담은 국방수권법, 美 하원 표결서 좌초",
+   "title_en": "Defense act containing chip export controls fails to advance in House vote",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
    "published": "2026-12-11T05:42+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "title_en": "",
+   "category": "중국",
+   "title": "젠슨 황 \"밀반입 우려 속 엔비디아 칩 판매 방식 전면 개편\"",
+   "title_en": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T05:34+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "中 중앙경제공작회의(12/9~10) 폐막…\"2027년 더 적극적 재정·적당히 완화적 통화정책\"(보도)",
+   "title_en": "[China Economic Conference] Meeting: Implement More Proactive Fiscal Policy",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/308333076",
+   "published": "2026-12-10T20:00+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "中 11월 소비자물가 0.6% 상승…생산자물가 5.3%↑",
+   "title_en": "China's CPI up 0.6 pct in November",
+   "source": "People's Daily",
+   "url": "http://en.people.cn/n3/2026/1209/c90000-20527565.html",
+   "published": "2026-12-09T10:30+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "가디 아이젠코트, 이스라엘 총리 취임…네타냐후 퇴진",
+   "title_en": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+   "published": "2026-12-11T05:28+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "크네세트 신임투표 통과한 아이젠코트, 네타냐후 이어 새 총리로",
+   "title_en": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+   "published": "2026-12-11T05:21+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "이스라엘 새 총리 가디 아이젠코트는 누구인가",
+   "title_en": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+   "published": "2026-12-11T05:22+09:00"
+  },
+  {
+   "category": "이스라엘 새 정부",
+   "title": "아이젠코트 크네세트 연설 전문",
+   "title_en": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+   "published": "2026-12-11T05:44+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "다우 1,500포인트 폭락…11월 초 이후 최악, 엔비디아 올해 최저가 근접",
+   "title_en": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low: Live updates",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "published": "2026-12-11T06:03+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "IBM \"10년 안에 양자컴퓨팅 연매출 300억 달러 가능\"",
+   "title_en": "IBM sees $30 billion in annual quantum revenue potential within a decade",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
    "published": "2026-12-11T05:37+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "나스닥·Cboe, 증권 토큰화 속도 낸다",
+   "title_en": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+   "published": "2026-12-11T05:59+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "프랑스, 원자력에 1,000억 유로 투자…EDF 사업 승인",
+   "title_en": "France to spend €100bn on nuclear power as EDF gives projects green light",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+   "published": "2026-12-11T03:59+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "스카이댄스, 제임스 캐머런의 라이트스톰과 독점 제휴",
+   "title_en": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "published": "2026-12-11T05:48+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "푸틴, 핵 위력 과시하며 유럽에 확전 위험 경고",
+   "title_en": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+   "published": "2026-12-11T05:40+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "우크라이나, 러시아 타간로그 공격…14명 사망",
+   "title_en": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T04:23+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "캐나다, 첫 해외 정보기관 출범…\"우리 운명은 스스로 결정\"",
+   "title_en": "Canada launches first foreign spy agency ‘to determine own destiny’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+   "published": "2026-12-11T05:12+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "나이지리아 학교 습격…교사 살해·학생 납치",
+   "title_en": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T05:21+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "AI 기업들 호주 저작권법 개정 요구…예술가들 반발",
+   "title_en": "AI firms want Australia to change copyright laws - artists are crying foul",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T04:28+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "이튼 산불 일으킨 전력회사 최고경영자 은퇴",
+   "title_en": "Top Executive of Utility That Started the Eaton Fire to Retire",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
+   "published": "2026-12-11T06:02+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "신다로프, 구케시 꺾고 세계 체스 챔피언 등극",
+   "title_en": "Sindarov beats Gukesh to become world chess champion",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+   "published": "2026-12-11T05:42+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "영국, BBC 수신료를 스트리밍 전용 시청자로 확대 검토",
+   "title_en": "UK considers extending BBC licence fee to streaming-only viewers",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss",
+   "published": "2026-12-11T05:07+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "맘다니 뉴욕시장, 지하철 피습 대응 사과",
+   "title_en": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-11T02:31+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
