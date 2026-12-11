@@ -1,250 +1,218 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Eritreans flee to the mountains as military call-up intensifies",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T03:56+09:00"
+   "category": "중국",
+   "title": "트럼프 \"1월 10일 끝나는 中 무역휴전 연장\"…마이애미 G20 정상회담 앞두고",
+   "title_en": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
+   "published": "2026-12-11T10:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T03:47+09:00"
+   "category": "중국",
+   "title": "中 외교부 \"시진핑, 마이애미 G20 참석\"…13~16일 체류, 트럼프와 회담",
+   "title_en": "China confirms Xi Jinping joining President Trump, others for G20 summit in Florida",
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+   "published": "2026-12-11T12:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T02:03+09:00"
+   "category": "중국",
+   "title": "中 중앙경제공작회의 \"2027년 내수 확대·고용 최우선\"…수입 확대도 약속",
+   "title_en": "China's leaders put focus on boosting demand at key economic meeting",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting",
+   "published": "2026-12-11T09:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "What to know about the new US ban on popular hemp products",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T01:54+09:00"
+   "category": "중국",
+   "title": "美 무역대표 그리어, G20 앞두고 \"중국·동맹국이 무역 왜곡\" 비판",
+   "title_en": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+   "published": "2026-12-11T18:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T01:43+09:00"
+   "category": "중국",
+   "title": "트럼프·시진핑 마이애미 회담 전망…대만·이란 양보 없을 듯, 북·미 대화 재개 다리 놓을 수도",
+   "title_en": "Previewing the Trump-Xi Summit in Miami",
+   "source": "RANE Worldview",
+   "url": "https://worldview.ranenetwork.com/content/analysis/2026-12-11/previewing-the-trump-xi-summit-in-miami/6f99c429b622bb90",
+   "published": "2026-12-11T13:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T00:11+09:00"
+   "category": "한국 증시 급락",
+   "title": "코스피 5% 넘게 폭락해 5,064…월가 매도세 확산, 매도 사이드카 발동",
+   "title_en": "KOSPI plunges over 5% as Wall Street sell-off broadens",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/others/20261211/kospi-plunges-over-5-as-wall-street-sell-off-broadens",
+   "published": "2026-12-11T16:00+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-   "published": "2026-12-12T06:05+09:00"
+   "category": "한국 증시 급락",
+   "title": "외국인 2조5천억 원 순매도…삼성전자·SK하이닉스 급락",
+   "title_en": "KOSPI Plunges 5% to 5,060 as Foreigners Dump 2.5 Trillion Won",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/11/kospi-plunges-5-percent-to-5060-as-foreigners-dump-25",
+   "published": "2026-12-11T16:30+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
-   "published": "2026-12-12T05:48+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-   "published": "2026-12-12T05:26+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Inside the Tumult at New York Public Radio",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
-   "published": "2026-12-12T05:15+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-   "published": "2026-12-12T04:53+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
-   "published": "2026-12-12T04:51+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-   "published": "2026-12-12T02:51+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-   "published": "2026-12-12T02:26+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "published": "2026-12-12T01:40+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-   "title_en": "",
+   "category": "러시아·우크라이나",
+   "title": "러시아 버스 공격으로 20명 사망…키이우 차량 폭탄에 우크라이나 장성 숨져",
+   "title_en": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
    "published": "2026-12-12T00:48+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "French journalist accused of making up visit to North Korea for new book",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-   "published": "2026-12-11T22:29+09:00"
+   "category": "러시아·우크라이나",
+   "title": "젤렌스키, 러 버스 공격에 \"광기\"…트럼프·푸틴은 '성탄 휴전' 논의",
+   "title_en": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T03:47+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-   "published": "2026-12-11T22:08+09:00"
+   "category": "러시아·우크라이나",
+   "title": "푸틴 \"트럼프가 ICE 구금 러시아 국영매체 기자 석방\"",
+   "title_en": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+   "published": "2026-12-12T06:05+09:00"
   },
   {
-   "category": "Al Jazeera",
-   "title": "Why India’s Modi visit to Canada is dividing the diaspora",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
-   "published": "2026-12-12T05:58+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
-   "published": "2026-12-12T05:36+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Police responding to shooting at Milwaukee Islamic centre in US",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-   "published": "2026-12-12T05:32+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Can Gadi Eisenkot deliver political change in Israel?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-   "published": "2026-12-12T05:31+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
-   "published": "2026-12-12T05:23+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Firefighters battle truck blaze amid high winds in Arkansas",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss",
-   "published": "2026-12-12T05:10+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week: Live updates",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "기술주 반등에 나스닥 1% 상승…주간으로는 하락",
+   "title_en": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
    "published": "2026-12-12T06:03+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "published": "2026-12-12T05:37+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "published": "2026-12-12T05:23+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "美·이스라엘 정치 변화로 이란전 완화 기대…유가 6% 급락",
+   "title_en": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
    "published": "2026-12-12T04:58+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Daylight saving push jeopardizes government funding deal",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "굴스비 \"인플레 악화 우려\", 월러는 추가 인상 주장",
+   "title_en": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "published": "2026-12-12T04:52+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "넷플릭스, 35억 달러 넘게 내고 美 월드컵 중계권 확보",
+   "title_en": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+   "published": "2026-12-12T04:51+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "CNBC 조사: 美 유권자 최우선 과제는 공직자 주식거래 금지",
+   "title_en": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "published": "2026-12-12T05:37+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "美 해상봉쇄로 이란 석유 수입 바닥…긴장 고조 우려",
+   "title_en": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+   "published": "2026-12-12T05:23+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트는 이스라엘 정치를 바꿀 수 있을까",
+   "title_en": "Can Gadi Eisenkot deliver political change in Israel?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+   "published": "2026-12-12T05:31+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "호주 대형 백화점 데이비드 존스도 해킹…정부 \"범죄조직 손에 든 AI\" 지목",
+   "title_en": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+   "published": "2026-12-11T22:08+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "호주, 6분마다 사이버 공격",
+   "title_en": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+   "published": "2026-12-12T05:26+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 메릴랜드, 실업급여 시스템 사이버 공격에 비상사태 선포",
+   "title_en": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+   "published": "2026-12-12T04:53+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "모디 인도 총리, 캐나다 이어 곧 미국 방문",
+   "title_en": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+   "published": "2026-12-12T05:48+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "사이클론, 스리랑카 홍수 이어 몰디브 강타",
+   "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-12T02:03+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 밀워키 이슬람센터서 총격 신고",
+   "title_en": "Police responding to shooting at Milwaukee Islamic centre in US",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "published": "2026-12-12T05:32+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "독일 기민당, AfD 주정부 직책 맡은 당원 제명",
+   "title_en": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+   "published": "2026-12-12T02:26+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "서머타임 논란에 美 정부 예산 합의 위태",
+   "title_en": "Daylight saving push jeopardizes government funding deal",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
    "published": "2026-12-12T04:53+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "published": "2026-12-12T04:52+09:00"
+   "category": "국제",
+   "title": "정복왕 윌리엄 탄생 1000주년…허벅지뼈 발굴 추진",
+   "title_en": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+   "published": "2026-12-12T02:51+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국·한국 증시: 웹 검색"
   },
   {
    "label": "수집 시각",
