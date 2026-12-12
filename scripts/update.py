@@ -62,17 +62,25 @@ SKY = {
 }
 
 
-def weather() -> None:
+# (화면 이름, 위도, 경도) — 첫 번째가 큰 카드로 나오는 기본 지역입니다.
+PLACES = [
+    (PLACE, LAT, LON),
+    ("부산 기장 일광면", 35.2606, 129.2336),
+    ("김해 삼방동", 35.2478, 128.9086),
+]
+
+
+def weather_one(place: str, lat: float, lon: float) -> dict:
     d = get_json(
         "https://api.open-meteo.com/v1/forecast"
-        f"?latitude={LAT}&longitude={LON}"
+        f"?latitude={lat}&longitude={lon}"
         "&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code"
         "&daily=temperature_2m_min,temperature_2m_max,precipitation_probability_max,weather_code"
         "&timezone=Asia%2FSeoul&forecast_days=1"
     )
     c, day = d["current"], d["daily"]
-    row = {
-        "place": PLACE,
+    return {
+        "place": place,
         "time": c["time"],
         "temp": round(c["temperature_2m"], 1),
         "feels": round(c["apparent_temperature"], 1),
@@ -84,7 +92,16 @@ def weather() -> None:
         "day_sky": SKY.get(day["weather_code"][0], "알 수 없음"),
         "rain_pct": day["precipitation_probability_max"][0] or 0,
     }
-    write("weather", [row], f"Open-Meteo 예보 (안산시 상록구 건건동, 위도 {LAT}, 경도 {LON})")
+
+
+def weather() -> None:
+    rows = [weather_one(*PLACES[0])]  # 기본 지역이 실패하면 전체 실패로 처리
+    for place, lat, lon in PLACES[1:]:
+        try:
+            rows.append(weather_one(place, lat, lon))
+        except Exception as e:  # noqa: BLE001
+            print(f"[warn] {place} 날씨 실패: {e}")
+    write("weather", rows, "Open-Meteo 예보 (안산시 상록구 건건동, 부산 기장군 일광면, 김해시 삼방동)")
 
 
 # ---------------------------------------------------------------- 증시

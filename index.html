@@ -40,6 +40,11 @@
   .wx-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin: 0; }
   .wx-list dt { color: var(--muted); font-size: 12px; }
   .wx-list dd { margin: 2px 0 0; font-variant-numeric: tabular-nums; }
+  .wx-more { list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: grid; gap: 10px; }
+  .wx-more li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; }
+  .wx-more .nm { font-weight: 500; }
+  .wx-more .tp { font-family: var(--serif); font-size: 22px; line-height: 1.1; font-variant-numeric: tabular-nums; text-align: right; grid-row: span 2; align-self: center; }
+  .wx-more .ds { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
   .note { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
   .tbl { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -91,6 +96,7 @@
         <div><dt>바람</dt><dd id="wx-wind">—</dd></div>
       </dl>
       <p class="note" id="wx-time"></p>
+      <ul class="wx-more" id="wx-more"></ul>
     </section>
 
     <section class="card" aria-labelledby="mk-h">
@@ -149,6 +155,12 @@
       $('wx-hum').textContent = x.humidity + '%';
       $('wx-wind').textContent = (+x.wind).toFixed(1) + ' km/h';
       $('wx-time').textContent = '측정 시각 ' + String(x.time).replace('T', ' ');
+      $('wx-more').replaceChildren(...w.value.rows.slice(1).map((y) => {
+        const li = el('li');
+        li.append(el('span', { className: 'nm' }, y.place), el('span', { className: 'tp' }, deg(y.temp)),
+          el('span', { className: 'ds' }, `체감 ${deg(y.feels)} · ${y.sky} · ${deg(y.min)}/${deg(y.max)} · 강수 ${y.rain_pct}%`));
+        return li;
+      }));
     } else { $('wx-sub').textContent = '날씨를 불러오지 못했습니다.'; }
 
     // 증시
