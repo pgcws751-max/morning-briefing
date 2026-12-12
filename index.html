@@ -40,7 +40,9 @@
   .wx-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin: 0; }
   .wx-list dt { color: var(--muted); font-size: 12px; }
   .wx-list dd { margin: 2px 0 0; font-variant-numeric: tabular-nums; }
-  .wx-more { list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: grid; gap: 10px; }
+  .wx-more { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+  .wx-more li + li { border-top: 1px solid var(--line); }
+  .wx-more li { padding: 10px 0; }
   .wx-more li { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; }
   .wx-more .nm { font-weight: 500; }
   .wx-more .tp { font-family: var(--serif); font-size: 22px; line-height: 1.1; font-variant-numeric: tabular-nums; text-align: right; grid-row: span 2; align-self: center; }
@@ -87,16 +89,8 @@
   <div class="grid2">
     <section class="card" aria-labelledby="wx-h">
       <h2 id="wx-h">날씨</h2>
-      <div class="wx-big" id="wx-temp">—</div>
-      <p class="wx-sub" id="wx-sub">—</p>
-      <dl class="wx-list">
-        <div><dt>최저 / 최고</dt><dd id="wx-mm">—</dd></div>
-        <div><dt>강수확률</dt><dd id="wx-rain">—</dd></div>
-        <div><dt>습도</dt><dd id="wx-hum">—</dd></div>
-        <div><dt>바람</dt><dd id="wx-wind">—</dd></div>
-      </dl>
+      <ul class="wx-more" id="wx-more"><li class="ds">불러오는 중…</li></ul>
       <p class="note" id="wx-time"></p>
-      <ul class="wx-more" id="wx-more"></ul>
     </section>
 
     <section class="card" aria-labelledby="mk-h">
@@ -147,21 +141,14 @@
     // 날씨
     if (w.status === 'fulfilled') {
       const x = w.value.rows[0];
-      $('wx-h').textContent = `${x.place} 날씨`;
-      $('wx-temp').textContent = deg(x.temp);
-      $('wx-sub').textContent = `체감 ${deg(x.feels)} · ${x.sky}`;
-      $('wx-mm').textContent = `${deg(x.min)} / ${deg(x.max)}`;
-      $('wx-rain').textContent = x.rain_pct + '%';
-      $('wx-hum').textContent = x.humidity + '%';
-      $('wx-wind').textContent = (+x.wind).toFixed(1) + ' km/h';
       $('wx-time').textContent = '측정 시각 ' + String(x.time).replace('T', ' ');
-      $('wx-more').replaceChildren(...w.value.rows.slice(1).map((y) => {
+      $('wx-more').replaceChildren(...w.value.rows.map((y) => {
         const li = el('li');
         li.append(el('span', { className: 'nm' }, y.place), el('span', { className: 'tp' }, deg(y.temp)),
           el('span', { className: 'ds' }, `체감 ${deg(y.feels)} · ${y.sky} · ${deg(y.min)}/${deg(y.max)} · 강수 ${y.rain_pct}%`));
         return li;
       }));
-    } else { $('wx-sub').textContent = '날씨를 불러오지 못했습니다.'; }
+    } else { $('wx-more').replaceChildren(el('li', { className: 'err' }, '날씨를 불러오지 못했습니다.')); }
 
     // 증시
     const mrows = m.status === 'fulfilled' ? m.value.rows : [];
