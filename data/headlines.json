@@ -1,182 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "트럼프, G20서 베트남 무역협정 서명·시진핑과 회담 예정",
-   "title_en": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-   "published": "2026-12-13T05:28+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "시진핑, 13~16일 마이애미 G20 참석…세계 경제 해법 연설 예정",
-   "title_en": "Xi to attend G20 summit in Miami",
-   "source": "China Daily",
-   "url": "https://www.chinadaily.com.cn/a/202612/12/WS6b1c83d9e4b03ebf851a1be5.html",
-   "published": "2026-12-12T09:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中, 시진핑 방미 앞두고도 트럼프의 '무역휴전 연장' 발언에 침묵",
-   "title_en": "China silent on Trump's promise to extend trade truce ahead of Xi's touchdown on US soil",
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/china-silent-trumps-promise-extend-trade-truce-ahead-xis-touchdown-us-soil",
-   "published": "2026-12-12T10:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "트럼프는 \"휴전 연장\", 中은 확답 피해…시진핑 플로리다行",
-   "title_en": "Trump Says America And China Will Extend Their Trade Truce. Xi Is Heading To Florida, But Beijing Isn't Making The Same Promise.",
-   "source": "IBTimes",
-   "url": "https://ibtimes.com/china-trump-tariff-truce-xi-visit-3810807",
-   "published": "2026-12-12T08:00+09:00"
-  },
-  {
-   "category": "세르비아 폭발 참사",
-   "title": "세르비아 폭약 공장 폭발…11명 사망·1,700여 명 부상",
-   "title_en": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "category": "BBC",
+   "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-13T03:15+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T16:12+09:00"
   },
   {
-   "category": "세르비아 폭발 참사",
-   "title": "세르비아 폭발 생존자들 \"비명과 폭발음에 잠 깼다\"",
-   "title_en": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "category": "BBC",
+   "title": "What we know about the deadly Serbia factory blast",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-13T04:36+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T15:34+09:00"
   },
   {
-   "category": "세르비아 폭발 참사",
-   "title": "감사 결과 \"세르비아 방산업체, 수년간 우크라이나에 무기 판매\"",
-   "title_en": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+   "category": "BBC",
+   "title": "Too few applying for £350 heating subsidy, says MP",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T15:17+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T15:01+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T13:13+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Escaped tiger recaptured alive in India after a week on loose",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-13T11:25+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-   "published": "2026-12-13T03:38+09:00"
+   "url": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+   "published": "2026-12-13T17:20+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "FT \"트럼프, 젤렌스키와 긴장된 통화서 언성 높이며 모스크바 방문 촉구\"",
-   "title_en": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+   "category": "New York Times",
+   "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+   "published": "2026-12-13T16:06+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+   "published": "2026-12-13T16:05+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+   "published": "2026-12-13T13:28+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "The Lavish Company Holiday Party Is Back. $20,000 Tuna Anyone?",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
+   "published": "2026-12-13T10:22+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Canada and India Reach Sweeping Trade Deal",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+   "published": "2026-12-13T08:22+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-   "published": "2026-12-13T05:15+09:00"
+   "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+   "published": "2026-12-13T17:40+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "자누스헨더슨 \"숨을 상황은 아니지만\" 강세장 경고…연준 인상·성장 둔화 우려",
-   "title_en": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "published": "2026-12-13T03:00+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "핌코 \"비관할 시장은 아냐\"…채권 ETF로 변동성 대응",
-   "title_en": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "published": "2026-12-13T01:00+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "밴스, AI 호황 속 '혁명' 막으려 기업들에 이익 공유 확대 촉구 예정",
-   "title_en": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+   "category": "The Guardian",
+   "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-   "published": "2026-12-13T04:12+09:00"
+   "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+   "published": "2026-12-13T16:34+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "라이언에어·젯2 등 유럽 저가항공사 데이터 유출",
-   "title_en": "Data breaches hit European budget airlines including Ryanair and Jet2",
+   "category": "The Guardian",
+   "title": "‘I feel such despair’: public sector pensions stopped without warning amid admin chaos",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
+   "published": "2026-12-13T16:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+   "published": "2026-12-13T15:43+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+   "published": "2026-12-13T15:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "The four key items in Andy Burnham’s bulging in-tray",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
+   "published": "2026-12-13T15:00+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
+   "published": "2026-12-13T17:24+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+   "published": "2026-12-13T17:07+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "2026: The year in pictures",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+   "published": "2026-12-13T17:05+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Escaped tiger captured in India after eight-day search",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
+   "published": "2026-12-13T15:59+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "US Senator displays bomb casing decorated for Christmas",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
+   "published": "2026-12-13T15:34+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "What the Houthis really want",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
+   "published": "2026-12-13T15:28+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+   "title_en": "",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
-   "published": "2026-12-13T02:06+09:00"
+   "url": "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+   "published": "2026-12-13T17:50+09:00"
   },
   {
-   "category": "국제",
-   "title": "美 상원, 셧다운 막는 예산안 통과",
-   "title_en": "Senate passes funding bill to avert US government shutdown",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-13T03:35+09:00"
+   "category": "CNBC",
+   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+   "published": "2026-12-13T16:50+09:00"
   },
   {
-   "category": "국제",
-   "title": "벨기에 총리, 예산 협상 실패로 사임",
-   "title_en": "Belgium's prime minister resigns after failed budget negotiations",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-13T04:03+09:00"
+   "category": "CNBC",
+   "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+   "published": "2026-12-13T15:00+09:00"
   },
   {
-   "category": "국제",
-   "title": "美 밀워키 모스크서 '무슬림 겨냥 공격'…1명 사망",
-   "title_en": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-12T23:21+09:00"
+   "category": "CNBC",
+   "title": "Auto industry slump gives booming defense sector a hiring boost",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+   "published": "2026-12-13T15:00+09:00"
   },
   {
-   "category": "국제",
-   "title": "트럼프는 왜 쿠바 압박을 키우나…튀르키예의 역할은",
-   "title_en": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss",
-   "published": "2026-12-13T05:08+09:00"
+   "category": "CNBC",
+   "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html",
+   "published": "2026-12-13T08:51+09:00"
   },
   {
-   "category": "국제",
-   "title": "美 연방 대마(헴프) 판매 금지 시행…알아야 할 것",
-   "title_en": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-   "published": "2026-12-13T05:09+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "세계 최고령자 에설 캐터햄, 117세로 별세",
-   "title_en": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-   "published": "2026-12-13T04:28+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "파리 시위대 \"뉴스채널 CNews 방송 중단하라\"",
-   "title_en": "Paris protesters demand French news channel CNews be taken off air",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air?traffic_source=rss",
-   "published": "2026-12-13T04:40+09:00"
-  },
-  {
-   "category": "스포츠",
-   "title": "바르셀로나, 말라가 6-0 대파…레알 마드리드에 승점 11점 앞서",
-   "title_en": "Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss",
-   "published": "2026-12-13T05:07+09:00"
-  },
-  {
-   "category": "스포츠",
-   "title": "맨시티·첼시 3-3 무승부…홀란 막판 결정적 기회 놓쳐",
-   "title_en": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss",
-   "published": "2026-12-13T05:23+09:00"
+   "category": "CNBC",
+   "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html",
+   "published": "2026-12-13T08:34+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-13T06:06+09:00"
+   "value": "2026-12-13T18:17+09:00"
   }
  ]
 }
