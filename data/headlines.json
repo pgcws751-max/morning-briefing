@@ -1,250 +1,194 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T05:46+09:00"
+   "category": "중국",
+   "title": "신화 \"트럼프, 시진핑에 '대중국 반도체 수출 늘릴 의향' 밝혀\"…마이애미 만찬서 칩 협력 합의",
+   "title_en": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "source": "CNBC",
+   "url": "https://cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "published": "2026-12-16T15:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "New BBC licence fee plan for every household set out by culture secretary",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T05:13+09:00"
+   "category": "중국",
+   "title": "트럼프·시진핑 마이애미 만찬 회담 종료…무역휴전 연장 공식 발표는 아직",
+   "title_en": "Trump and Xi conclude dinner summit in Miami",
+   "source": "JKN",
+   "url": "https://news.jkn.co.kr/editions/english/post/1170133",
+   "published": "2026-12-16T12:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T04:26+09:00"
+   "category": "중국",
+   "title": "트럼프·시진핑, 1월 10일 만료 무역휴전 연장 모색…AI 안전도 논의",
+   "title_en": "Trump, Xi Seek Trade Truce Extension at Miami Dinner",
+   "source": "Alhurra",
+   "url": "https://alhurra.com/en/62043",
+   "published": "2026-12-16T10:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T04:05+09:00"
+   "category": "중국",
+   "title": "中 간쑤성 규모 5.8 지진 사망자 62명으로 늘어…124명 부상",
+   "title_en": "Death toll in China earthquake rises to 62, 124 injured",
+   "source": "News on AIR",
+   "url": "https://newsonair.gov.in/death-toll-in-china-earthquake-rises-to-62-124-injured/",
+   "published": "2026-12-15T12:00+09:00"
   },
   {
-   "category": "BBC",
-   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T03:10+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Florida couple charged after pet raccoon kills baby at nursery",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T02:46+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-   "published": "2026-12-17T05:56+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "The Resurgence of Hamas",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-   "published": "2026-12-17T05:52+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-   "published": "2026-12-17T05:51+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-   "published": "2026-12-17T05:51+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
-   "published": "2026-12-17T05:13+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-   "published": "2026-12-17T04:53+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-   "title_en": "",
+   "category": "중국",
+   "title": "캐나다 정보기관장 \"유대교 회당·美 영사관 공격 배후는 이란 추정\"…중·러 위협도 경고",
+   "title_en": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
    "published": "2026-12-17T05:48+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-   "published": "2026-12-17T05:19+09:00"
+   "category": "AI 규제",
+   "title": "美 주정부들, '초위험' AI 막으려 오픈AI·앤트로픽·구글 제소",
+   "title_en": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T04:05+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "Israel approves new settlement expansion in occupied West Bank",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-   "published": "2026-12-17T04:45+09:00"
+   "category": "AI 규제",
+   "title": "제프리스 하원 민주당 대표, AI '권리장전' 발표",
+   "title_en": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+   "published": "2026-12-17T04:46+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
-   "published": "2026-12-17T04:43+09:00"
+   "category": "AI 규제",
+   "title": "구글, 10억 달러 내고 학생들에게 AI 없는 검색 제공 합의",
+   "title_en": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "published": "2026-12-17T05:56+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-   "published": "2026-12-17T04:24+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
-   "published": "2026-12-17T04:24+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-   "published": "2026-12-17T05:59+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-   "published": "2026-12-17T05:50+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Alaska says no criminality in same-name US Senate race investigation",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-   "published": "2026-12-17T05:35+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-   "published": "2026-12-17T05:08+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
-   "published": "2026-12-17T05:04+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
-   "published": "2026-12-17T04:53+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds: Live updates",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "다우 200포인트 올라 5일 연속 하락 마감…기술주 반등, S&P 올해 상승 유지",
+   "title_en": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
    "published": "2026-12-17T06:04+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Apple announces $8.5 billion deal with Micron for memory",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "애플, 마이크론과 85억 달러 메모리 계약",
+   "title_en": "Apple announces $8.5 billion deal with Micron for memory",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
    "published": "2026-12-17T05:48+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "암호화폐로 돈 번 트럼프 일가, 재산 수십억 달러 증발",
+   "title_en": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
    "published": "2026-12-17T05:33+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "프린시펄 CEO \"사이버 공격에 AI 개입 정황\"",
+   "title_en": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
    "published": "2026-12-17T05:33+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "category": "경제·시장",
+   "title": "FDA, 여러 암을 찾아내는 혈액검사 승인",
+   "title_en": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+   "published": "2026-12-17T04:53+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 포격으로 시리아 남부 유엔 평화유지군 4명 사망",
+   "title_en": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "published": "2026-12-17T05:19+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘, 서안지구 정착촌 확장 새로 승인",
+   "title_en": "Israel approves new settlement expansion in occupied West Bank",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+   "published": "2026-12-17T04:45+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "하마스의 재기",
+   "title_en": "The Resurgence of Hamas",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+   "published": "2026-12-17T05:52+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "레오 교황, 이스라엘 대통령과 통화서 가자·서안 우려 전달",
+   "title_en": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+   "published": "2026-12-17T05:04+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "언론인보호위원회 \"이스라엘, 2026년 언론인 수감 세계 2위\"",
+   "title_en": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+   "published": "2026-12-17T05:50+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미국의 쿠바 경제 장악은 이미 시작됐다",
+   "title_en": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+   "published": "2026-12-17T05:51+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "아이티 갱단 소탕 작전 혼란에 수천 명 바다로 피란",
+   "title_en": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+   "published": "2026-12-17T05:51+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 대법원, 트럼프 명예훼손 판결 면책 추진 심리",
+   "title_en": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+   "published": "2026-12-17T05:59+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "英 문화장관, 모든 가구 대상 새 BBC 수신료안 발표",
+   "title_en": "New BBC licence fee plan for every household set out by culture secretary",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-17T05:13+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-   "published": "2026-12-17T04:46+09:00"
+   "category": "국제",
+   "title": "가자 힌드 라잡 피살 다룬 영화, 아카데미 예비 후보 올라",
+   "title_en": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+   "published": "2026-12-17T04:53+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
