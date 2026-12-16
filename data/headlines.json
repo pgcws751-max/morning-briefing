@@ -1,190 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "中 11월 경제지표 일제히 부진…산업생산 4.6%·소매판매 0.5%",
-   "title_en": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "published": "2026-12-15T13:00+09:00"
+   "category": "BBC",
+   "title": "UK inflation rate remains at 3.6%",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T18:11+09:00"
   },
   {
-   "category": "중국",
-   "title": "中 1~11월 고정자산투자 8.9% 감소…2020년 4월 이후 최대 낙폭",
-   "title_en": "China's industrial output growth slows to 4.6% in Nov, retail sales rise",
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/world-news/china-s-industrial-output-growth-slows-to-4-6-in-nov-retail-sales-rise-126121500158_1.html",
-   "published": "2026-12-15T12:00+09:00"
+   "category": "BBC",
+   "title": "Government to propose £150 fee on all households to fund BBC",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T18:09+09:00"
   },
   {
-   "category": "중국",
-   "title": "트럼프·시진핑, 무역·반도체 갈등 속 G20 만찬서 올해 네 번째 회담",
-   "title_en": "Trump, Xi set for fourth meeting this year over G20 dinner in Miami amid trade, chip tensions",
-   "source": "ANI",
-   "url": "https://www.aninews.in/news/world/us/trump-xi-set-for-fourth-meeting-this-year-over-g20-dinner-in-miami-amid-trade-chip-tensions20261215211714/",
-   "published": "2026-12-15T21:17+09:00"
+   "category": "BBC",
+   "title": "Tesco plans grocery deliveries by drone",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T16:44+09:00"
   },
   {
-   "category": "중국",
-   "title": "트럼프, 시진핑 만찬 앞두고 G20서 에너지·AI 압박",
-   "title_en": "Trump to press G20 leaders on energy and AI ahead of dinner with Xi",
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/news/us/2026/12/15/trump-xi-g20-miami/",
-   "published": "2026-12-15T20:00+09:00"
+   "category": "BBC",
+   "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T16:41+09:00"
   },
   {
-   "category": "G20 정상회의",
-   "title": "G20 마지막 날, 러시아는 우크라이나 전쟁 옹호",
-   "title_en": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
+   "category": "BBC",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T14:55+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T14:53+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+   "title_en": "",
    "source": "New York Times",
    "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-   "published": "2026-12-16T05:59+09:00"
+   "published": "2026-12-16T18:07+09:00"
   },
   {
-   "category": "G20 정상회의",
-   "title": "라브로프 논란 뒤 트럼프, G20 수습에 진땀",
-   "title_en": "Trump scrambles to get G20 summit back on track after Lavrov controversy",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-   "published": "2026-12-16T04:16+09:00"
-  },
-  {
-   "category": "G20 정상회의",
-   "title": "푸틴은 오고 젤렌스키는 빠진 G20…러시아 고립 끝나나",
-   "title_en": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-   "published": "2026-12-16T05:04+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "러시아·우크라이나, 개전 이후 최대 규모 포로 교환 시작",
-   "title_en": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T02:38+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "트럼프의 잇단 친러 행보에 우크라이나인들 협상 기대 사라져",
-   "title_en": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+   "category": "New York Times",
+   "title": "The U.S. Has the Chips but China Controls the Robots",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
-   "published": "2026-12-16T05:22+09:00"
+   "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+   "published": "2026-12-16T15:52+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "다우 800포인트 가까이 폭락하며 올해 상승분 반납…엔비디아 하락",
-   "title_en": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-   "published": "2026-12-16T06:02+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "윌리엄스 뉴욕 연은 총재, AI 영향 들며 추가 금리 인상 시사",
-   "title_en": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "published": "2026-12-16T05:34+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "증시 매도세에 안전자산 몰리며 10년물 국채 금리 하락",
-   "title_en": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-   "published": "2026-12-16T06:02+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "오라클, 실적 호조에 10% 급등",
-   "title_en": "Oracle pops 10% as analysts applaud earnings momentum",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "published": "2026-12-16T06:01+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "BP \"화석연료 수요 2035년까지 안 줄어\"…생산 재집중",
-   "title_en": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-   "published": "2026-12-16T04:02+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "코인베이스, 美 고객 대상 주식 무기한 선물 출시",
-   "title_en": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-   "published": "2026-12-16T05:25+09:00"
-  },
-  {
-   "category": "한국",
-   "title": "AI 경쟁 따라잡으려는 한국의 전략: 모든 국민에 무료 제공",
-   "title_en": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+   "category": "New York Times",
+   "title": "Why Modern Wars Last So Long",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
-   "published": "2026-12-16T06:01+09:00"
+   "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+   "published": "2026-12-16T14:40+09:00"
   },
   {
-   "category": "중동",
-   "title": "이스라엘 새 외무장관 \"정착민 폭력 단속하겠다\"",
-   "title_en": "New Israeli foreign minister promises to crack down on settler violence",
+   "category": "New York Times",
+   "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+   "published": "2026-12-16T14:01+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+   "published": "2026-12-16T14:01+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+   "published": "2026-12-16T13:44+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-   "published": "2026-12-16T05:31+09:00"
+   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "published": "2026-12-16T18:21+09:00"
   },
   {
-   "category": "국제",
-   "title": "트럼프, BBC 명예훼손 소송서 선서 증언 하기로",
-   "title_en": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T03:22+09:00"
+   "category": "The Guardian",
+   "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+   "published": "2026-12-16T18:12+09:00"
   },
   {
-   "category": "국제",
-   "title": "유엔, 아이티 단속 작전으로 300명 가까이 숨진 사태 규탄",
-   "title_en": "UN decries Haiti raids that killed nearly 300 people",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T02:32+09:00"
+   "category": "The Guardian",
+   "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+   "published": "2026-12-16T18:00+09:00"
   },
   {
-   "category": "국제",
-   "title": "美 하원 민주당, 내년 엡스타인 조사 재개 계획 발표",
-   "title_en": "US House Democrats lay out plan to renew Epstein investigation next year",
+   "category": "The Guardian",
+   "title": "UK police let US investigate at least 38 alleged offences by military personnel",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/16/uk-police-us-military-38-alleged-offences",
+   "published": "2026-12-16T18:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+   "published": "2026-12-16T17:27+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+   "published": "2026-12-16T17:00+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
-   "published": "2026-12-16T04:47+09:00"
+   "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+   "published": "2026-12-16T18:26+09:00"
   },
   {
-   "category": "국제",
-   "title": "다빈치 '최후의 만찬' 관람 쉬워지지만 더 비싸진다",
-   "title_en": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T04:32+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "아프리카 챔피언 마멜로디 선다운스, 인터컨티넨탈컵서 PSG에 도전",
-   "title_en": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+   "category": "Al Jazeera",
+   "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
-   "published": "2026-12-16T03:54+09:00"
+   "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+   "published": "2026-12-16T18:11+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Mapping the growing threats facing mosques across the US",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+   "published": "2026-12-16T17:56+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+   "published": "2026-12-16T17:17+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+   "published": "2026-12-16T17:01+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+   "published": "2026-12-16T16:54+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+   "published": "2026-12-16T18:17+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "published": "2026-12-16T16:58+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "U.S. and China remain in an unstable truce: Expert",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/16/us-and-china-remain-in-an-unstable-truce-expert.html",
+   "published": "2026-12-16T16:58+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "published": "2026-12-16T16:34+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+   "published": "2026-12-16T16:26+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "published": "2026-12-16T16:25+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-16T06:06+09:00"
+   "value": "2026-12-16T18:37+09:00"
   }
  ]
 }
