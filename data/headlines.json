@@ -1,250 +1,194 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T04:29+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Christmas joy for Poundland workers after jobs are saved",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T03:35+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T03:26+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T02:46+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T01:38+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T01:30+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Stocks Rally After Weeks of Steep Losses",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-   "published": "2026-12-18T06:02+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-   "published": "2026-12-18T05:57+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Senators Ask Nvidia’s Board and Others to Testify",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-   "published": "2026-12-18T05:50+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Half a Century of Punk",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
-   "published": "2026-12-18T05:44+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-   "published": "2026-12-18T05:35+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-   "published": "2026-12-18T05:30+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-   "published": "2026-12-18T05:13+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-   "published": "2026-12-18T05:11+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-   "published": "2026-12-18T05:01+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-   "published": "2026-12-18T04:21+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "published": "2026-12-18T04:15+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-   "published": "2026-12-18T02:52+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-   "published": "2026-12-18T05:44+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "published": "2026-12-18T05:39+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-   "published": "2026-12-18T05:27+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-   "published": "2026-12-18T05:26+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "India and the EU sign landmark free trade agreement",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-   "published": "2026-12-18T05:26+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
-   "published": "2026-12-18T05:22+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-   "published": "2026-12-18T06:04+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound: Live updates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-   "published": "2026-12-18T06:02+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-   "title_en": "",
+   "category": "중국",
+   "title": "美 의회, 중국산 차량 판매 금지법 통과…트럼프 서명만 남아",
+   "title_en": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
    "published": "2026-12-18T04:58+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-   "published": "2026-12-18T04:53+09:00"
+   "category": "중국",
+   "title": "美 의원들, 2042년까지 중국 차량 판매 금지 표결",
+   "title_en": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T01:30+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "title_en": "",
+   "category": "중국",
+   "title": "中 상무부, 법안 지지한 GM 등 美 자동차업체 불러 '경고'",
+   "title_en": "China summons GM, other US automakers over connected vehicle security bill",
+   "source": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
+   "published": "2026-12-14T12:00+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "러트닉 美 상무장관, 엔비디아 칩 중국 유출로 여야 질타 받아",
+   "title_en": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "published": "2026-12-18T04:15+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "러트닉, 엔비디아 칩 밀반입 책임 부인…사퇴 요구 직면",
+   "title_en": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T04:29+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "다우 1,000포인트 급등·나스닥 4%↑…기술주 주도 반등",
+   "title_en": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound: Live updates",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "published": "2026-12-18T06:02+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "몇 주간의 급락 끝 증시 반등",
+   "title_en": "Stocks Rally After Weeks of Steep Losses",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+   "published": "2026-12-18T06:02+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "이란, 중동 유조선 공격 확대…유가 4% 급등",
+   "title_en": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
    "published": "2026-12-18T04:47+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "굴스비 시카고 연은 총재 \"AI가 '위험한' 인플레 위협\"",
+   "title_en": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
    "published": "2026-12-18T04:40+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "오픈AI, 상장 앞두고 개인투자자 담당 채용",
+   "title_en": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+   "published": "2026-12-18T04:53+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "인도·EU, 역사적 자유무역협정 서명",
+   "title_en": "India and the EU sign landmark free trade agreement",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "published": "2026-12-18T05:26+09:00"
+  },
+  {
+   "category": "엔비디아 청문회",
+   "title": "상원, 엔비디아 이사회 등에 증언 요구",
+   "title_en": "Senators Ask Nvidia’s Board and Others to Testify",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+   "published": "2026-12-18T05:50+09:00"
+  },
+  {
+   "category": "엡스타인 파일",
+   "title": "美 의회, 엡스타인 파일 공개 법안 트럼프 거부권 무효화…다음은",
+   "title_en": "Congress overrides Trump’s Epstein files veto: What happens next?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+   "published": "2026-12-18T05:26+09:00"
+  },
+  {
+   "category": "엡스타인 파일",
+   "title": "분석: 엡스타인 역풍 재점화에 트럼프, 공화당 분노 직면",
+   "title_en": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T03:26+09:00"
+  },
+  {
+   "category": "엡스타인 파일",
+   "title": "엡스타인 피해자들, 파일 추가 공개 늦춰 달라며 법무부 제소",
+   "title_en": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+   "published": "2026-12-18T05:30+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "유엔 대사들, 평화유지군 사망 뒤 이스라엘에 시리아 철수 요구",
+   "title_en": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "published": "2026-12-18T05:39+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "네팔, 이스라엘 공습에 평화유지군 4명 숨지자 해명 요구",
+   "title_en": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+   "published": "2026-12-18T05:35+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "보고서 \"미군, 걸프 호텔에 병력 숨겨 전쟁법 위반 가능성 높아\"",
+   "title_en": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+   "published": "2026-12-18T05:27+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "버넘 英 총리, 10년 계획서 상원 폐지 제안…왕실과 충돌 예고",
+   "title_en": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+   "published": "2026-12-18T05:11+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "ICC, 베네수엘라 관리 2명 반인도 범죄 혐의로 체포영장 청구",
+   "title_en": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+   "published": "2026-12-18T04:21+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "나이지리아 전력망 붕괴로 전국 정전",
+   "title_en": "Nigeria hit by nationwide blackouts after power grid collapse",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T02:46+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "유엔 기후 손실·피해 기금, 첫 지원금 5개국에 지급",
+   "title_en": "Five countries first to receive cash from UN loss and damage climate fund",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T01:38+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "영국 모스크에 이메일 폭탄 위협…경계 당부",
+   "title_en": "UK mosques warned to stay vigilant after emailed bomb threats",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+   "published": "2026-12-18T05:01+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
