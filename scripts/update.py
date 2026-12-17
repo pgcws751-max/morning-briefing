@@ -70,14 +70,7 @@ PLACES = [
 ]
 
 
-def weather_one(place: str, lat: float, lon: float) -> dict:
-    d = get_json(
-        "https://api.open-meteo.com/v1/forecast"
-        f"?latitude={lat}&longitude={lon}"
-        "&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code"
-        "&daily=temperature_2m_min,temperature_2m_max,precipitation_probability_max,weather_code"
-        "&timezone=Asia%2FSeoul&forecast_days=1"
-    )
+def _wx_row(place: str, d: dict) -> dict:
     c, day = d["current"], d["daily"]
     return {
         "place": place,
@@ -95,12 +88,30 @@ def weather_one(place: str, lat: float, lon: float) -> dict:
 
 
 def weather() -> None:
-    rows = [weather_one(*PLACES[0])]  # 기본 지역이 실패하면 전체 실패로 처리
-    for place, lat, lon in PLACES[1:]:
+    """세 지역을 한 번에 요청합니다. Open-Meteo가 GitHub 서버에 429(요청 과다)를 주면 잠시 쉬고 다시 시도합니다."""
+    import time
+    lats = ",".join(str(p[1]) for p in PLACES)
+    lons = ",".join(str(p[2]) for p in PLACES)
+    url = ("https://api.open-meteo.com/v1/forecast"
+           f"?latitude={lats}&longitude={lons}"
+           "&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code"
+           "&daily=temperature_2m_min,temperature_2m_max,precipitation_probability_max,weather_code"
+           "&timezone=Asia%2FSeoul&forecast_days=1")
+    last = None
+    for wait in (0, 20, 45, 90):
+        if wait:
+            print(f"[info] 날씨 재시도 전 {wait}초 대기 ({last})")
+            time.sleep(wait)
         try:
-            rows.append(weather_one(place, lat, lon))
+            d = get_json(url)
+            break
         except Exception as e:  # noqa: BLE001
-            print(f"[warn] {place} 날씨 실패: {e}")
+            last = e
+    else:
+        raise RuntimeError(f"날씨 요청 4번 모두 실패: {last}")
+    if isinstance(d, dict):
+        d = [d]
+    rows = [_wx_row(place, x) for (place, _, _), x in zip(PLACES, d)]
     write("weather", rows, "Open-Meteo 예보 (안산시 상록구 건건동, 부산 기장군 일광면, 김해시 삼방동)")
 
 
