@@ -146,19 +146,27 @@
   },
   {
    "category": "Al Jazeera",
+   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+   "published": "2026-12-18T05:44+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "published": "2026-12-18T05:39+09:00"
+  },
+  {
+   "category": "Al Jazeera",
    "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
    "title_en": "",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
    "published": "2026-12-18T05:27+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "India and the EU sign landmark free trade agreement",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-   "published": "2026-12-18T05:26+09:00"
   },
   {
    "category": "Al Jazeera",
@@ -170,27 +178,19 @@
   },
   {
    "category": "Al Jazeera",
+   "title": "India and the EU sign landmark free trade agreement",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "published": "2026-12-18T05:26+09:00"
+  },
+  {
+   "category": "Al Jazeera",
    "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
    "title_en": "",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
    "published": "2026-12-18T05:22+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-   "published": "2026-12-18T05:21+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Iranian FM visits western Africa to build trade and security relations",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-   "published": "2026-12-18T05:20+09:00"
   },
   {
    "category": "CNBC",
@@ -248,7 +248,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-18T06:06+09:00"
+   "value": "2026-12-18T06:07+09:00"
   }
  ]
 }
