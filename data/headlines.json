@@ -1,198 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "美 의회, 중국산 차량 판매 금지법 통과…트럼프 서명만 남아",
-   "title_en": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-   "published": "2026-12-18T04:58+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "美 의원들, 2042년까지 중국 차량 판매 금지 표결",
-   "title_en": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "category": "BBC",
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T01:30+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T05:23+09:00"
   },
   {
-   "category": "중국",
-   "title": "中 상무부, 법안 지지한 GM 등 美 자동차업체 불러 '경고'",
-   "title_en": "China summons GM, other US automakers over connected vehicle security bill",
-   "source": "BNN Bloomberg",
-   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/14/china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
-   "published": "2026-12-14T12:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "러트닉 美 상무장관, 엔비디아 칩 중국 유출로 여야 질타 받아",
-   "title_en": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "published": "2026-12-18T04:15+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "러트닉, 엔비디아 칩 밀반입 책임 부인…사퇴 요구 직면",
-   "title_en": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "category": "BBC",
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T04:29+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T04:57+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "다우 1,000포인트 급등·나스닥 4%↑…기술주 주도 반등",
-   "title_en": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound: Live updates",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-   "published": "2026-12-18T06:02+09:00"
+   "category": "BBC",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T04:55+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "몇 주간의 급락 끝 증시 반등",
-   "title_en": "Stocks Rally After Weeks of Steep Losses",
+   "category": "BBC",
+   "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T04:09+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T03:22+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T01:25+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-   "published": "2026-12-18T06:02+09:00"
+   "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+   "published": "2026-12-19T05:49+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "이란, 중동 유조선 공격 확대…유가 4% 급등",
-   "title_en": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "published": "2026-12-18T04:47+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "굴스비 시카고 연은 총재 \"AI가 '위험한' 인플레 위협\"",
-   "title_en": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "published": "2026-12-18T04:40+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "오픈AI, 상장 앞두고 개인투자자 담당 채용",
-   "title_en": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-   "published": "2026-12-18T04:53+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "인도·EU, 역사적 자유무역협정 서명",
-   "title_en": "India and the EU sign landmark free trade agreement",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-   "published": "2026-12-18T05:26+09:00"
-  },
-  {
-   "category": "엔비디아 청문회",
-   "title": "상원, 엔비디아 이사회 등에 증언 요구",
-   "title_en": "Senators Ask Nvidia’s Board and Others to Testify",
+   "category": "New York Times",
+   "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-   "published": "2026-12-18T05:50+09:00"
+   "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+   "published": "2026-12-19T05:46+09:00"
   },
   {
-   "category": "엡스타인 파일",
-   "title": "美 의회, 엡스타인 파일 공개 법안 트럼프 거부권 무효화…다음은",
-   "title_en": "Congress overrides Trump’s Epstein files veto: What happens next?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-   "published": "2026-12-18T05:26+09:00"
-  },
-  {
-   "category": "엡스타인 파일",
-   "title": "분석: 엡스타인 역풍 재점화에 트럼프, 공화당 분노 직면",
-   "title_en": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T03:26+09:00"
-  },
-  {
-   "category": "엡스타인 파일",
-   "title": "엡스타인 피해자들, 파일 추가 공개 늦춰 달라며 법무부 제소",
-   "title_en": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+   "category": "New York Times",
+   "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-   "published": "2026-12-18T05:30+09:00"
+   "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
+   "published": "2026-12-19T05:36+09:00"
   },
   {
-   "category": "중동",
-   "title": "유엔 대사들, 평화유지군 사망 뒤 이스라엘에 시리아 철수 요구",
-   "title_en": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "published": "2026-12-18T05:39+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "네팔, 이스라엘 공습에 평화유지군 4명 숨지자 해명 요구",
-   "title_en": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+   "category": "New York Times",
+   "title": "Warby Parker’s Next Big Bet: Smart Glasses",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-   "published": "2026-12-18T05:35+09:00"
+   "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+   "published": "2026-12-19T04:25+09:00"
   },
   {
-   "category": "중동",
-   "title": "보고서 \"미군, 걸프 호텔에 병력 숨겨 전쟁법 위반 가능성 높아\"",
-   "title_en": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "category": "New York Times",
+   "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+   "published": "2026-12-19T04:23+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+   "published": "2026-12-19T04:21+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+   "published": "2026-12-19T05:48+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "published": "2026-12-19T05:06+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "published": "2026-12-19T04:23+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+   "published": "2026-12-19T04:16+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "published": "2026-12-19T04:13+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+   "published": "2026-12-19T02:58+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-   "published": "2026-12-18T05:27+09:00"
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+   "published": "2026-12-19T05:47+09:00"
   },
   {
-   "category": "국제",
-   "title": "버넘 英 총리, 10년 계획서 상원 폐지 제안…왕실과 충돌 예고",
-   "title_en": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-   "published": "2026-12-18T05:11+09:00"
+   "category": "Al Jazeera",
+   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+   "published": "2026-12-19T05:47+09:00"
   },
   {
-   "category": "국제",
-   "title": "ICC, 베네수엘라 관리 2명 반인도 범죄 혐의로 체포영장 청구",
-   "title_en": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-   "published": "2026-12-18T04:21+09:00"
+   "category": "Al Jazeera",
+   "title": "How tricky will it be to scrap the House of Lords?",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+   "published": "2026-12-19T05:08+09:00"
   },
   {
-   "category": "국제",
-   "title": "나이지리아 전력망 붕괴로 전국 정전",
-   "title_en": "Nigeria hit by nationwide blackouts after power grid collapse",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T02:46+09:00"
+   "category": "Al Jazeera",
+   "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+   "published": "2026-12-19T05:06+09:00"
   },
   {
-   "category": "국제",
-   "title": "유엔 기후 손실·피해 기금, 첫 지원금 5개국에 지급",
-   "title_en": "Five countries first to receive cash from UN loss and damage climate fund",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T01:38+09:00"
+   "category": "Al Jazeera",
+   "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+   "published": "2026-12-19T05:06+09:00"
   },
   {
-   "category": "국제",
-   "title": "영국 모스크에 이메일 폭탄 위협…경계 당부",
-   "title_en": "UK mosques warned to stay vigilant after emailed bomb threats",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-   "published": "2026-12-18T05:01+09:00"
+   "category": "Al Jazeera",
+   "title": "Serbia raises death toll from arms factory explosions to 16 people",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+   "published": "2026-12-19T04:47+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "published": "2026-12-19T06:03+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "published": "2026-12-19T05:27+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "published": "2026-12-19T05:06+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "published": "2026-12-19T04:58+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "published": "2026-12-19T04:54+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "published": "2026-12-19T04:25+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-18T06:07+09:00"
+   "value": "2026-12-19T06:06+09:00"
   }
  ]
 }
