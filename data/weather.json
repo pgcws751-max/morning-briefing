@@ -2,42 +2,42 @@
  "rows": [
   {
    "place": "안산 건건동",
-   "time": "2026-12-19T06:00",
-   "temp": -5.8,
-   "feels": -10.3,
+   "time": "2026-12-19T09:45",
+   "temp": -3.9,
+   "feels": -8.9,
    "sky": "맑음",
-   "humidity": 67,
-   "wind": 7.9,
-   "min": -6.8,
-   "max": 0.3,
+   "humidity": 52,
+   "wind": 10.3,
+   "min": -6.9,
+   "max": 0.5,
    "day_sky": "흐림",
    "rain_pct": 0
   },
   {
    "place": "부산 기장 일광면",
-   "time": "2026-12-19T06:00",
-   "temp": 4.0,
-   "feels": -2.0,
+   "time": "2026-12-19T09:45",
+   "temp": 5.6,
+   "feels": 0.0,
    "sky": "대체로 맑음",
-   "humidity": 37,
-   "wind": 19.6,
-   "min": 3.5,
-   "max": 9.0,
-   "day_sky": "흐림",
-   "rain_pct": 2
+   "humidity": 32,
+   "wind": 15.8,
+   "min": 3.4,
+   "max": 8.9,
+   "day_sky": "구름 조금",
+   "rain_pct": 0
   },
   {
    "place": "김해 삼방동",
-   "time": "2026-12-19T06:00",
-   "temp": 0.6,
-   "feels": -4.9,
+   "time": "2026-12-19T09:45",
+   "temp": 2.0,
+   "feels": -3.7,
    "sky": "대체로 맑음",
-   "humidity": 48,
-   "wind": 15.9,
-   "min": -0.4,
-   "max": 7.0,
+   "humidity": 45,
+   "wind": 17.7,
+   "min": -0.5,
+   "max": 7.1,
    "day_sky": "흐림",
-   "rain_pct": 0
+   "rain_pct": 2
   }
  ],
  "meta": [
@@ -47,7 +47,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-19T06:06+09:00"
+   "value": "2026-12-19T09:53+09:00"
   }
  ]
 }
