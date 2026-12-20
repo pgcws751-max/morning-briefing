@@ -1,190 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "中 반커 채권자들, 만기 연장안 3건 모두 거부…22일 20억 위안 채권 상환 고비",
-   "title_en": "China 5 - December 19, 2026 (Vanke bondholders reject extension proposals)",
-   "source": "Asia Society",
-   "url": "https://asiasociety.org/policy-institute/china-5-december-19-2026",
-   "published": "2026-12-19T09:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中, 한국·미국·EU산 합성고무 반덤핑 관세 연장 추진",
-   "title_en": "China 5 - December 19, 2026 (anti-dumping duties on synthetic rubber)",
-   "source": "Asia Society",
-   "url": "https://asiasociety.org/policy-institute/china-5-december-19-2026#rubber",
-   "published": "2026-12-19T09:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "'듄 3' 中 개봉 시사회 줄줄이 취소…공식 이유는 안 밝혀",
-   "title_en": "China 5 - December 19, 2026 (Dune: Part Three premiere cancelled)",
-   "source": "Asia Society",
-   "url": "https://asiasociety.org/policy-institute/china-5-december-19-2026#dune",
-   "published": "2026-12-19T09:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "신화 \"트럼프, 칩 수출 확대 약속\" 보도에 백악관 \"정책 변화 없다\"",
-   "title_en": "Xinhua: Trump told Xi US would expand chip exports; White House says policy unchanged",
-   "source": "GitHub · daily-china-tech-scan",
-   "url": "https://github.com/Jealouszj/daily-china-tech-scan/issues/189",
-   "published": "2026-12-19T12:00+09:00"
-  },
-  {
-   "category": "한국",
-   "title": "트럼프, 정상회담서 한국에 무역적자·주한미군 비용 압박",
-   "title_en": "Trump presses South Korea on trade gap, troop costs at summit",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
-   "published": "2026-12-19T19:50+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "美 \"세르비아 공장 폭발 배후는 러시아 정보기관\" 판단",
-   "title_en": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "published": "2026-12-20T05:04+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "루마니아 \"러시아, 나토 영해서 화물선 3척 공격\"",
-   "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "category": "BBC",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T02:22+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T02:57+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "폴란드 \"러시아, 10대에 돈 주고 기념물에 방화 낙서 시켜\"",
-   "title_en": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-   "published": "2026-12-20T03:17+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "우크라이나, 키이우 차량 폭탄 장성 살해 용의자 기소",
-   "title_en": "Ukraine charges man over Kyiv car bomb that killed military commander",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-   "published": "2026-12-20T03:33+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "후티, 사우디 발전소 공격 주장…항구 대피 촉구",
-   "title_en": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-   "published": "2026-12-20T05:02+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "美 민주당 중진, 이스라엘에 60억 달러 무기 수출 계획에 '격분'",
-   "title_en": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T04:12+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "상원, 트럼프의 이란 전쟁 개시 경위 조사 착수",
-   "title_en": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-   "published": "2026-12-19T21:20+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "앵글로아메리칸 칠레 구리 광산, 유출 사고로 가동 중단 명령",
-   "title_en": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T04:07+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "소형 원자로 건설 경쟁…비용은 누가 내나",
-   "title_en": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-   "published": "2026-12-19T15:00+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "스페인 철도공사 사이버 공격…개인정보 유출",
-   "title_en": "Spain’s rail operator hit by cyberattack, compromising personal data",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-   "published": "2026-12-20T05:24+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "'어벤져스: 둠스데이', 혹평에도 박스오피스 기록 눈앞",
-   "title_en": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-   "published": "2026-12-20T04:29+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "멜라니아 \"반트럼프 공화당 의원의 엡스타인 주장은 거짓\"",
-   "title_en": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "category": "BBC",
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "title_en": "",
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T05:38+09:00"
+   "published": "2026-12-21T02:12+09:00"
   },
   {
-   "category": "국제",
-   "title": "시위·재정위기 속 프랑스, 선거 앞두고 예산안 확정",
-   "title_en": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "category": "BBC",
+   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T01:23+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T00:50+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T00:29+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T22:11+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-   "published": "2026-12-20T04:21+09:00"
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "published": "2026-12-21T05:59+09:00"
   },
   {
-   "category": "국제",
-   "title": "엘니뇨 폭우로 에콰도르서 최소 12명 사망",
-   "title_en": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "category": "New York Times",
+   "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+   "published": "2026-12-21T05:34+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "A Deadly Virus Nears a Megacity",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+   "published": "2026-12-21T05:22+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+   "published": "2026-12-21T03:45+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "published": "2026-12-21T03:41+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Cancer Research Has Been Disrupted Under Trump",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "published": "2026-12-21T03:38+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "published": "2026-12-20T03:33+09:00"
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+   "published": "2026-12-21T05:29+09:00"
   },
   {
-   "category": "국제",
-   "title": "태즈메이니아 고대 소나무가 보여준 2천 년 여름 기온…최근 급상승",
-   "title_en": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+   "category": "The Guardian",
+   "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-   "published": "2026-12-20T04:00+09:00"
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+   "published": "2026-12-21T04:53+09:00"
   },
   {
-   "category": "국제",
-   "title": "버넘 英 총리 \"찰스 국왕 겨냥한 익명 브리핑 즉각 중단하라\"",
-   "title_en": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+   "category": "The Guardian",
+   "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-   "published": "2026-12-20T05:11+09:00"
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+   "published": "2026-12-21T04:52+09:00"
   },
   {
-   "category": "스포츠",
-   "title": "리버풀, 각포 멀티골로 토트넘에 2-1 승",
-   "title_en": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+   "category": "The Guardian",
+   "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+   "published": "2026-12-21T04:24+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+   "published": "2026-12-21T04:09+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "published": "2026-12-21T04:07+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-   "published": "2026-12-20T04:53+09:00"
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+   "published": "2026-12-21T05:47+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+   "published": "2026-12-21T05:40+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "published": "2026-12-21T05:19+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+   "published": "2026-12-21T05:01+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "published": "2026-12-21T04:32+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-21T03:37+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "published": "2026-12-21T06:03+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published": "2026-12-21T05:06+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "published": "2026-12-21T04:30+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+   "published": "2026-12-21T03:45+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "published": "2026-12-21T03:18+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+   "published": "2026-12-21T01:30+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-20T06:05+09:00"
+   "value": "2026-12-21T06:06+09:00"
   }
  ]
 }
