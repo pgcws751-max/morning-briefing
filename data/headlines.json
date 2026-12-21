@@ -1,174 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "美 상원, 엔비디아 스캔들 속 대중국 AI 칩 수출통제 법안 통과…하원으로",
-   "title_en": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "published": "2026-12-21T05:06+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中 당국, '듄 3' 상영 중단 지시…의상 디자이너의 달라이 라마 언급이 '레드라인' 넘어",
-   "title_en": "China pulls ‘Dune’ screenings over designer’s remarks",
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/20/2003869803",
-   "published": "2026-12-20T09:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中 한원슈 \"2027년 더 적극적 재정정책\"…존 리 홍콩 행정장관 베이징 업무보고",
-   "title_en": "Night Recap - December 20, 2026",
-   "source": "The Standard (HK)",
-   "url": "https://www.thestandard.com.hk/news/article/351890/Night-Recap-December-20-2026",
-   "published": "2026-12-20T22:00+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "네타냐후, 아이젠코트 정부 타도 촉구…텔아비브 시위 또 폭력 사태",
-   "title_en": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
-   "published": "2026-12-21T03:45+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "헤즈볼라 지지자 수만 명, 베이루트 도심서 대규모 시위",
-   "title_en": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "category": "BBC",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T02:57+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T05:46+09:00"
   },
   {
-   "category": "중동",
-   "title": "헤즈볼라 집회 뒤 베이루트 총격으로 1명 사망",
-   "title_en": "Beirut shooting leaves one person dead after Hezbollah rally",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-   "published": "2026-12-21T04:32+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이란 새 석유장관 하미드 보바르드는 누구",
-   "title_en": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-   "published": "2026-12-21T05:19+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이스라엘 서안 급습으로 팔레스타인인 60여 명 체포",
-   "title_en": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-21T03:37+09:00"
-  },
-  {
-   "category": "러시아·우크라이나",
-   "title": "우크라이나 \"크림대교 재타격으로 철도 운행 중단\"",
-   "title_en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "category": "BBC",
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T00:50+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T04:12+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "앤트로픽, 클로드를 새 AI 모델 사전학습에 쓰지 못하게 막는다",
-   "title_en": "Anthropic to block Claude from being used to pretrain new AI models",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "published": "2026-12-21T04:30+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "스페이스X, 역대 최대 로켓 스타십 시험비행 중단",
-   "title_en": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "published": "2026-12-21T06:03+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "'듄스데이' 美 박스오피스 기록 경신…기대엔 못 미쳐",
-   "title_en": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "published": "2026-12-21T03:18+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "베네수엘라, 트럼프가 탐내던 석유 통제권 넘겨",
-   "title_en": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "published": "2026-12-21T05:59+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "美 상원 국방정책법안 통과 실패…65년 연속 기록 깨질 수도",
-   "title_en": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-   "published": "2026-12-21T05:01+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "존슨 하원의장, 엡스타인 파일 법안 거부권 무효화 결정 옹호",
-   "title_en": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
-   "published": "2026-12-21T04:52+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "치명적 바이러스(에볼라), 콩고 대도시 킨샤사에 근접",
-   "title_en": "A Deadly Virus Nears a Megacity",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-   "published": "2026-12-21T05:22+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "자존심과 정치가 키운 네팔 홍수 참사",
-   "title_en": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "published": "2026-12-21T03:41+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "호주 내무부·알디·케이마트도 사이버 공격 피해",
-   "title_en": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-   "published": "2026-12-21T04:07+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "호주 5개 주, 성탄 전 40도 넘는 폭염 경보",
-   "title_en": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-   "published": "2026-12-21T04:53+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "밴스, 보수 행사서 야유 받자 맞받아쳐",
-   "title_en": "Vance calls out hecklers as he's booed at conservative conference",
+   "category": "BBC",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T00:29+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T03:58+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T03:35+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T02:59+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Greenland's PM says plan made in case he was seized by US",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T01:47+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "America’s New Grip on Cuba",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+   "published": "2026-12-22T06:01+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+   "published": "2026-12-22T05:59+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+   "published": "2026-12-22T05:41+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+   "published": "2026-12-22T05:26+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
+   "published": "2026-12-22T05:21+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+   "published": "2026-12-22T03:45+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+   "published": "2026-12-22T05:43+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+   "published": "2026-12-22T05:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+   "published": "2026-12-22T04:13+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Catching chemical rapists requires paradigm shift in policing, official says",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
+   "published": "2026-12-22T03:05+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+   "published": "2026-12-22T01:50+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "published": "2026-12-22T01:37+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+   "published": "2026-12-22T05:27+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+   "published": "2026-12-22T05:00+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+   "published": "2026-12-22T04:35+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Will Benjamin Netanyahu be able to make a comeback?",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+   "published": "2026-12-22T03:41+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "published": "2026-12-22T03:26+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Sudan gold mine collapse kills at least 30 people",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "published": "2026-12-22T02:32+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "published": "2026-12-22T06:04+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "S&P 500 rises for a fourth session as tech stocks extend rally: Live updates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "published": "2026-12-22T06:01+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "published": "2026-12-22T05:57+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "published": "2026-12-22T05:09+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "published": "2026-12-22T05:02+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "published": "2026-12-22T04:56+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-21T06:06+09:00"
+   "value": "2026-12-22T06:05+09:00"
   }
  ]
 }
