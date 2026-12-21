@@ -1,250 +1,178 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T05:46+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T04:12+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T03:58+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T03:35+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T02:59+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Greenland's PM says plan made in case he was seized by US",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T01:47+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "America’s New Grip on Cuba",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-   "published": "2026-12-22T06:01+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-   "published": "2026-12-22T05:59+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-   "published": "2026-12-22T05:41+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
-   "published": "2026-12-22T05:26+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
-   "published": "2026-12-22T05:21+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-   "published": "2026-12-22T03:45+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-   "published": "2026-12-22T05:43+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-   "published": "2026-12-22T05:00+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
-   "published": "2026-12-22T04:13+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Catching chemical rapists requires paradigm shift in policing, official says",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
-   "published": "2026-12-22T03:05+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-   "published": "2026-12-22T01:50+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-   "published": "2026-12-22T01:37+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-   "published": "2026-12-22T05:27+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-   "published": "2026-12-22T05:00+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-   "published": "2026-12-22T04:35+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Will Benjamin Netanyahu be able to make a comeback?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-   "published": "2026-12-22T03:41+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-   "published": "2026-12-22T03:26+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Sudan gold mine collapse kills at least 30 people",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-   "published": "2026-12-22T02:32+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "title_en": "",
+   "category": "중국",
+   "title": "엔비디아 스캔들 여파…대중국 AI 칩 수출통제 법안 美 하원 표결 앞둬",
+   "title_en": "AI chip export control bills up for House vote in Nvidia scandal's wake",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "published": "2026-12-22T06:04+09:00"
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "published": "2026-12-22T04:56+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "S&P 500 rises for a fourth session as tech stocks extend rally: Live updates",
-   "title_en": "",
+   "category": "중국",
+   "title": "中, 美 반도체 수출통제 법안에 \"강력 규탄·대응 조치\" 경고…MERS 3명 확진(2015년 이후 처음)",
+   "title_en": "Asia Intelligence Brief — Monday, December 21, 2026",
+   "source": "Rio Times",
+   "url": "https://riotimesonline.com/asia-intelligence-brief-monday-december-21-2026",
+   "published": "2026-12-21T09:00+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "中, 2027년 연금·복지·출산 지원 확대 약속…존 리 행정장관 시진핑 면담",
+   "title_en": "Night Recap - December 21, 2026",
+   "source": "The Standard (HK)",
+   "url": "https://thestandard.com.hk/news/article/351981/Night-Recap-December-21-2026",
+   "published": "2026-12-21T22:00+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "中 비즈니스 브리핑: 세계은행, 中 2026년 성장률 전망 4.5%로 상향",
+   "title_en": "Daily Buzz: 21 December 2026",
+   "source": "City News Service",
+   "url": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-21-december-2026-rkl59xdn",
+   "published": "2026-12-21T10:00+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "기술주 랠리 이어지며 S&P 500 4일 연속 상승",
+   "title_en": "S&P 500 rises for a fourth session as tech stocks extend rally: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
    "published": "2026-12-22T06:01+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "앤트로픽·오픈AI 새 모델 발표…안전 논쟁 격화",
+   "title_en": "Anthropic and OpenAI announce new models as safety debate intensifies",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
    "published": "2026-12-22T05:57+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "젠슨 황, 직원들에 보낸 연말 편지 \"신뢰 회복 위해 쉼 없이 노력\"",
+   "title_en": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
    "published": "2026-12-22T05:09+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "마이크로소프트 수장 \"새 AI 모델이 '계속 늘어나는 세금' 만들어\"",
+   "title_en": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T05:46+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "머스크·스페이스X, '트럼프 어린이 계좌'에 200억 달러 기부",
+   "title_en": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+   "published": "2026-12-22T05:41+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "크리스마스트리 판매로 본 소비 심리…신중한 지출",
+   "title_en": "Christmas tree indicator points to cautious consumer spending",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
    "published": "2026-12-22T05:02+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "published": "2026-12-22T04:56+09:00"
+   "category": "중동",
+   "title": "이스라엘, '네타냐후의 인티파다' 경고한 장관 경호 강화",
+   "title_en": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+   "published": "2026-12-22T01:50+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "네타냐후는 재기할 수 있을까",
+   "title_en": "Will Benjamin Netanyahu be able to make a comeback?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+   "published": "2026-12-22T03:41+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "트럼프 \"국방예산안 무산으로 이란에 '희망 증명서' 준 셈\"",
+   "title_en": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "published": "2026-12-22T03:26+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "유엔, 위기 속 '임시' 사무총장 선임 예정",
+   "title_en": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+   "published": "2026-12-22T05:59+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "그린란드 총리 \"미국에 붙잡힐 경우 대비한 계획 세워놨다\"",
+   "title_en": "Greenland's PM says plan made in case he was seized by US",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T01:47+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "쿠바를 쥐락펴락하는 미국",
+   "title_en": "America’s New Grip on Cuba",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+   "published": "2026-12-22T06:01+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 북서부 겨울 폭풍에 수천 가구 정전…성탄 이동 비상",
+   "title_en": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T04:12+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "수단 금광 붕괴로 최소 30명 사망",
+   "title_en": "Sudan gold mine collapse kills at least 30 people",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "published": "2026-12-22T02:32+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "스페인 교통당국 사이버 공격으로 서비스 차질",
+   "title_en": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+   "published": "2026-12-22T05:27+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "'이집트 팝의 왕' 모하메드 무니르 별세…향년 72세",
+   "title_en": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "published": "2026-12-22T01:37+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "아리스토텔레스가 알렉산더 대왕 가르친 학교서 대형 모자이크 발굴",
+   "title_en": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T02:59+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
