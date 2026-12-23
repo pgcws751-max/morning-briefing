@@ -1,250 +1,186 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T03:43+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Christmas hamper scheme marks 15th anniversary",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T02:15+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T01:56+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T01:54+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T01:02+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T00:26+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "10 Historic Days",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
-   "published": "2026-12-24T05:43+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-   "published": "2026-12-24T05:34+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-   "published": "2026-12-24T05:25+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
-   "published": "2026-12-24T05:23+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-   "published": "2026-12-24T04:17+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-   "published": "2026-12-24T04:10+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-   "published": "2026-12-24T05:55+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-   "published": "2026-12-24T04:28+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Six people arrested in Panama over deaths of two American women",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-   "published": "2026-12-24T03:40+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "published": "2026-12-24T02:21+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "title_en": "",
+   "category": "중국",
+   "title": "中, 美 AI 칩 규제 맞서 희토류 수출 금지 검토 보도",
+   "title_en": "China reportedly considering rare earth export ban after US curbs on AI chips",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
    "published": "2026-12-24T02:14+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-   "published": "2026-12-24T01:32+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-   "published": "2026-12-24T05:45+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-   "published": "2026-12-24T05:42+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Is Iran’s influence in the Middle East waning?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-   "published": "2026-12-24T05:29+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "‘Toyflation’ hits Christmas gift prices in US",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-   "published": "2026-12-24T05:01+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-   "published": "2026-12-24T04:50+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Dozens dead in second landslide to hit Peru in a week",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
-   "published": "2026-12-24T04:48+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
-   "title_en": "",
+   "category": "중국",
+   "title": "美·中 무역휴전 연장…다우 5만 돌파하며 연말 랠리",
+   "title_en": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
    "published": "2026-12-24T06:05+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "title_en": "",
+   "category": "중국",
+   "title": "희토류 광산주·AI 반도체주 장중 크게 움직여",
+   "title_en": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "published": "2026-12-24T06:02+09:00"
+   "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+   "published": "2026-12-24T03:21+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "published": "2026-12-24T05:22+09:00"
+   "category": "중국",
+   "title": "中 \"1월 10일 만료 앞두고 美와 휴전 연장 협력\" 확인",
+   "title_en": "China confirms it’s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/china-confirms-working-u-extend-124311824.html",
+   "published": "2026-12-17T21:00+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "published": "2026-12-24T03:50+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "美 10년물 금리 5.03% 넘어…인플레 여전히 높아",
+   "title_en": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
    "published": "2026-12-24T03:46+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "11월 물가 상승, 美 소비자 압박 지속",
+   "title_en": "Price Increases Kept Pressure on U.S. Consumers in November",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+   "published": "2026-12-24T05:34+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "알티미터 거스트너 \"너무 싸서 못 지나쳐\"…엔비디아·코어위브 다시 매수",
+   "title_en": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-   "published": "2026-12-24T03:21+09:00"
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "published": "2026-12-24T03:50+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "UAE 측 회사, 조사 가능성에 트럼프 코인 투자 철회",
+   "title_en": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+   "published": "2026-12-24T04:10+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "비트코인 4년 주기, 2027년 금리 인상·양자 우려로 시험대",
+   "title_en": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "published": "2026-12-24T06:02+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "美 크리스마스 선물값 오르는 '토이플레이션'",
+   "title_en": "‘Toyflation’ hits Christmas gift prices in US",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+   "published": "2026-12-24T05:01+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "성탄 휴전 앞두고 러시아 공격에 우크라이나서 최소 19명 사망",
+   "title_en": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "published": "2026-12-24T02:21+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러시아, 성탄 휴전 앞두고 양보 거부",
+   "title_en": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+   "published": "2026-12-24T05:45+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "스페이스X \"우크라이나 무단 드론 사용으로 스타링크 속도 낮춰\"",
+   "title_en": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+   "published": "2026-12-24T04:28+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "핀란드, 러시아 국경 넘은 무인 비행체 격추",
+   "title_en": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T01:54+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "트럼프, 아이젠코트와 회담 뒤 \"이란 추가 군사행동 당장 계획 없어\"",
+   "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T00:26+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트, 새 어조로 미·이스라엘 관계 재설정",
+   "title_en": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+   "published": "2026-12-24T04:17+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "헤즈볼라 지지자 시위로 베이루트 사실상 마비…공항 접근도 막아",
+   "title_en": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "published": "2026-12-24T05:25+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이라크 바스라 인근 유조선 3척 드론 공격…원유 수출 중단",
+   "title_en": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+   "published": "2026-12-24T04:50+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "할리우드, 96세로 별세한 클린트 이스트우드 추모",
+   "title_en": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T01:02+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 법원, 난민 입국 소말리아인 추방 제동",
+   "title_en": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "published": "2026-12-24T05:55+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "페루 일주일 새 두 번째 산사태로 수십 명 사망",
+   "title_en": "Dozens dead in second landslide to hit Peru in a week",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+   "published": "2026-12-24T04:48+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "그리스 법원, 총리 前 보좌관 도청 스캔들로 구금 명령",
+   "title_en": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+   "published": "2026-12-24T01:32+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
