@@ -2,42 +2,42 @@
  "rows": [
   {
    "place": "안산 건건동",
-   "time": "2026-12-24T10:45",
-   "temp": 0.7,
-   "feels": -1.9,
+   "time": "2026-12-25T06:00",
+   "temp": -2.5,
+   "feels": -6.2,
    "sky": "구름 조금",
-   "humidity": 83,
-   "wind": 1.5,
-   "min": -1.7,
-   "max": 5.1,
-   "day_sky": "흐림",
-   "rain_pct": 71
+   "humidity": 82,
+   "wind": 6.0,
+   "min": -11.5,
+   "max": 1.5,
+   "day_sky": "구름 조금",
+   "rain_pct": 2
   },
   {
    "place": "부산 기장 일광면",
-   "time": "2026-12-24T10:45",
-   "temp": 8.9,
-   "feels": 7.0,
-   "sky": "맑음",
-   "humidity": 74,
-   "wind": 4.0,
-   "min": 6.2,
-   "max": 11.5,
-   "day_sky": "흐림",
-   "rain_pct": 21
+   "time": "2026-12-25T06:00",
+   "temp": 8.0,
+   "feels": 3.9,
+   "sky": "약한 이슬비",
+   "humidity": 85,
+   "wind": 20.5,
+   "min": -1.8,
+   "max": 9.2,
+   "day_sky": "이슬비",
+   "rain_pct": 100
   },
   {
    "place": "김해 삼방동",
-   "time": "2026-12-24T10:45",
-   "temp": 8.4,
-   "feels": 5.8,
-   "sky": "대체로 맑음",
-   "humidity": 73,
-   "wind": 7.3,
-   "min": 1.9,
-   "max": 12.5,
-   "day_sky": "흐림",
-   "rain_pct": 28
+   "time": "2026-12-25T06:00",
+   "temp": 5.1,
+   "feels": 1.4,
+   "sky": "약한 이슬비",
+   "humidity": 95,
+   "wind": 15.5,
+   "min": -3.5,
+   "max": 8.1,
+   "day_sky": "이슬비",
+   "rain_pct": 100
   }
  ],
  "meta": [
@@ -47,7 +47,7 @@
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-24T10:54+09:00"
+   "value": "2026-12-25T06:06+09:00"
   }
  ]
 }
