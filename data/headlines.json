@@ -1,250 +1,186 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T04:26+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T02:30+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T01:09+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T23:55+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "China warns of global economic chaos over US chip law",
-   "title_en": "",
+   "category": "중국",
+   "title": "中 \"美 반도체법, 세계 경제 혼란 부를 것\" 경고",
+   "title_en": "China warns of global economic chaos over US chip law",
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-25T23:01+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T22:03+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-   "published": "2026-12-26T04:26+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-   "published": "2026-12-26T02:47+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-   "published": "2026-12-26T00:50+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-   "published": "2026-12-26T00:34+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-   "published": "2026-12-26T00:24+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Photos: Christmas Celebrations Around the World",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "published": "2026-12-26T00:09+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "New York governor extends moratorium on datacenters until end of 2027",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-   "published": "2026-12-26T05:12+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
-   "published": "2026-12-26T04:15+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
-   "published": "2026-12-26T03:06+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-   "published": "2026-12-26T01:49+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-   "published": "2026-12-26T00:30+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-   "published": "2026-12-26T00:10+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "published": "2026-12-26T05:18+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "published": "2026-12-26T05:12+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-   "published": "2026-12-26T04:45+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Israeli strikes leave widespread destruction across Gaza",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-   "published": "2026-12-26T04:15+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-   "published": "2026-12-26T04:12+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-   "published": "2026-12-26T03:45+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-   "published": "2026-12-26T01:38+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "published": "2026-12-25T21:00+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
-   "published": "2026-12-25T14:49+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-   "title_en": "",
+   "category": "중국",
+   "title": "中 증시, 美 반도체 규제 강화에 두 달 만의 최악 주간 향해",
+   "title_en": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
    "published": "2026-12-25T14:23+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "title_en": "",
+   "category": "중국",
+   "title": "中, 대만 동쪽 해역서 두 번째 해상 '법 집행' 작전…대만 \"회색지대 괴롭힘\"",
+   "title_en": "China Stages Second Maritime 'Law Enforcement' Operation East of Taiwan",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan",
+   "published": "2026-12-25T12:00+09:00"
+  },
+  {
+   "category": "중국",
+   "title": "이란 드론·美 정치에 걸프 국가 AI 야망 시험대(수출통제 여파)",
+   "title_en": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+   "published": "2026-12-26T00:34+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "구리값 하락에도 광산 투자 3320억 달러 부족",
+   "title_en": "Copper faces a $332 billion mining investment gap even as prices slide",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
    "published": "2026-12-25T11:26+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "UAE '스파이 셰이크', 트럼프 일가 추진 코인 은행 지분 49% 포기",
+   "title_en": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "published": "2026-12-25T09:22+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "뉴욕 주지사, 데이터센터 신설 유예 2027년 말까지 연장",
+   "title_en": "New York governor extends moratorium on datacenters until end of 2027",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "published": "2026-12-26T05:12+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "높은 집값에 3대 동거 늘어",
+   "title_en": "High Housing Costs Are Giving Rise to Multigenerational Living",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+   "published": "2026-12-26T00:24+09:00"
+  },
+  {
+   "category": "기술·AI",
+   "title": "AI가 사이버 공격 가속…수법은 익숙",
+   "title_en": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "published": "2026-12-25T21:00+09:00"
+  },
+  {
+   "category": "기술·AI",
+   "title": "찰스 국왕, 성탄 메시지서 AI 위험 경고",
+   "title_en": "King Charles Warns of A.I. Dangers in Christmas Address",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+   "published": "2026-12-26T04:26+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "러·우 성탄 휴전 유지…크렘린은 연장 요구 거부",
+   "title_en": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T22:03+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "성탄 휴전 끝나며 우크라이나인들 공격 재개 우려",
+   "title_en": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "published": "2026-12-26T05:18+09:00"
+  },
+  {
+   "category": "러시아·우크라이나",
+   "title": "핀란드 \"격추한 물체, 러시아 순항미사일 가능성\"",
+   "title_en": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "published": "2026-12-26T02:47+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "트럼프 또 이란 위협…2027년 전쟁 전망은",
+   "title_en": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "published": "2026-12-26T05:12+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "아이젠코트 이스라엘 총리, 美 민주당 지도부와 통화해 관계 재설정",
+   "title_en": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+   "published": "2026-12-25T14:49+09:00"
+  },
+  {
+   "category": "중동",
+   "title": "이스라엘 공습으로 가자 곳곳 광범위한 파괴",
+   "title_en": "Israeli strikes leave widespread destruction across Gaza",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "published": "2026-12-26T04:15+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "레오 교황, 성탄 강복서 우크라이나·가자·수단 어린이 위해 기도",
+   "title_en": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T01:09+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 성탄 당일 폭풍으로 20만 명 넘게 정전·교통 마비",
+   "title_en": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T02:30+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "미국과 쿠바 긴장 왜 높아졌나",
+   "title_en": "Why are tensions high between the US and Cuba right now?",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T23:55+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "파키스탄, 알자지라 이슬라마바드 지국 폐쇄",
+   "title_en": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "published": "2026-12-26T04:45+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "헤그세스, 혐오 게시물 논란 인물 국방부 종교 담당에 임명",
+   "title_en": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+   "published": "2026-12-26T01:49+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "왬! 'Last Christmas', 세 번째 英 크리스마스 1위",
+   "title_en": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+   "published": "2026-12-26T00:30+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
