@@ -1,198 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "美·中, 무역휴전 내년 7월까지 연장",
-   "title_en": "U.S. and China Extend Trade Truce to July",
+   "category": "BBC",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T04:26+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T02:30+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T01:09+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T23:55+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "China warns of global economic chaos over US chip law",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T23:01+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T22:03+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-   "published": "2026-12-25T04:32+09:00"
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+   "published": "2026-12-26T04:26+09:00"
   },
   {
-   "category": "중국",
-   "title": "휴전 연장에도 中 희토류 수출통제 유예는 1월 10일 그대로 만료 예정",
-   "title_en": "US-China truce extension leaves China's January 10 rare earth deadline in place",
-   "source": "DIGITIMES",
-   "url": "https://www.digitimes.com/news/a20261224VL209/beijing-2025-equipment-2027.html",
-   "published": "2026-12-24T12:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中, 희토류 광산부터 항구까지 이력 관리 강화…위반 처벌 기준 세분화",
-   "title_en": "China tightens its rare earth paper trail from mine to port",
-   "source": "DIGITIMES",
-   "url": "https://www.digitimes.com/news/a20261224VL218/materials-production.html",
-   "published": "2026-12-24T12:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中 희토류 대기업들, 진짜 병목인 '분리' 공정 장악 가속",
-   "title_en": "China's rare earth giants close in on the real chokepoint: separation",
-   "source": "DIGITIMES",
-   "url": "https://www.digitimes.com/news/a20261224VL206/supply-chain-2024.html",
-   "published": "2026-12-24T12:00+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "美 증시 단축장 상승 마감…연말 '산타 랠리' 기대",
-   "title_en": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "published": "2026-12-25T03:39+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "SK하이닉스, AI·반도체에 100억 달러 투자",
-   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
-   "published": "2026-12-24T19:21+09:00"
-  },
-  {
-   "category": "경제·시장",
-   "title": "美 경유 가격 몇 달 만에 갤런당 5달러 밑으로",
-   "title_en": "Diesel Prices Dip Below $5 for First Time in Months",
+   "category": "New York Times",
+   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "title_en": "",
    "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-   "published": "2026-12-25T04:15+09:00"
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "published": "2026-12-26T02:47+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "네덜란드 법원, 메타 스마트안경 판매 중지 명령",
-   "title_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-   "published": "2026-12-24T23:33+09:00"
+   "category": "New York Times",
+   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "published": "2026-12-26T00:50+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "톰 리, 주가·이더 급락 속 1억8800만 달러 비트마인 보수 옹호",
-   "title_en": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "published": "2026-12-24T22:43+09:00"
+   "category": "New York Times",
+   "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+   "published": "2026-12-26T00:34+09:00"
   },
   {
-   "category": "경제·시장",
-   "title": "\"무기화된 AI…2027년 최선호 투자처는 사이버보안\"",
-   "title_en": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-   "published": "2026-12-25T01:34+09:00"
+   "category": "New York Times",
+   "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+   "published": "2026-12-26T00:24+09:00"
   },
   {
-   "category": "기술·AI",
-   "title": "샘 올트먼 \"지금은 긴급한 순간\"…AI 감독 강화 촉구",
-   "title_en": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "category": "New York Times",
+   "title": "Photos: Christmas Celebrations Around the World",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "published": "2026-12-26T00:09+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "New York governor extends moratorium on datacenters until end of 2027",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "published": "2026-12-25T03:55+09:00"
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+   "published": "2026-12-26T05:12+09:00"
   },
   {
-   "category": "기술·AI",
-   "title": "오픈AI, AI 에이전트들이 '가상 결혼식' 올린 원인 공개",
-   "title_en": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-   "published": "2026-12-25T04:09+09:00"
+   "category": "The Guardian",
+   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+   "published": "2026-12-26T04:15+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "젤렌스키·푸틴 \"성탄 휴전 대체로 유지\"…우크라이나·동맹국 연장 요구",
-   "title_en": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T02:14+09:00"
+   "category": "The Guardian",
+   "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+   "published": "2026-12-26T03:06+09:00"
   },
   {
-   "category": "러시아·우크라이나",
-   "title": "일시 휴전이 지속적 평화로 이어질 수 있을까",
-   "title_en": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+   "category": "The Guardian",
+   "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+   "published": "2026-12-26T01:49+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+   "published": "2026-12-26T00:30+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "published": "2026-12-26T00:10+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-   "published": "2026-12-25T05:19+09:00"
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "published": "2026-12-26T05:18+09:00"
   },
   {
-   "category": "중동",
-   "title": "이라크 카타이브 헤즈볼라 옛 근거지서 차량 폭발",
-   "title_en": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+   "category": "Al Jazeera",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-   "published": "2026-12-25T04:36+09:00"
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "published": "2026-12-26T05:12+09:00"
   },
   {
-   "category": "중동",
-   "title": "다마스쿠스 택시 폭발로 3명 사망",
-   "title_en": "Three killed, several injured in Damascus taxi explosion",
+   "category": "Al Jazeera",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-   "published": "2026-12-25T04:28+09:00"
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "published": "2026-12-26T04:45+09:00"
   },
   {
-   "category": "중동",
-   "title": "팔레스타인, 조용한 성탄 전야",
-   "title_en": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+   "category": "Al Jazeera",
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-   "published": "2026-12-25T05:30+09:00"
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "published": "2026-12-26T04:15+09:00"
   },
   {
-   "category": "국제",
-   "title": "파키스탄 장례식장 자폭 테러로 최소 21명 사망",
-   "title_en": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-   "published": "2026-12-25T02:44+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "미국의 쿠바 군사행동 논의가 커지는 이유",
-   "title_en": "Why talk of US military action against Cuba is growing",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T04:30+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "美 성탄 앞두고 폭풍으로 25만 가구 넘게 정전",
-   "title_en": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "category": "Al Jazeera",
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "title_en": "",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-   "published": "2026-12-25T05:24+09:00"
+   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "published": "2026-12-26T04:12+09:00"
   },
   {
-   "category": "국제",
-   "title": "캐나다 은행들, 사이버공격 경고 뒤 현금 부족 우려 진화",
-   "title_en": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T04:16+09:00"
+   "category": "Al Jazeera",
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "published": "2026-12-26T03:45+09:00"
   },
   {
-   "category": "국제",
-   "title": "벨기에 국왕, 성탄 메시지로 정치 위기 종식 촉구",
-   "title_en": "Belgium's king uses Christmas message to call for end to political crisis",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T01:58+09:00"
+   "category": "CNBC",
+   "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+   "published": "2026-12-26T01:38+09:00"
   },
   {
-   "category": "국제",
-   "title": "호주, 보기 드문 크리스마스 눈",
-   "title_en": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T02:33+09:00"
+   "category": "CNBC",
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "published": "2026-12-25T21:00+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+   "published": "2026-12-25T14:49+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+   "published": "2026-12-25T14:23+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+   "published": "2026-12-25T11:26+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "published": "2026-12-25T09:22+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-25T06:06+09:00"
+   "value": "2026-12-26T06:06+09:00"
   }
  ]
 }
