@@ -1,182 +1,254 @@
 {
  "rows": [
   {
-   "category": "중국",
-   "title": "中, 美 무역장벽 조사 마무리…결과 발표는 보류",
-   "title_en": "China completes U.S. trade barrier probes, holds back findings",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html",
-   "published": "2026-12-27T19:54+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "트럼프, 대중 AI 칩 규제법 서명 예정…1월 1일까지 결정해야",
-   "title_en": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-   "published": "2026-12-25T18:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中 대사관 \"무역·기술 무기화 멈춰라\"…단호한 대응 경고",
-   "title_en": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "source": "Khaleej Times",
-   "url": "https://www.khaleejtimes.com/world/americas/trump-to-sign-bill-restricting-china-access-advanced-ai-chips",
-   "published": "2026-12-25T12:00+09:00"
-  },
-  {
-   "category": "중국",
-   "title": "中 '닮은꼴' 자동차에 서구 완성차 업체 양면전",
-   "title_en": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-   "published": "2026-12-27T15:00+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이스라엘, 헤즈볼라 사령관 살해 뒤 레바논 동부 대규모 공습",
-   "title_en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-   "published": "2026-12-28T04:33+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이스라엘 공습에 숨진 헤즈볼라 사령관 장례식",
-   "title_en": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "category": "BBC",
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "title_en": "",
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T02:51+09:00"
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-29T05:28+09:00"
   },
   {
-   "category": "중동",
-   "title": "아이젠코트 \"네타냐후 지지자 폭력 시위에 단호 대응\"",
-   "title_en": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+   "category": "BBC",
+   "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T23:47+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Why has the US launched an attack on Cuba?",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T23:19+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T21:07+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T19:58+09:00"
+  },
+  {
+   "category": "BBC",
+   "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+   "title_en": "",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T18:35+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "published": "2026-12-29T06:02+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Unclear What Comes Next For Cuba’s Leaders",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+   "published": "2026-12-29T06:02+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+   "published": "2026-12-29T05:58+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "What Trump Wants in Cuba",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
+   "published": "2026-12-29T05:52+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+   "published": "2026-12-29T05:51+09:00"
+  },
+  {
+   "category": "New York Times",
+   "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+   "title_en": "",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+   "published": "2026-12-29T04:57+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-   "published": "2026-12-28T02:13+09:00"
+   "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+   "published": "2026-12-29T05:02+09:00"
   },
   {
-   "category": "중동",
-   "title": "네타냐후 주도 소요, 이스라엘 새 정부 첫 시험대",
-   "title_en": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "published": "2026-12-28T05:48+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이란 원자력청장 \"핵 활동 이전보다 강해져\"",
-   "title_en": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-   "published": "2026-12-27T22:42+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "후티, 예멘 타이즈에 탄도미사일 14발·드론 발사",
-   "title_en": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-   "published": "2026-12-28T05:37+09:00"
-  },
-  {
-   "category": "중동",
-   "title": "이라크 총리, 무장 세력 통제할 수 있을까",
-   "title_en": "Can Iraq’s PM bring armed factions under government control?",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-   "published": "2026-12-28T04:53+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "세르비아 학생 지지 사이치치, 대선 승리 예상",
-   "title_en": "Serbia’s student-backed Saicic projected to win presidential election",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-   "published": "2026-12-28T05:50+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "카리브공동체, 쿠바·미국 중재 제안",
-   "title_en": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-   "published": "2026-12-28T04:20+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "쿠바 앞바다에 美 군함…공습 우려 커져",
-   "title_en": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "published": "2026-12-27T06:04+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "트럼프, 소말리아 '사기꾼' 막겠다며 송금 금지 위협",
-   "title_en": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-   "published": "2026-12-28T05:45+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "수단, 에티오피아를 '침략국'으로 선언",
-   "title_en": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-   "published": "2026-12-28T04:27+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "합법 이민자 수천 명, 메디케어·메디케이드서 제외",
-   "title_en": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-   "published": "2026-12-28T03:52+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "히말라야 기록적 눈비에 눈사태·산사태 위험",
-   "title_en": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T03:18+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "우주비행사들, 6시간 우주유영으로 ISS 고장 펌프 수리",
-   "title_en": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T04:07+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "엘리자베스 홈스 오랜 변호인단, 변론 중단",
-   "title_en": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
-   "published": "2026-12-28T04:07+09:00"
-  },
-  {
-   "category": "국제",
-   "title": "힌두 민족주의자 반발에 발리우드 대작 장면 삭제",
-   "title_en": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+   "category": "The Guardian",
+   "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+   "title_en": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-   "published": "2026-12-28T03:09+09:00"
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+   "published": "2026-12-29T04:50+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+   "published": "2026-12-29T04:30+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+   "published": "2026-12-29T03:20+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+   "published": "2026-12-29T03:00+09:00"
+  },
+  {
+   "category": "The Guardian",
+   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+   "title_en": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "published": "2026-12-29T02:40+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+   "published": "2026-12-29T05:42+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+   "published": "2026-12-29T05:28+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+   "published": "2026-12-29T05:23+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Experts say US strike on Cuba violates domestic and international law",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+   "published": "2026-12-29T05:02+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+   "published": "2026-12-29T04:57+09:00"
+  },
+  {
+   "category": "Al Jazeera",
+   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+   "title_en": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+   "published": "2026-12-29T03:41+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Stocks fall to start holiday-shortened week as tech names face pressure: Live updates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "published": "2026-12-29T06:03+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "published": "2026-12-29T04:13+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "published": "2026-12-29T03:11+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "published": "2026-12-29T02:31+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+   "published": "2026-12-29T02:16+09:00"
+  },
+  {
+   "category": "CNBC",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "title_en": "",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "published": "2026-12-28T23:33+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
   },
   {
    "label": "수집 시각",
-   "value": "2026-12-28T06:06+09:00"
+   "value": "2026-12-29T06:06+09:00"
   }
  ]
 }
