@@ -1,250 +1,186 @@
 {
  "rows": [
   {
-   "category": "BBC",
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "title_en": "",
+   "category": "중국",
+   "title": "유엔 긴급회의서 中·러 맹비난…美는 쿠바 공격 옹호",
+   "title_en": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-30T05:40+09:00"
   },
   {
-   "category": "BBC",
-   "title": "Why has the US struck Cuba and what do we know so far?",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T04:26+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T03:33+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T02:54+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T02:48+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T01:44+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Ripple Effects From the Cuba Strikes",
-   "title_en": "",
+   "category": "중국",
+   "title": "쿠바 공습의 파장…대만·중국·이란에 미칠 영향",
+   "title_en": "Ripple Effects From the Cuba Strikes",
    "source": "New York Times",
    "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
    "published": "2026-12-30T05:42+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Pup Max I: The Vatican Has a New Best Friend",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-   "published": "2026-12-30T05:40+09:00"
+   "category": "중국",
+   "title": "中, 美 대두 대량 매입…2500만 톤 목표 근접",
+   "title_en": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+   "published": "2026-12-29T21:53+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-   "published": "2026-12-30T05:32+09:00"
+   "category": "중국",
+   "title": "대만 \"中 군용기 7대·군함 6척 포착…5대 중간선 넘어\"",
+   "title_en": "Taiwan detects 7 sorties of Chinese military aircraft, 6 naval vessels around island",
+   "source": "ANI",
+   "url": "https://www.aninews.in/news/world/asia/taiwan-detects-7-sorties-of-chinese-military-aircraft-6-naval-vessels-around-island20261229104319/",
+   "published": "2026-12-29T10:43+09:00"
   },
   {
-   "category": "New York Times",
-   "title": "Here’s the latest.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-   "published": "2026-12-30T05:27+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-   "published": "2026-12-30T05:01+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Several Cuban Activists Arrested After U.S. Strike",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-   "published": "2026-12-30T04:54+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "title_en": "",
+   "category": "미국·쿠바",
+   "title": "안보리서 쿠바 공격 규탄 잇따라…美 고립",
+   "title_en": "US isolated as UN security council members condemn attack on Cuba",
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
    "published": "2026-12-30T05:52+09:00"
   },
   {
-   "category": "The Guardian",
-   "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-   "published": "2026-12-30T05:44+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-   "published": "2026-12-30T05:16+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-   "published": "2026-12-30T05:07+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
-   "published": "2026-12-30T04:33+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "published": "2026-12-30T03:57+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Why has Trump attacked Cuba now?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-   "published": "2026-12-30T05:42+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-   "published": "2026-12-30T05:10+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-   "published": "2026-12-30T05:01+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "MSF suspends South Sudan clinics after staff attacks",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-   "published": "2026-12-30T05:01+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "UN Security Council members spar over US strike on Cuba, international law",
-   "title_en": "",
+   "category": "미국·쿠바",
+   "title": "안보리 이사국들, 美 쿠바 공습·국제법 두고 설전",
+   "title_en": "UN Security Council members spar over US strike on Cuba, international law",
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
    "published": "2026-12-30T04:15+09:00"
   },
   {
-   "category": "Al Jazeera",
-   "title": "Israel joining UNICEF board despite killing over 20,000 children",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-   "published": "2026-12-30T04:13+09:00"
+   "category": "미국·쿠바",
+   "title": "美 공습 뒤 쿠바 활동가 여러 명 체포",
+   "title_en": "Several Cuban Activists Arrested After U.S. Strike",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+   "published": "2026-12-30T04:54+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb: Live updates",
-   "title_en": "",
+   "category": "미국·쿠바",
+   "title": "제프리스 등 민주당, 쿠바 공습 백악관 추궁 준비",
+   "title_en": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+   "published": "2026-12-30T05:16+09:00"
+  },
+  {
+   "category": "미국·쿠바",
+   "title": "英 \"트럼프 쿠바 공습 지지 못 해\"…긴장 완화 촉구",
+   "title_en": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "published": "2026-12-30T03:57+09:00"
+  },
+  {
+   "category": "미국·쿠바",
+   "title": "트럼프는 왜 지금 쿠바를 공격했나",
+   "title_en": "Why has Trump attacked Cuba now?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "published": "2026-12-30T05:42+09:00"
+  },
+  {
+   "category": "미국·쿠바",
+   "title": "'쿠바에서 손 떼라'…공습 항의 시위 계속",
+   "title_en": "‘Hands off Cuba’: Protests continue over US air strikes",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+   "published": "2026-12-30T05:01+09:00"
+  },
+  {
+   "category": "경제·시장",
+   "title": "S&P 500 이틀 연속 하락…장기 국채 금리 상승",
+   "title_en": "S&P 500 books back-to-back losses as long-dated Treasury yields climb: Live updates",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
    "published": "2026-12-30T06:05+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "美 10년물 금리 5.06% 돌파…연준 의사록 주목",
+   "title_en": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
    "published": "2026-12-30T04:12+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-   "published": "2026-12-29T23:51+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "published": "2026-12-29T22:11+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "트럼프 \"호르무즈 완전 장악\"…이란, 美 협상 의지 의문",
+   "title_en": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
    "published": "2026-12-29T22:00+09:00"
   },
   {
-   "category": "CNBC",
-   "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "title_en": "",
+   "category": "경제·시장",
+   "title": "예측시장 2026년 전환점…2027년 전망은",
+   "title_en": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
-   "published": "2026-12-29T21:53+09:00"
+   "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+   "published": "2026-12-29T23:51+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "핀란드 대통령 \"푸틴, 격추된 러시아 미사일 사과\"",
+   "title_en": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T01:44+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "11세 소년, 몽골 불교 최고 지도자 돼",
+   "title_en": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T02:54+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "美 북동부 폭풍 3명 사망…서부도 악천후 대비",
+   "title_en": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T03:33+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "국경없는의사회, 직원 공격에 남수단 진료소 중단",
+   "title_en": "MSF suspends South Sudan clinics after staff attacks",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "published": "2026-12-30T05:01+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "아르헨티나, 투자이민 '황금 여권' 가격 인상",
+   "title_en": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+   "published": "2026-12-30T05:10+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "하와이 화산, 2024년 이후 59번째 분화로 기록",
+   "title_en": "Hawaii volcano breaks record with 59th eruption since 2024",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T02:48+09:00"
+  },
+  {
+   "category": "국제",
+   "title": "교황청에 새 '절친'…차우차우 강아지 맥스",
+   "title_en": "Pup Max I: The Vatican Has a New Best Friend",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+   "published": "2026-12-30T05:40+09:00"
   }
  ],
  "meta": [
   {
    "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
+   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
   },
   {
    "label": "수집 시각",
