@@ -1,254 +1,270 @@
 {
- "rows": [
-  {
-   "category": "BBC",
-   "title": "The 'quiet' Indian films that made a mark in 2026",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T08:17+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T06:03+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T04:59+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T04:17+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T03:49+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T03:09+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Trump Blocks Somalis From Sending Money Home?",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-   "published": "2026-12-31T08:24+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-   "published": "2026-12-31T07:31+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-   "published": "2026-12-31T06:59+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-   "published": "2026-12-31T06:25+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-   "published": "2026-12-31T06:14+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-   "published": "2026-12-31T06:07+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Black and Asian women in UK much less likely to have successful IVF, study finds",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
-   "published": "2026-12-31T08:44+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-   "published": "2026-12-31T08:18+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
-   "published": "2026-12-31T07:30+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
-   "published": "2026-12-31T07:30+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-   "published": "2026-12-31T07:27+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "published": "2026-12-31T06:20+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-   "published": "2026-12-31T08:29+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-   "published": "2026-12-31T07:46+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "How are Cubans reacting to the US attack on Havana?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-   "published": "2026-12-31T07:42+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-   "published": "2026-12-31T06:48+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-   "published": "2026-12-31T06:02+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-   "published": "2026-12-31T06:00+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "published": "2026-12-31T08:34+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-   "published": "2026-12-31T08:13+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "published": "2026-12-31T07:21+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "published": "2026-12-31T06:17+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "published": "2026-12-31T04:47+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "published": "2026-12-31T04:43+09:00"
-  }
- ],
- "meta": [
-  {
-   "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
-  },
-  {
-   "label": "수집 시각",
-   "value": "2026-12-31T08:54+09:00"
-  }
- ]
+  "rows": [
+    {
+      "category": "중국",
+      "title": "시진핑, 31일 저녁 7시(베이징 시간) 2027년 신년사 발표",
+      "title_en": "Chinese President Xi Jinping to deliver 2027 New Year message",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261230/77973a87c0cd4100b9dbae6d8096b99a/c.html",
+      "published": "2026-12-30T19:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "백악관 \"중국, 쿠바 내 시설로 미군 감시\" 주장",
+      "title_en": "White House says China uses sites in Cuba to monitor US military",
+      "source": "VOA",
+      "url": "https://voanews.com/a/white-house-says-china-uses-sites-in-cuba-to-monitor-us-military-20261230/8241862.html",
+      "published": "2026-12-30T12:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "푸충 中 유엔대사 \"쿠바서 정보활동 안 해…미국 주장은 날조\"",
+      "title_en": "China denies using Cuba for intelligence, calls US allegations fabricated — UN envoy",
+      "source": "TASS",
+      "url": "https://tass.com/world/2243093",
+      "published": "2026-12-30T06:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "중국국제항공, 공역 위험 이유로 아바나行 항공편 결항",
+      "title_en": "Air China cancels Cuba flight citing airspace risks, website shows",
+      "source": "MarketScreener (Reuters)",
+      "url": "https://uk.marketscreener.com/news/air-china-cancels-cuba-flight-citing-airspace-risks-website-shows-ce7959d8da8ff12d",
+      "published": "2026-12-30T12:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "미국의 쿠바 공격, 중국의 대만 영유권 주장에 힘 실어줄까",
+      "title_en": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "published": "2026-12-31T06:00+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "[영상] 미국 공습 이후 쿠바 현지 상황",
+      "title_en": "Watch: On the ground in Cuba after US strikes",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T04:59+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "아바나 공격에 쿠바 시민들 반응은",
+      "title_en": "How are Cubans reacting to the US attack on Havana?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "published": "2026-12-31T07:42+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "[분석] 쿠바 공격 이후 2028 대선 앞둔 밴스·루비오의 줄타기",
+      "title_en": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T03:49+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "쿠바 외무장관, 트럼프 '미주 방패' 회의는 '공모 매수' 비판",
+      "title_en": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "published": "2026-12-31T07:27+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "미국 쿠바 공습 뒤 김정은 \"장거리 미사일 더 배치\"",
+      "title_en": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "published": "2026-12-31T06:25+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "우크라이나·러시아 두 번째 48시간 휴전 발효",
+      "title_en": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T06:03+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "휴전 몇 시간 전 러시아 미사일, 키이우 등 우크라이나 도시 맹폭",
+      "title_en": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "published": "2026-12-31T06:07+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "휴전 직전 우크라이나에 대규모 미사일·드론 공격",
+      "title_en": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published": "2026-12-31T08:18+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "예멘 후티 \"사우디 항구·공항·발전소 공격\" 주장",
+      "title_en": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "published": "2026-12-31T07:30+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "수단, 에티오피아발 드론 공격 증거 유엔에 제출",
+      "title_en": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "published": "2026-12-31T06:48+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "이스라엘 대통령, 팔레스타인계 시민 겨냥 공격에 인종차별 규탄",
+      "title_en": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "published": "2026-12-31T08:29+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "에콰도르 사이버공격, 혼란스러운 해킹 시대 우려 키워",
+      "title_en": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "published": "2026-12-31T07:31+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "트럼프, 소말리아인 본국 송금 차단?",
+      "title_en": "Trump Blocks Somalis From Sending Money Home?",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+      "published": "2026-12-31T08:24+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "美 캘리포니아 또 겨울 폭풍…새해 퍼레이드 차질 우려",
+      "title_en": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T03:09+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "연준 의사록 \"추가 금리 인상 예상\"…일부는 큰 폭 인상도 열어둬",
+      "title_en": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "published": "2026-12-31T04:43+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "美 인플레 우려 속 연준 위원들 추가 인상 시사",
+      "title_en": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "published": "2026-12-31T06:20+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "연준 의사록 소화하며 단기 국채금리 소폭 하락",
+      "title_en": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published": "2026-12-31T06:17+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "예측시장 트레이더들, 2027년 금리 전망 엇갈려",
+      "title_en": "Prediction market traders are split on rate outlook for 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "published": "2026-12-31T04:47+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "2026년 마지막 거래일 앞두고 주가지수 선물 보합",
+      "title_en": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "published": "2026-12-31T08:34+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "랠리냐 롤러코스터냐…2027년 증시 좌우할 변수",
+      "title_en": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+      "published": "2026-12-31T06:14+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "현대차·기아, 화재 위험 엔진 관련 8천만 달러 합의금",
+      "title_en": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+      "published": "2026-12-31T06:59+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "스냅, 아동 SNS 이용 문제로 주 법무장관들과 최대 5억 달러 합의",
+      "title_en": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published": "2026-12-31T07:21+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "아시아 소국, 세계 최초로 에어택시 관광객 운항 예정",
+      "title_en": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "published": "2026-12-31T08:13+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "영국 흑인·아시아계 여성, 체외수정 성공률 훨씬 낮아",
+      "title_en": "Black and Asian women in UK much less likely to have successful IVF, study finds",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+      "published": "2026-12-31T08:44+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "닉 파크·세라 스토리·랜도 노리스, 영국 신년 서훈",
+      "title_en": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+      "published": "2026-12-31T07:30+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "2026년 주목받은 '조용한' 인도 영화들",
+      "title_en": "The 'quiet' Indian films that made a mark in 2026",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T08:17+09:00"
+    },
+    {
+      "category": "스포츠",
+      "title": "리버풀, 10명 뛴 애스턴 빌라에 5-2 역전승",
+      "title_en": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "published": "2026-12-31T07:46+09:00"
+    }
+  ],
+  "meta": [
+    {
+      "label": "출처",
+      "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+    },
+    {
+      "label": "수집 시각",
+      "value": "2026-12-31T08:54+09:00"
+    }
+  ]
 }
