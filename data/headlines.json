@@ -1,254 +1,262 @@
 {
- "rows": [
-  {
-   "category": "BBC",
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T05:15+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T03:59+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T02:53+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T02:09+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Why has the US banned Chinese cars?",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T00:16+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T21:33+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-   "published": "2027-01-01T05:51+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-   "published": "2027-01-01T05:50+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-   "published": "2027-01-01T05:22+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-   "published": "2027-01-01T05:02+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-   "published": "2027-01-01T04:18+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-   "published": "2027-01-01T04:08+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "published": "2027-01-01T05:27+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-   "published": "2027-01-01T04:04+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-   "published": "2027-01-01T03:24+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "published": "2027-01-01T02:05+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-   "published": "2027-01-01T00:55+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-   "published": "2027-01-01T00:38+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Lula excludes former environment minister from new cabinet",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-   "published": "2027-01-01T05:56+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-   "published": "2027-01-01T05:46+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-   "published": "2027-01-01T05:34+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Gurez avalanche in Kashmir region reported days after it struck",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-   "published": "2027-01-01T05:28+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Cities across the world are welcoming 2027",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-   "published": "2027-01-01T05:14+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-   "published": "2027-01-01T04:53+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "10-year Treasury yield jumps to 5.2% as oil rallies on Iran report",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-   "published": "2027-01-01T06:05+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "published": "2027-01-01T06:03+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
-   "published": "2027-01-01T06:03+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
-   "published": "2027-01-01T05:36+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "published": "2027-01-01T05:07+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-   "published": "2027-01-01T02:37+09:00"
-  }
- ],
- "meta": [
-  {
-   "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
-  },
-  {
-   "label": "수집 시각",
-   "value": "2027-01-01T06:06+09:00"
-  }
- ]
+  "rows": [
+    {
+      "category": "중국",
+      "title": "시진핑 2027 신년사 전문…\"15차 5개년 계획 순조로운 출발, 올해 21차 당대회\"",
+      "title_en": "Full text: President Xi Jinping's 2027 New Year Message",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261231/b97ea70ea4334db48f265f6116295a19/c.html",
+      "published": "2026-12-31T19:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "시진핑 신년사 핵심 발언 모음 (AI·민생·홍콩·마카오)",
+      "title_en": "Key quotes from President Xi Jinping's 2027 New Year message",
+      "source": "CGTN",
+      "url": "https://news.cgtn.com/news/2026-12-31/Key-quotes-from-President-Xi-Jinping-s-2027-New-Year-message-1TkqJQAooQ8/p.html",
+      "published": "2026-12-31T20:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "中 희토류 수출 금지 위협에 美 MP머티리얼즈 주가 급등…실제 효과는",
+      "title_en": "MP Materials Stock Is Up $8 On China's Threat. What Would A Rare Earth Ban Really Pay?",
+      "source": "Trefis",
+      "url": "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30",
+      "published": "2026-12-30T12:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "미국은 왜 중국산 자동차를 금지했나",
+      "title_en": "Why has the US banned Chinese cars?",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T00:16+09:00"
+    },
+    {
+      "category": "미국·이란",
+      "title": "이란 \"장전 완료\" 경고…트럼프 대규모 공습 검토 보도",
+      "title_en": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T21:33+09:00"
+    },
+    {
+      "category": "미국·이란",
+      "title": "테헤란의 비밀 계획과 결정적 실수가 바꾼 이란 전쟁",
+      "title_en": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "published": "2027-01-01T05:51+09:00"
+    },
+    {
+      "category": "미국·이란",
+      "title": "트럼프 이란 추가 공습 검토설에 유가 급등",
+      "title_en": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "published": "2027-01-01T02:05+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "트럼프 \"쿠바에 고립된 미국인 탈출 추진\"",
+      "title_en": "Trump says US working to get stranded Americans out of Cuba",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "published": "2027-01-01T05:27+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "쿠바, 아바나 기지 공습 직후 체포한 반체제 인사 석방",
+      "title_en": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "published": "2027-01-01T03:24+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "러시아·우크라이나 새해 휴전 속 포로 수백 명 추가 교환",
+      "title_en": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T05:15+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "휴전 끝나면…우크라이나, 정전·공격 위협 속 새해 맞아",
+      "title_en": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "published": "2027-01-01T00:55+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "카슈미르 마을 눈사태…최소 31명 사망·수십 명 실종",
+      "title_en": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T02:53+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "모잠비크서 IS 무장대원들, 가톨릭 신자 34명 참수",
+      "title_en": "Islamic State Militants Behead 34 Catholics in Mozambique",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+      "published": "2027-01-01T05:50+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "수단 호텔 공습으로 알자지라 기자 사망",
+      "title_en": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+      "published": "2027-01-01T04:18+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "파키스탄 \"두 개 주에서 군인 23명·무장대원 45명 사망\"",
+      "title_en": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "published": "2027-01-01T05:46+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "콜롬비아 대통령, 새 드론 공격 뒤 '공세 강화' 경고",
+      "title_en": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "published": "2027-01-01T05:34+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "룰라, 새 내각에서 전 환경장관 제외",
+      "title_en": "Lula excludes former environment minister from new cabinet",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "published": "2027-01-01T05:56+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "美 캘리포니아 로즈 퍼레이드, 폭풍으로 사상 첫 연기",
+      "title_en": "California's Rose Parade postponed for first time ever over relentless storm",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T03:59+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "美 증시 4일 연속 하락으로 2026년 마감…S&P 연간 상승률 6%로 축소",
+      "title_en": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "published": "2027-01-01T06:03+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "이란 보도로 유가 뛰자 美 10년물 국채금리 5.2%로 급등",
+      "title_en": "10-year Treasury yield jumps to 5.2% as oil rallies on Iran report",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "published": "2027-01-01T06:05+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "트럼프 이란 재공습 검토에 유가, 5년 만에 최대 연간 상승",
+      "title_en": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "published": "2027-01-01T05:07+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "산타 랠리 없고 '데드크로스'…2027년 증시 험난한 출발 예고",
+      "title_en": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+      "published": "2027-01-01T06:03+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "2026년 버틴 투자자들, 연초 예상은 대부분 빗나가",
+      "title_en": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+      "published": "2027-01-01T04:08+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "스페인, 태양광 총력으로 전기요금 낮게 유지",
+      "title_en": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "published": "2027-01-01T00:38+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "예측시장 칼시, 워싱턴주 도박법 금지명령 위반으로 법정모독",
+      "title_en": "Kalshi held in contempt for violating Washington state gambling law injunction",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
+      "published": "2027-01-01T05:36+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "해싯 \"사이버 위험 줄어\"…NSA는 보안 업그레이드 가속 촉구",
+      "title_en": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "published": "2027-01-01T02:37+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "세계 각국 도시들 2027년 새해 맞이",
+      "title_en": "Cities across the world are welcoming 2027",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "published": "2027-01-01T05:14+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "시드니 새해 축제에 빗속 인파…불법 폭죽에 경찰관 부상",
+      "title_en": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+      "published": "2027-01-01T04:04+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "태국 신도들, 관 속에 누워 2027년 '상징적 재탄생'",
+      "title_en": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "published": "2027-01-01T04:53+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "배우, GTA 6 캐릭터가 자신과 닮았다며 소송",
+      "title_en": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T02:09+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "영화 '조용한 미국인' 다시 인기…미국은 변했어도",
+      "title_en": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
+      "published": "2027-01-01T05:22+09:00"
+    }
+  ],
+  "meta": [
+    {
+      "label": "출처",
+      "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+    },
+    {
+      "label": "수집 시각",
+      "value": "2027-01-01T06:06+09:00"
+    }
+  ]
 }
