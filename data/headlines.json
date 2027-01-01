@@ -1,254 +1,222 @@
 {
- "rows": [
-  {
-   "category": "BBC",
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T05:52+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Truck explosion in New York City injures eight people",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T05:38+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T05:09+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T04:52+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T03:18+09:00"
-  },
-  {
-   "category": "BBC",
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "title_en": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02T02:37+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-   "published": "2027-01-02T05:35+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-   "published": "2027-01-02T05:25+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "published": "2027-01-02T05:11+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-   "published": "2027-01-02T05:00+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-   "published": "2027-01-02T04:19+09:00"
-  },
-  {
-   "category": "New York Times",
-   "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-   "title_en": "",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-   "published": "2027-01-02T04:13+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "published": "2027-01-02T05:35+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "published": "2027-01-02T03:28+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-   "published": "2027-01-02T02:06+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
-   "published": "2027-01-02T02:05+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Police Christmas cards prompt suspects to hand themselves in",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
-   "published": "2027-01-02T02:02+09:00"
-  },
-  {
-   "category": "The Guardian",
-   "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
-   "title_en": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
-   "published": "2027-01-02T01:54+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-   "published": "2027-01-02T05:41+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-   "published": "2027-01-02T05:18+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Thousands take part in Dutch new year dive into sea",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-   "published": "2027-01-02T05:00+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-   "published": "2027-01-02T04:59+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-   "published": "2027-01-02T04:23+09:00"
-  },
-  {
-   "category": "Al Jazeera",
-   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-   "title_en": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-   "published": "2027-01-02T04:15+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-   "published": "2027-01-02T06:01+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
-   "published": "2027-01-02T02:29+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
-   "published": "2027-01-01T19:53+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "published": "2027-01-01T17:05+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-   "published": "2027-01-01T14:01+09:00"
-  },
-  {
-   "category": "CNBC",
-   "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
-   "title_en": "",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "published": "2027-01-01T09:28+09:00"
-  }
- ],
- "meta": [
-  {
-   "label": "출처",
-   "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (영어 원문)"
-  },
-  {
-   "label": "수집 시각",
-   "value": "2027-01-02T06:06+09:00"
-  }
- ]
+  "rows": [
+    {
+      "category": "중국",
+      "title": "美 AI 반도체 수출 통제법, 트럼프 서명 없이 발효…엔비디아 블랙웰 대중 판매 금지",
+      "title_en": "US Chip Export Curbs Set to Become Law Without Trump's Signature",
+      "source": "Bloomberg (via roic.ai)",
+      "url": "https://www.roic.ai/news/us-chip-export-curbs-set-to-become-law-without-trumps-signature-01-01-2027",
+      "published": "2027-01-01T09:00+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "美 정보당국 \"쿠바·니카라과, 드론 체계 중국에 의존\"",
+      "title_en": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+      "published": "2027-01-02T02:29+09:00"
+    },
+    {
+      "category": "중국",
+      "title": "中 BYD 판매 증가율 6년 만에 최저…경쟁 심화",
+      "title_en": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "published": "2027-01-01T19:53+09:00"
+    },
+    {
+      "category": "미국·이란",
+      "title": "트럼프 대규모 공습 검토 속 영국, 이란 주재 대사관 직원 철수",
+      "title_en": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "published": "2027-01-02T06:01+09:00"
+    },
+    {
+      "category": "미국·이란",
+      "title": "트럼프 공습 검토 속 이란, 역내 강국들과 회담 주최",
+      "title_en": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "published": "2027-01-02T05:11+09:00"
+    },
+    {
+      "category": "미국·이란",
+      "title": "美 재공습 검토설 속 이란 둘러싼 외교전 분주",
+      "title_en": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "published": "2027-01-02T05:35+09:00"
+    },
+    {
+      "category": "미국·이란",
+      "title": "이란 전쟁 2027년에 끝날까…전문가들 \"장기 대치\" 전망",
+      "title_en": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "published": "2027-01-01T17:05+09:00"
+    },
+    {
+      "category": "미국·쿠바",
+      "title": "쿠바 \"미국이 공습한 드론은 '방어용'\"",
+      "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T03:18+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "전 세계 분쟁 속 교황 레오 14세 평화 호소",
+      "title_en": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+      "published": "2027-01-02T05:35+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "이스라엘 공격으로 가자지구 팔레스타인인 18명 사망",
+      "title_en": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T05:09+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "유엔 평화유지군, 임무 종료로 레바논서 철수 시작",
+      "title_en": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "published": "2027-01-02T05:18+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "카슈미르 눈사태 지역, 폭설로 구조 난항",
+      "title_en": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "published": "2027-01-02T03:28+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "카슈미르 눈사태 전 주민들 \"위험하다\" 경고했었다",
+      "title_en": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "published": "2027-01-02T05:25+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "에티오피아 총리 \"외부 세력이 수단 전쟁 악용\"",
+      "title_en": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "published": "2027-01-02T04:59+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "베네수엘라 야당 지도자 마차도, 선거 요구 시위 촉구",
+      "title_en": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "published": "2027-01-02T04:15+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "콩고 고마 주민들, 불안 속 2027년 희망",
+      "title_en": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "published": "2027-01-02T05:41+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "美 뉴욕 트럭 폭발로 8명 부상",
+      "title_en": "Truck explosion in New York City injures eight people",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T05:38+09:00"
+    },
+    {
+      "category": "국제",
+      "title": "美 텍사스 새해 축포 총격에 1명 사망·8명 부상",
+      "title_en": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T04:52+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "트럼프 캐나다 무역전쟁 격화…카니 총리 반격 검토",
+      "title_en": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "published": "2027-01-02T04:19+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "수십 년 만의 최강 엘니뇨, 2027년 해운·식품 가격 끌어올릴 듯",
+      "title_en": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "published": "2027-01-01T14:01+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "美 증시 4일 연속 하락으로 2026년 마감…S&P 연간 6% 상승",
+      "title_en": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "published": "2027-01-01T09:28+09:00"
+    },
+    {
+      "category": "경제·시장",
+      "title": "암호화폐 억만장자 7,200만 파운드가 바꾼 영국 리폼UK 전략",
+      "title_en": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+      "published": "2027-01-02T02:05+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "영국 새 흡연 금지법, 무엇이 달라지고 누가 해당되나",
+      "title_en": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "published": "2027-01-02T04:13+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "경찰이 보낸 크리스마스 카드에 용의자들 자수",
+      "title_en": "Police Christmas cards prompt suspects to hand themselves in",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+      "published": "2027-01-02T02:02+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "네덜란드 새해 바다 입수 행사에 수천 명 참가",
+      "title_en": "Thousands take part in Dutch new year dive into sea",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "published": "2027-01-02T05:00+09:00"
+    },
+    {
+      "category": "생활·문화",
+      "title": "나이절 패라지, 로르 페라리와 결혼",
+      "title_en": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+      "published": "2027-01-02T01:54+09:00"
+    }
+  ],
+  "meta": [
+    {
+      "label": "출처",
+      "value": "BBC, New York Times, The Guardian, Al Jazeera, CNBC RSS (제목은 우리말 번역) · 중국: 웹 검색"
+    },
+    {
+      "label": "수집 시각",
+      "value": "2027-01-02T06:06+09:00"
+    }
+  ]
 }
